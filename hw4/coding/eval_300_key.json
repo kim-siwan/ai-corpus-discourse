@@ -1,0 +1,5326 @@
+{
+ "note": "Open only after coding is finished.",
+ "seed": 11,
+ "codebook": "codebook_v1.md",
+ "n_eval_documents": 226,
+ "n_eval_sentences_ge4_words": 22638,
+ "n_eval_sentences_lt4_words_excluded": 1346,
+ "n_deontic_candidates": 3355,
+ "hard_groups_available": {
+  "hard_hw2_only": 15,
+  "hard_ft_only": 1906,
+  "hard_neither": 835
+ },
+ "items": [
+  {
+   "id": "E001",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-the-future-society-ai-rfi-2025#p0025:189",
+   "doc_id": "nitrd-90fr9088-the-future-society-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.2921,
+    "policy": 0.0036,
+    "testimony": 0.1837,
+    "value": 0.5206
+   },
+   "ft_all_seed2": {
+    "fact": 0.1860000044107437,
+    "policy": 0.01600000075995922,
+    "testimony": 0.012000000104308128,
+    "value": 0.7850000262260437
+   }
+  },
+  {
+   "id": "E002",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-aisafetyinitiative-ai-rfi-2025#p0155:0",
+   "doc_id": "nitrd-90fr9088-aisafetyinitiative-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.193,
+    "policy": 0.285,
+    "testimony": 0.0532,
+    "value": 0.4688
+   },
+   "ft_all_seed2": {
+    "fact": 0.8009999990463257,
+    "policy": 0.04899999871850014,
+    "testimony": 0.05999999865889549,
+    "value": 0.09000000357627869
+   }
+  },
+  {
+   "id": "E003",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-ai-rfi-2025-1357#p0005:684",
+   "doc_id": "nitrd-90fr9088-ai-rfi-2025-1357",
+   "hw2": {
+    "fact": 0.0361,
+    "policy": 0.0159,
+    "testimony": 0.0095,
+    "value": 0.9385
+   },
+   "ft_all_seed2": {
+    "fact": 0.05299999937415123,
+    "policy": 0.027000000700354576,
+    "testimony": 0.007000000216066837,
+    "value": 0.9139999747276306
+   }
+  },
+  {
+   "id": "E004",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-structure3-creative-ai-rfi-2025#p0003:221",
+   "doc_id": "nitrd-90fr9088-structure3-creative-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.0891,
+    "policy": 0.0895,
+    "testimony": 0.0067,
+    "value": 0.8147
+   },
+   "ft_all_seed2": {
+    "fact": 0.03200000151991844,
+    "policy": 0.4320000112056732,
+    "testimony": 0.0010000000474974513,
+    "value": 0.5339999794960022
+   }
+  },
+  {
+   "id": "E005",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-hfes-rfi-2025#p0027:463",
+   "doc_id": "nitrd-90fr9088-hfes-rfi-2025",
+   "hw2": {
+    "fact": 0.0175,
+    "policy": 0.0153,
+    "testimony": 0.0029,
+    "value": 0.9643
+   },
+   "ft_all_seed2": {
+    "fact": 0.13500000536441803,
+    "policy": 0.12099999934434891,
+    "testimony": 0.017000000923871994,
+    "value": 0.7279999852180481
+   }
+  },
+  {
+   "id": "E006",
+   "stratum": "hard_hw2_only",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-ctia-ai-rfi-2025#p0195:0",
+   "doc_id": "nitrd-90fr9088-ctia-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.0233,
+    "policy": 0.6649,
+    "testimony": 0.0045,
+    "value": 0.3073
+   },
+   "ft_all_seed2": {
+    "fact": 0.017999999225139618,
+    "policy": 0.4880000054836273,
+    "testimony": 0.0020000000949949026,
+    "value": 0.49300000071525574
+   }
+  },
+  {
+   "id": "E007",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-ai-rfi-2025-1604#p0009:645",
+   "doc_id": "nitrd-90fr9088-ai-rfi-2025-1604",
+   "hw2": {
+    "fact": 0.0102,
+    "policy": 0.0088,
+    "testimony": 0.0007,
+    "value": 0.9802
+   },
+   "ft_all_seed2": {
+    "fact": 0.012000000104308128,
+    "policy": 0.004000000189989805,
+    "testimony": 0.0010000000474974513,
+    "value": 0.984000027179718
+   }
+  },
+  {
+   "id": "E008",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-the-future-society-ai-rfi-2025#p0046:0",
+   "doc_id": "nitrd-90fr9088-the-future-society-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.0598,
+    "policy": 0.0221,
+    "testimony": 0.0154,
+    "value": 0.9027
+   },
+   "ft_all_seed2": {
+    "fact": 0.06599999964237213,
+    "policy": 0.10700000077486038,
+    "testimony": 0.006000000052154064,
+    "value": 0.8209999799728394
+   }
+  },
+  {
+   "id": "E009",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-cfm-ai-rfi-2025#p0047:293",
+   "doc_id": "nitrd-90fr9088-cfm-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.009,
+    "policy": 0.0085,
+    "testimony": 0.0256,
+    "value": 0.9568
+   },
+   "ft_all_seed2": {
+    "fact": 0.20200000703334808,
+    "policy": 0.03700000047683716,
+    "testimony": 0.020999999716877937,
+    "value": 0.7400000095367432
+   }
+  },
+  {
+   "id": "E010",
+   "stratum": "hard_ft_only",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-ai-rfi-2025-1357#p0012:587",
+   "doc_id": "nitrd-90fr9088-ai-rfi-2025-1357",
+   "hw2": {
+    "fact": 0.0208,
+    "policy": 0.1585,
+    "testimony": 0.0007,
+    "value": 0.82
+   },
+   "ft_all_seed2": {
+    "fact": 0.024000000208616257,
+    "policy": 0.871999979019165,
+    "testimony": 0.0010000000474974513,
+    "value": 0.10400000214576721
+   }
+  },
+  {
+   "id": "E011",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-boeing-ai-rfi-2025#p0015:0",
+   "doc_id": "nitrd-90fr9088-boeing-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.2473,
+    "policy": 0.0262,
+    "testimony": 0.0148,
+    "value": 0.7116
+   },
+   "ft_all_seed2": {
+    "fact": 0.17800000309944153,
+    "policy": 0.04699999839067459,
+    "testimony": 0.01600000075995922,
+    "value": 0.7599999904632568
+   }
+  },
+  {
+   "id": "E012",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-ai2030-ai-rfi-2025#p0043:642",
+   "doc_id": "nitrd-90fr9088-ai2030-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.0398,
+    "policy": 0.0362,
+    "testimony": 0.0219,
+    "value": 0.9022
+   },
+   "ft_all_seed2": {
+    "fact": 0.032999999821186066,
+    "policy": 0.08799999952316284,
+    "testimony": 0.006000000052154064,
+    "value": 0.871999979019165
+   }
+  },
+  {
+   "id": "E013",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-eewdf-ai-rfi-2025#p0040:0",
+   "doc_id": "nitrd-90fr9088-eewdf-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.1982,
+    "policy": 0.0297,
+    "testimony": 0.0353,
+    "value": 0.7368
+   },
+   "ft_all_seed2": {
+    "fact": 0.07100000232458115,
+    "policy": 0.7620000243186951,
+    "testimony": 0.009999999776482582,
+    "value": 0.15800000727176666
+   }
+  },
+  {
+   "id": "E014",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-universityofrochester-ai-rfi-2025#p0006:111",
+   "doc_id": "nitrd-90fr9088-universityofrochester-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.1034,
+    "policy": 0.0022,
+    "testimony": 0.1883,
+    "value": 0.7061
+   },
+   "ft_all_seed2": {
+    "fact": 0.03400000184774399,
+    "policy": 0.014999999664723873,
+    "testimony": 0.00800000037997961,
+    "value": 0.9430000185966492
+   }
+  },
+  {
+   "id": "E015",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-codeorg-rfi-2025#p0025:170",
+   "doc_id": "nitrd-90fr9088-codeorg-rfi-2025",
+   "hw2": {
+    "fact": 0.1582,
+    "policy": 0.0472,
+    "testimony": 0.0613,
+    "value": 0.7334
+   },
+   "ft_all_seed2": {
+    "fact": 0.1550000011920929,
+    "policy": 0.019999999552965164,
+    "testimony": 0.032999999821186066,
+    "value": 0.7919999957084656
+   }
+  },
+  {
+   "id": "E016",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-ari2-ai-rfi-2025#p0021:214",
+   "doc_id": "nitrd-90fr9088-ari2-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.2739,
+    "policy": 0.0258,
+    "testimony": 0.0345,
+    "value": 0.6658
+   },
+   "ft_all_seed2": {
+    "fact": 0.24799999594688416,
+    "policy": 0.003000000026077032,
+    "testimony": 0.006000000052154064,
+    "value": 0.7429999709129333
+   }
+  },
+  {
+   "id": "E017",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-aaai-ai-rfi-2025#p0015:0",
+   "doc_id": "nitrd-90fr9088-aaai-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.0145,
+    "policy": 0.2738,
+    "testimony": 0.0139,
+    "value": 0.6978
+   },
+   "ft_all_seed2": {
+    "fact": 0.017999999225139618,
+    "policy": 0.2370000034570694,
+    "testimony": 0.010999999940395355,
+    "value": 0.7329999804496765
+   }
+  },
+  {
+   "id": "E018",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-starburst-rfi-2025#p0024:572",
+   "doc_id": "nitrd-90fr9088-starburst-rfi-2025",
+   "hw2": {
+    "fact": 0.1078,
+    "policy": 0.004,
+    "testimony": 0.0275,
+    "value": 0.8607
+   },
+   "ft_all_seed2": {
+    "fact": 0.08299999684095383,
+    "policy": 0.012000000104308128,
+    "testimony": 0.004000000189989805,
+    "value": 0.9010000228881836
+   }
+  },
+  {
+   "id": "E019",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-cohere-ai-rfi-2025#p0031:0",
+   "doc_id": "nitrd-90fr9088-cohere-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.0143,
+    "policy": 0.024,
+    "testimony": 0.0014,
+    "value": 0.9603
+   },
+   "ft_all_seed2": {
+    "fact": 0.008999999612569809,
+    "policy": 0.00800000037997961,
+    "testimony": 0.0010000000474974513,
+    "value": 0.9819999933242798
+   }
+  },
+  {
+   "id": "E020",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-nclc-ai-rfi-2025#p0006:388",
+   "doc_id": "nitrd-90fr9088-nclc-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.3178,
+    "policy": 0.0142,
+    "testimony": 0.0375,
+    "value": 0.6305
+   },
+   "ft_all_seed2": {
+    "fact": 0.11999999731779099,
+    "policy": 0.006000000052154064,
+    "testimony": 0.003000000026077032,
+    "value": 0.8709999918937683
+   }
+  },
+  {
+   "id": "E021",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-ai2-rfi-2025#p0007:0",
+   "doc_id": "nitrd-90fr9088-ai2-rfi-2025",
+   "hw2": {
+    "fact": 0.0908,
+    "policy": 0.0092,
+    "testimony": 0.0139,
+    "value": 0.886
+   },
+   "ft_all_seed2": {
+    "fact": 0.10100000351667404,
+    "policy": 0.0430000014603138,
+    "testimony": 0.007000000216066837,
+    "value": 0.8500000238418579
+   }
+  },
+  {
+   "id": "E022",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-icba-rfi-2025#p0011:353",
+   "doc_id": "nitrd-90fr9088-icba-rfi-2025",
+   "hw2": {
+    "fact": 0.0325,
+    "policy": 0.0918,
+    "testimony": 0.0207,
+    "value": 0.855
+   },
+   "ft_all_seed2": {
+    "fact": 0.03200000151991844,
+    "policy": 0.8130000233650208,
+    "testimony": 0.0020000000949949026,
+    "value": 0.15299999713897705
+   }
+  },
+  {
+   "id": "E023",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-ai-rfi-2025-1470#p0015:0",
+   "doc_id": "nitrd-90fr9088-ai-rfi-2025-1470",
+   "hw2": {
+    "fact": 0.1087,
+    "policy": 0.0918,
+    "testimony": 0.0572,
+    "value": 0.7423
+   },
+   "ft_all_seed2": {
+    "fact": 0.023000000044703484,
+    "policy": 0.7049999833106995,
+    "testimony": 0.0020000000949949026,
+    "value": 0.26899999380111694
+   }
+  },
+  {
+   "id": "E024",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-ai-rfi-2025-1387#p0174:46",
+   "doc_id": "nitrd-90fr9088-ai-rfi-2025-1387",
+   "hw2": {
+    "fact": 0.0089,
+    "policy": 0.1022,
+    "testimony": 0.0062,
+    "value": 0.8828
+   },
+   "ft_all_seed2": {
+    "fact": 0.007000000216066837,
+    "policy": 0.012000000104308128,
+    "testimony": 0.003000000026077032,
+    "value": 0.9779999852180481
+   }
+  },
+  {
+   "id": "E025",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-ai-rfi-2025-9031#p0006:52",
+   "doc_id": "nitrd-90fr9088-ai-rfi-2025-9031",
+   "hw2": {
+    "fact": 0.2209,
+    "policy": 0.0176,
+    "testimony": 0.4284,
+    "value": 0.333
+   },
+   "ft_all_seed2": {
+    "fact": 0.5870000123977661,
+    "policy": 0.009999999776482582,
+    "testimony": 0.1860000044107437,
+    "value": 0.21699999272823334
+   }
+  },
+  {
+   "id": "E026",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-esa-ai-rfi-2025#p0003:187",
+   "doc_id": "nitrd-90fr9088-esa-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.3532,
+    "policy": 0.0575,
+    "testimony": 0.2205,
+    "value": 0.3687
+   },
+   "ft_all_seed2": {
+    "fact": 0.7250000238418579,
+    "policy": 0.05299999937415123,
+    "testimony": 0.09200000017881393,
+    "value": 0.12999999523162842
+   }
+  },
+  {
+   "id": "E027",
+   "stratum": "hard_neither",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-the-future-society-ai-rfi-2025#p0030:0",
+   "doc_id": "nitrd-90fr9088-the-future-society-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.1497,
+    "policy": 0.0099,
+    "testimony": 0.052,
+    "value": 0.7885
+   },
+   "ft_all_seed2": {
+    "fact": 0.041999999433755875,
+    "policy": 0.11100000143051147,
+    "testimony": 0.003000000026077032,
+    "value": 0.843999981880188
+   }
+  },
+  {
+   "id": "E028",
+   "stratum": "hard_hw2_only",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-mpa-ai-rfi-2025#p0044:280",
+   "doc_id": "nitrd-90fr9088-mpa-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.1342,
+    "policy": 0.5793,
+    "testimony": 0.0077,
+    "value": 0.2788
+   },
+   "ft_all_seed2": {
+    "fact": 0.14800000190734863,
+    "policy": 0.3100000023841858,
+    "testimony": 0.004000000189989805,
+    "value": 0.5379999876022339
+   }
+  },
+  {
+   "id": "E029",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-ai-rfi-2025-4436#p0011:89",
+   "doc_id": "nitrd-90fr9088-ai-rfi-2025-4436",
+   "hw2": {
+    "fact": 0.083,
+    "policy": 0.0029,
+    "testimony": 0.0321,
+    "value": 0.882
+   },
+   "ft_all_seed2": {
+    "fact": 0.3370000123977661,
+    "policy": 0.00800000037997961,
+    "testimony": 0.019999999552965164,
+    "value": 0.6349999904632568
+   }
+  },
+  {
+   "id": "E030",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-ai-rfi-2025-1349#p0028:0",
+   "doc_id": "nitrd-90fr9088-ai-rfi-2025-1349",
+   "hw2": {
+    "fact": 0.1084,
+    "policy": 0.0938,
+    "testimony": 0.0498,
+    "value": 0.748
+   },
+   "ft_all_seed2": {
+    "fact": 0.0430000014603138,
+    "policy": 0.12399999797344208,
+    "testimony": 0.004999999888241291,
+    "value": 0.828000009059906
+   }
+  },
+  {
+   "id": "E031",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-ai-rfi-2025-8591#p0008:135",
+   "doc_id": "nitrd-90fr9088-ai-rfi-2025-8591",
+   "hw2": {
+    "fact": 0.0064,
+    "policy": 0.0021,
+    "testimony": 0.0104,
+    "value": 0.9811
+   },
+   "ft_all_seed2": {
+    "fact": 0.04500000178813934,
+    "policy": 0.01600000075995922,
+    "testimony": 0.007000000216066837,
+    "value": 0.9319999814033508
+   }
+  },
+  {
+   "id": "E032",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-thorn-ai-rfi-2025#p0004:731",
+   "doc_id": "nitrd-90fr9088-thorn-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.2267,
+    "policy": 0.0289,
+    "testimony": 0.1298,
+    "value": 0.6146
+   },
+   "ft_all_seed2": {
+    "fact": 0.41100001335144043,
+    "policy": 0.017000000923871994,
+    "testimony": 0.04899999871850014,
+    "value": 0.5230000019073486
+   }
+  },
+  {
+   "id": "E033",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-ai-rfi-2025-1555#p0018:0",
+   "doc_id": "nitrd-90fr9088-ai-rfi-2025-1555",
+   "hw2": {
+    "fact": 0.2424,
+    "policy": 0.0272,
+    "testimony": 0.0356,
+    "value": 0.6949
+   },
+   "ft_all_seed2": {
+    "fact": 0.06300000101327896,
+    "policy": 0.12600000202655792,
+    "testimony": 0.004000000189989805,
+    "value": 0.8069999814033508
+   }
+  },
+  {
+   "id": "E034",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-iptc-ai-rfi-2025#p0033:0",
+   "doc_id": "nitrd-90fr9088-iptc-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.1178,
+    "policy": 0.0202,
+    "testimony": 0.0032,
+    "value": 0.8588
+   },
+   "ft_all_seed2": {
+    "fact": 0.05299999937415123,
+    "policy": 0.004999999888241291,
+    "testimony": 0.0010000000474974513,
+    "value": 0.9409999847412109
+   }
+  },
+  {
+   "id": "E035",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-ai-policy-network-ai-rfi-2025#p0065:19",
+   "doc_id": "nitrd-90fr9088-ai-policy-network-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.0637,
+    "policy": 0.0129,
+    "testimony": 0.1815,
+    "value": 0.7419
+   },
+   "ft_all_seed2": {
+    "fact": 0.11999999731779099,
+    "policy": 0.07400000095367432,
+    "testimony": 0.014000000432133675,
+    "value": 0.7919999957084656
+   }
+  },
+  {
+   "id": "E036",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-true-ventures-ai-rfi-2025#p0031:0",
+   "doc_id": "nitrd-90fr9088-true-ventures-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.0081,
+    "policy": 0.0385,
+    "testimony": 0.0027,
+    "value": 0.9507
+   },
+   "ft_all_seed2": {
+    "fact": 0.024000000208616257,
+    "policy": 0.29100000858306885,
+    "testimony": 0.006000000052154064,
+    "value": 0.6779999732971191
+   }
+  },
+  {
+   "id": "E037",
+   "stratum": "hard_neither",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-us-chamber-of-commerce-ai-rfi-2025#p0018:62",
+   "doc_id": "nitrd-90fr9088-us-chamber-of-commerce-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.1459,
+    "policy": 0.0708,
+    "testimony": 0.0133,
+    "value": 0.77
+   },
+   "ft_all_seed2": {
+    "fact": 0.1899999976158142,
+    "policy": 0.15199999511241913,
+    "testimony": 0.004999999888241291,
+    "value": 0.652999997138977
+   }
+  },
+  {
+   "id": "E038",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-iproov-rfi-2025#p0014:405",
+   "doc_id": "nitrd-90fr9088-iproov-rfi-2025",
+   "hw2": {
+    "fact": 0.29,
+    "policy": 0.1805,
+    "testimony": 0.0614,
+    "value": 0.4681
+   },
+   "ft_all_seed2": {
+    "fact": 0.3840000033378601,
+    "policy": 0.12800000607967377,
+    "testimony": 0.17299999296665192,
+    "value": 0.3149999976158142
+   }
+  },
+  {
+   "id": "E039",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-ams-ai-rfi-2025#p0019:0",
+   "doc_id": "nitrd-90fr9088-ams-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.0111,
+    "policy": 0.3701,
+    "testimony": 0.0017,
+    "value": 0.6171
+   },
+   "ft_all_seed2": {
+    "fact": 0.017000000923871994,
+    "policy": 0.5130000114440918,
+    "testimony": 0.003000000026077032,
+    "value": 0.4659999907016754
+   }
+  },
+  {
+   "id": "E040",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-ai-rfi-2025-3147#p0044:783",
+   "doc_id": "nitrd-90fr9088-ai-rfi-2025-3147",
+   "hw2": {
+    "fact": 0.0686,
+    "policy": 0.0083,
+    "testimony": 0.0422,
+    "value": 0.8809
+   },
+   "ft_all_seed2": {
+    "fact": 0.04699999839067459,
+    "policy": 0.20999999344348907,
+    "testimony": 0.008999999612569809,
+    "value": 0.7350000143051147
+   }
+  },
+  {
+   "id": "E041",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-cisco-ai-rfi-2025#p0021:356",
+   "doc_id": "nitrd-90fr9088-cisco-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.3475,
+    "policy": 0.4217,
+    "testimony": 0.0856,
+    "value": 0.1452
+   },
+   "ft_all_seed2": {
+    "fact": 0.7710000276565552,
+    "policy": 0.10400000214576721,
+    "testimony": 0.0729999989271164,
+    "value": 0.052000001072883606
+   }
+  },
+  {
+   "id": "E042",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-ai-rfi-2025-1512#p0031:141",
+   "doc_id": "nitrd-90fr9088-ai-rfi-2025-1512",
+   "hw2": {
+    "fact": 0.2352,
+    "policy": 0.0315,
+    "testimony": 0.2904,
+    "value": 0.4429
+   },
+   "ft_all_seed2": {
+    "fact": 0.11800000071525574,
+    "policy": 0.03400000184774399,
+    "testimony": 0.22100000083446503,
+    "value": 0.628000020980835
+   }
+  },
+  {
+   "id": "E043",
+   "stratum": "hard_ft_only",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-ai-in-gov-council-ai-rfi-2025#p0042:260",
+   "doc_id": "nitrd-90fr9088-ai-in-gov-council-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.0108,
+    "policy": 0.2023,
+    "testimony": 0.0008,
+    "value": 0.7861
+   },
+   "ft_all_seed2": {
+    "fact": 0.010999999940395355,
+    "policy": 0.9570000171661377,
+    "testimony": 0.0010000000474974513,
+    "value": 0.03099999949336052
+   }
+  },
+  {
+   "id": "E044",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-ai-rfi-2025-3555#p0010:792",
+   "doc_id": "nitrd-90fr9088-ai-rfi-2025-3555",
+   "hw2": {
+    "fact": 0.0886,
+    "policy": 0.049,
+    "testimony": 0.0901,
+    "value": 0.7723
+   },
+   "ft_all_seed2": {
+    "fact": 0.04699999839067459,
+    "policy": 0.008999999612569809,
+    "testimony": 0.014000000432133675,
+    "value": 0.9300000071525574
+   }
+  },
+  {
+   "id": "E045",
+   "stratum": "hard_ft_only",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-gci-ai-rfi-2025#p0047:310",
+   "doc_id": "nitrd-90fr9088-gci-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.0313,
+    "policy": 0.0107,
+    "testimony": 0.0099,
+    "value": 0.948
+   },
+   "ft_all_seed2": {
+    "fact": 0.05999999865889549,
+    "policy": 0.6710000038146973,
+    "testimony": 0.004999999888241291,
+    "value": 0.2639999985694885
+   }
+  },
+  {
+   "id": "E046",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-brown-university-ai-rfi-2025#p0024:0",
+   "doc_id": "nitrd-90fr9088-brown-university-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.0844,
+    "policy": 0.1626,
+    "testimony": 0.0555,
+    "value": 0.6975
+   },
+   "ft_all_seed2": {
+    "fact": 0.04399999976158142,
+    "policy": 0.2370000034570694,
+    "testimony": 0.009999999776482582,
+    "value": 0.7089999914169312
+   }
+  },
+  {
+   "id": "E047",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-esa-ai-rfi-2025#p0009:89",
+   "doc_id": "nitrd-90fr9088-esa-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.0816,
+    "policy": 0.0386,
+    "testimony": 0.0088,
+    "value": 0.871
+   },
+   "ft_all_seed2": {
+    "fact": 0.2939999997615814,
+    "policy": 0.18199999630451202,
+    "testimony": 0.050999999046325684,
+    "value": 0.4729999899864197
+   }
+  },
+  {
+   "id": "E048",
+   "stratum": "hard_neither",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-advocate-health-ai-rfi-2025#p0006:0",
+   "doc_id": "nitrd-90fr9088-advocate-health-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.0093,
+    "policy": 0.0312,
+    "testimony": 0.0024,
+    "value": 0.9571
+   },
+   "ft_all_seed2": {
+    "fact": 0.024000000208616257,
+    "policy": 0.09600000083446503,
+    "testimony": 0.003000000026077032,
+    "value": 0.8769999742507935
+   }
+  },
+  {
+   "id": "E049",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-hfh-ai-rfi-2025#p0012:0",
+   "doc_id": "nitrd-90fr9088-hfh-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.007,
+    "policy": 0.0134,
+    "testimony": 0.0042,
+    "value": 0.9755
+   },
+   "ft_all_seed2": {
+    "fact": 0.009999999776482582,
+    "policy": 0.019999999552965164,
+    "testimony": 0.004000000189989805,
+    "value": 0.9660000205039978
+   }
+  },
+  {
+   "id": "E050",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-paragon-ai-rfi-2025#p0024:0",
+   "doc_id": "nitrd-90fr9088-paragon-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.3078,
+    "policy": 0.0451,
+    "testimony": 0.0278,
+    "value": 0.6192
+   },
+   "ft_all_seed2": {
+    "fact": 0.12300000339746475,
+    "policy": 0.3019999861717224,
+    "testimony": 0.006000000052154064,
+    "value": 0.5690000057220459
+   }
+  },
+  {
+   "id": "E051",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-boston-university-rfi-2025#p0003:0",
+   "doc_id": "nitrd-90fr9088-boston-university-rfi-2025",
+   "hw2": {
+    "fact": 0.1075,
+    "policy": 0.12,
+    "testimony": 0.0276,
+    "value": 0.7449
+   },
+   "ft_all_seed2": {
+    "fact": 0.027000000700354576,
+    "policy": 0.08799999952316284,
+    "testimony": 0.004000000189989805,
+    "value": 0.8820000290870667
+   }
+  },
+  {
+   "id": "E052",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-ai-rfi-2025-1604#p0037:201",
+   "doc_id": "nitrd-90fr9088-ai-rfi-2025-1604",
+   "hw2": {
+    "fact": 0.0577,
+    "policy": 0.0089,
+    "testimony": 0.0256,
+    "value": 0.9077
+   },
+   "ft_all_seed2": {
+    "fact": 0.03799999877810478,
+    "policy": 0.004999999888241291,
+    "testimony": 0.0020000000949949026,
+    "value": 0.9539999961853027
+   }
+  },
+  {
+   "id": "E053",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-us-chamber-of-commerce-ai-rfi-2025#p0040:239",
+   "doc_id": "nitrd-90fr9088-us-chamber-of-commerce-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.047,
+    "policy": 0.2983,
+    "testimony": 0.0049,
+    "value": 0.6498
+   },
+   "ft_all_seed2": {
+    "fact": 0.041999999433755875,
+    "policy": 0.14300000667572021,
+    "testimony": 0.004000000189989805,
+    "value": 0.8109999895095825
+   }
+  },
+  {
+   "id": "E054",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-scsp-ai-rfi-2025#p0050:0",
+   "doc_id": "nitrd-90fr9088-scsp-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.1197,
+    "policy": 0.2685,
+    "testimony": 0.0084,
+    "value": 0.6034
+   },
+   "ft_all_seed2": {
+    "fact": 0.039000000804662704,
+    "policy": 0.49399998784065247,
+    "testimony": 0.003000000026077032,
+    "value": 0.46299999952316284
+   }
+  },
+  {
+   "id": "E055",
+   "stratum": "hard_neither",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-acla-ai-rfi-2025#p0009:0",
+   "doc_id": "nitrd-90fr9088-acla-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.3282,
+    "policy": 0.0138,
+    "testimony": 0.0931,
+    "value": 0.5649
+   },
+   "ft_all_seed2": {
+    "fact": 0.03099999949336052,
+    "policy": 0.003000000026077032,
+    "testimony": 0.006000000052154064,
+    "value": 0.9599999785423279
+   }
+  },
+  {
+   "id": "E056",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-eei-ai-rfi-2025#p0023:0",
+   "doc_id": "nitrd-90fr9088-eei-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.0083,
+    "policy": 0.0015,
+    "testimony": 0.0044,
+    "value": 0.9858
+   },
+   "ft_all_seed2": {
+    "fact": 0.009999999776482582,
+    "policy": 0.004000000189989805,
+    "testimony": 0.0010000000474974513,
+    "value": 0.9850000143051147
+   }
+  },
+  {
+   "id": "E057",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-leo-zhang-ai-rfi-2025#p0042:0",
+   "doc_id": "nitrd-90fr9088-leo-zhang-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.0927,
+    "policy": 0.0157,
+    "testimony": 0.004,
+    "value": 0.8876
+   },
+   "ft_all_seed2": {
+    "fact": 0.03999999910593033,
+    "policy": 0.11999999731779099,
+    "testimony": 0.003000000026077032,
+    "value": 0.8370000123977661
+   }
+  },
+  {
+   "id": "E058",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-flagship-pioneering-ai-rfi-2025#p0014:0",
+   "doc_id": "nitrd-90fr9088-flagship-pioneering-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.3169,
+    "policy": 0.0818,
+    "testimony": 0.0114,
+    "value": 0.5899
+   },
+   "ft_all_seed2": {
+    "fact": 0.12300000339746475,
+    "policy": 0.19099999964237213,
+    "testimony": 0.004000000189989805,
+    "value": 0.6819999814033508
+   }
+  },
+  {
+   "id": "E059",
+   "stratum": "hard_neither",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-ai-rfi-2025-1420#p0013:162",
+   "doc_id": "nitrd-90fr9088-ai-rfi-2025-1420",
+   "hw2": {
+    "fact": 0.0237,
+    "policy": 0.0092,
+    "testimony": 0.0018,
+    "value": 0.9654
+   },
+   "ft_all_seed2": {
+    "fact": 0.00800000037997961,
+    "policy": 0.3109999895095825,
+    "testimony": 0.0010000000474974513,
+    "value": 0.6790000200271606
+   }
+  },
+  {
+   "id": "E060",
+   "stratum": "hard_ft_only",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-ucsdh-ucsfh-ai-rfi-2025#p0011:0",
+   "doc_id": "nitrd-90fr9088-ucsdh-ucsfh-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.3131,
+    "policy": 0.1702,
+    "testimony": 0.022,
+    "value": 0.4948
+   },
+   "ft_all_seed2": {
+    "fact": 0.004999999888241291,
+    "policy": 0.9869999885559082,
+    "testimony": 0.0010000000474974513,
+    "value": 0.00800000037997961
+   }
+  },
+  {
+   "id": "E061",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-c4ip-rfi-2025#p0058:192",
+   "doc_id": "nitrd-90fr9088-c4ip-rfi-2025",
+   "hw2": {
+    "fact": 0.0819,
+    "policy": 0.0481,
+    "testimony": 0.061,
+    "value": 0.8089
+   },
+   "ft_all_seed2": {
+    "fact": 0.3540000021457672,
+    "policy": 0.017999999225139618,
+    "testimony": 0.41999998688697815,
+    "value": 0.20900000631809235
+   }
+  },
+  {
+   "id": "E062",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-kbr-rfi-2025#p0005:220",
+   "doc_id": "nitrd-90fr9088-kbr-rfi-2025",
+   "hw2": {
+    "fact": 0.2067,
+    "policy": 0.0576,
+    "testimony": 0.2526,
+    "value": 0.4832
+   },
+   "ft_all_seed2": {
+    "fact": 0.06199999898672104,
+    "policy": 0.07400000095367432,
+    "testimony": 0.006000000052154064,
+    "value": 0.8569999933242798
+   }
+  },
+  {
+   "id": "E063",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-vantage-ai-rfi-2025#p0028:0",
+   "doc_id": "nitrd-90fr9088-vantage-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.0237,
+    "policy": 0.0053,
+    "testimony": 0.0609,
+    "value": 0.9102
+   },
+   "ft_all_seed2": {
+    "fact": 0.05400000140070915,
+    "policy": 0.017999999225139618,
+    "testimony": 0.004999999888241291,
+    "value": 0.9229999780654907
+   }
+  },
+  {
+   "id": "E064",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-developers-alliance-ai-rfi-2025#p0010:0",
+   "doc_id": "nitrd-90fr9088-developers-alliance-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.3374,
+    "policy": 0.0165,
+    "testimony": 0.0708,
+    "value": 0.5753
+   },
+   "ft_all_seed2": {
+    "fact": 0.6240000128746033,
+    "policy": 0.014999999664723873,
+    "testimony": 0.054999999701976776,
+    "value": 0.3059999942779541
+   }
+  },
+  {
+   "id": "E065",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-wwics-ai-rfi-2025#p0009:438",
+   "doc_id": "nitrd-90fr9088-wwics-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.0867,
+    "policy": 0.3524,
+    "testimony": 0.0016,
+    "value": 0.5594
+   },
+   "ft_all_seed2": {
+    "fact": 0.029999999329447746,
+    "policy": 0.010999999940395355,
+    "testimony": 0.0010000000474974513,
+    "value": 0.9580000042915344
+   }
+  },
+  {
+   "id": "E066",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-ai-rfi-2025-1421#p0014:220",
+   "doc_id": "nitrd-90fr9088-ai-rfi-2025-1421",
+   "hw2": {
+    "fact": 0.0259,
+    "policy": 0.0914,
+    "testimony": 0.0271,
+    "value": 0.8557
+   },
+   "ft_all_seed2": {
+    "fact": 0.07599999755620956,
+    "policy": 0.05400000140070915,
+    "testimony": 0.017999999225139618,
+    "value": 0.8519999980926514
+   }
+  },
+  {
+   "id": "E067",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-casp-ai-rfi-2025#p0009:0",
+   "doc_id": "nitrd-90fr9088-casp-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.0687,
+    "policy": 0.3267,
+    "testimony": 0.0024,
+    "value": 0.6022
+   },
+   "ft_all_seed2": {
+    "fact": 0.028999999165534973,
+    "policy": 0.06599999964237213,
+    "testimony": 0.0020000000949949026,
+    "value": 0.902999997138977
+   }
+  },
+  {
+   "id": "E068",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-cisco-ai-rfi-2025#p0051:0",
+   "doc_id": "nitrd-90fr9088-cisco-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.0354,
+    "policy": 0.0039,
+    "testimony": 0.0051,
+    "value": 0.9556
+   },
+   "ft_all_seed2": {
+    "fact": 0.05000000074505806,
+    "policy": 0.007000000216066837,
+    "testimony": 0.003000000026077032,
+    "value": 0.9399999976158142
+   }
+  },
+  {
+   "id": "E069",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-nathan-favini-ai-rfi-2025#p0007:188",
+   "doc_id": "nitrd-90fr9088-nathan-favini-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.2047,
+    "policy": 0.0068,
+    "testimony": 0.622,
+    "value": 0.1665
+   },
+   "ft_all_seed2": {
+    "fact": 0.6209999918937683,
+    "policy": 0.15199999511241913,
+    "testimony": 0.11100000143051147,
+    "value": 0.11599999666213989
+   }
+  },
+  {
+   "id": "E070",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-ai-rfi-2025-1399#p0018:0",
+   "doc_id": "nitrd-90fr9088-ai-rfi-2025-1399",
+   "hw2": {
+    "fact": 0.0139,
+    "policy": 0.0227,
+    "testimony": 0.0014,
+    "value": 0.9621
+   },
+   "ft_all_seed2": {
+    "fact": 0.009999999776482582,
+    "policy": 0.22300000488758087,
+    "testimony": 0.0020000000949949026,
+    "value": 0.7649999856948853
+   }
+  },
+  {
+   "id": "E071",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-scsp-ai-rfi-2025#p0084:0",
+   "doc_id": "nitrd-90fr9088-scsp-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.0638,
+    "policy": 0.1137,
+    "testimony": 0.0435,
+    "value": 0.779
+   },
+   "ft_all_seed2": {
+    "fact": 0.04899999871850014,
+    "policy": 0.12399999797344208,
+    "testimony": 0.014000000432133675,
+    "value": 0.8140000104904175
+   }
+  },
+  {
+   "id": "E072",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-ai-rfi-2025-1400#p0046:625",
+   "doc_id": "nitrd-90fr9088-ai-rfi-2025-1400",
+   "hw2": {
+    "fact": 0.0683,
+    "policy": 0.0107,
+    "testimony": 0.288,
+    "value": 0.633
+   },
+   "ft_all_seed2": {
+    "fact": 0.35600000619888306,
+    "policy": 0.05400000140070915,
+    "testimony": 0.07999999821186066,
+    "value": 0.5099999904632568
+   }
+  },
+  {
+   "id": "E073",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-assoc-of-american-publishers-ai-rfi-2025#p0030:178",
+   "doc_id": "nitrd-90fr9088-assoc-of-american-publishers-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.0323,
+    "policy": 0.0263,
+    "testimony": 0.0014,
+    "value": 0.94
+   },
+   "ft_all_seed2": {
+    "fact": 0.1120000034570694,
+    "policy": 0.02199999988079071,
+    "testimony": 0.003000000026077032,
+    "value": 0.8640000224113464
+   }
+  },
+  {
+   "id": "E074",
+   "stratum": "hard_hw2_only",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-casp-ai-rfi-2025#p0008:270",
+   "doc_id": "nitrd-90fr9088-casp-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.0478,
+    "policy": 0.5306,
+    "testimony": 0.0015,
+    "value": 0.4201
+   },
+   "ft_all_seed2": {
+    "fact": 0.15299999713897705,
+    "policy": 0.05400000140070915,
+    "testimony": 0.0020000000949949026,
+    "value": 0.7910000085830688
+   }
+  },
+  {
+   "id": "E075",
+   "stratum": "hard_neither",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-rikkalaw-ai-rfi-2025#p0036:265",
+   "doc_id": "nitrd-90fr9088-rikkalaw-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.1356,
+    "policy": 0.0052,
+    "testimony": 0.0201,
+    "value": 0.839
+   },
+   "ft_all_seed2": {
+    "fact": 0.041999999433755875,
+    "policy": 0.007000000216066837,
+    "testimony": 0.0010000000474974513,
+    "value": 0.949999988079071
+   }
+  },
+  {
+   "id": "E076",
+   "stratum": "hard_ft_only",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-aisafetyinitiative-ai-rfi-2025#p0219:11",
+   "doc_id": "nitrd-90fr9088-aisafetyinitiative-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.0358,
+    "policy": 0.3414,
+    "testimony": 0.0049,
+    "value": 0.6179
+   },
+   "ft_all_seed2": {
+    "fact": 0.013000000268220901,
+    "policy": 0.8870000243186951,
+    "testimony": 0.0020000000949949026,
+    "value": 0.09799999743700027
+   }
+  },
+  {
+   "id": "E077",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-ul-solutions-ai-rfi-2025#p0010:0",
+   "doc_id": "nitrd-90fr9088-ul-solutions-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.1069,
+    "policy": 0.4076,
+    "testimony": 0.0129,
+    "value": 0.4727
+   },
+   "ft_all_seed2": {
+    "fact": 0.06400000303983688,
+    "policy": 0.11900000274181366,
+    "testimony": 0.004999999888241291,
+    "value": 0.8119999766349792
+   }
+  },
+  {
+   "id": "E078",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-priya-donti-ai-rfi-2025#p0005:802",
+   "doc_id": "nitrd-90fr9088-priya-donti-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.0517,
+    "policy": 0.114,
+    "testimony": 0.0057,
+    "value": 0.8286
+   },
+   "ft_all_seed2": {
+    "fact": 0.04600000008940697,
+    "policy": 0.16099999845027924,
+    "testimony": 0.004999999888241291,
+    "value": 0.7889999747276306
+   }
+  },
+  {
+   "id": "E079",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-nclc-ai-rfi-2025#p0008:0",
+   "doc_id": "nitrd-90fr9088-nclc-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.1039,
+    "policy": 0.0788,
+    "testimony": 0.2573,
+    "value": 0.5599
+   },
+   "ft_all_seed2": {
+    "fact": 0.47999998927116394,
+    "policy": 0.1889999955892563,
+    "testimony": 0.10400000214576721,
+    "value": 0.2280000001192093
+   }
+  },
+  {
+   "id": "E080",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-epic-rfi-2025#p0023:0",
+   "doc_id": "nitrd-90fr9088-epic-rfi-2025",
+   "hw2": {
+    "fact": 0.4585,
+    "policy": 0.1527,
+    "testimony": 0.0412,
+    "value": 0.3476
+   },
+   "ft_all_seed2": {
+    "fact": 0.7409999966621399,
+    "policy": 0.017000000923871994,
+    "testimony": 0.024000000208616257,
+    "value": 0.21799999475479126
+   }
+  },
+  {
+   "id": "E081",
+   "stratum": "hard_hw2_only",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-ai-rfi-2025-1512#p0066:231",
+   "doc_id": "nitrd-90fr9088-ai-rfi-2025-1512",
+   "hw2": {
+    "fact": 0.0789,
+    "policy": 0.6715,
+    "testimony": 0.0022,
+    "value": 0.2473
+   },
+   "ft_all_seed2": {
+    "fact": 0.07500000298023224,
+    "policy": 0.22699999809265137,
+    "testimony": 0.003000000026077032,
+    "value": 0.6949999928474426
+   }
+  },
+  {
+   "id": "E082",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-spring-group-ai-rfi-2025#p0046:480",
+   "doc_id": "nitrd-90fr9088-spring-group-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.1429,
+    "policy": 0.3406,
+    "testimony": 0.004,
+    "value": 0.5125
+   },
+   "ft_all_seed2": {
+    "fact": 0.12300000339746475,
+    "policy": 0.8240000009536743,
+    "testimony": 0.003000000026077032,
+    "value": 0.04899999871850014
+   }
+  },
+  {
+   "id": "E083",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-partnership-for-public-service-rfi-2025#p0015:214",
+   "doc_id": "nitrd-90fr9088-partnership-for-public-service-rfi-2025",
+   "hw2": {
+    "fact": 0.0222,
+    "policy": 0.0323,
+    "testimony": 0.0026,
+    "value": 0.9428
+   },
+   "ft_all_seed2": {
+    "fact": 0.007000000216066837,
+    "policy": 0.9639999866485596,
+    "testimony": 0.0010000000474974513,
+    "value": 0.02800000086426735
+   }
+  },
+  {
+   "id": "E084",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-ethical-ai-training-rfi-2025#p0009:0",
+   "doc_id": "nitrd-90fr9088-ethical-ai-training-rfi-2025",
+   "hw2": {
+    "fact": 0.0136,
+    "policy": 0.2471,
+    "testimony": 0.0053,
+    "value": 0.7339
+   },
+   "ft_all_seed2": {
+    "fact": 0.03400000184774399,
+    "policy": 0.11699999868869781,
+    "testimony": 0.004000000189989805,
+    "value": 0.8450000286102295
+   }
+  },
+  {
+   "id": "E085",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-making-ai-work-ai-rfi-2025#p0005:609",
+   "doc_id": "nitrd-90fr9088-making-ai-work-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.0485,
+    "policy": 0.026,
+    "testimony": 0.0132,
+    "value": 0.9123
+   },
+   "ft_all_seed2": {
+    "fact": 0.07800000160932541,
+    "policy": 0.020999999716877937,
+    "testimony": 0.00800000037997961,
+    "value": 0.8930000066757202
+   }
+  },
+  {
+   "id": "E086",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-ai-rfi-2025-1387#p0147:44",
+   "doc_id": "nitrd-90fr9088-ai-rfi-2025-1387",
+   "hw2": {
+    "fact": 0.1199,
+    "policy": 0.0654,
+    "testimony": 0.0307,
+    "value": 0.784
+   },
+   "ft_all_seed2": {
+    "fact": 0.05999999865889549,
+    "policy": 0.18000000715255737,
+    "testimony": 0.004000000189989805,
+    "value": 0.7559999823570251
+   }
+  },
+  {
+   "id": "E087",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-civai-ai-rfi-2025#p0016:165",
+   "doc_id": "nitrd-90fr9088-civai-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.2228,
+    "policy": 0.0105,
+    "testimony": 0.1197,
+    "value": 0.647
+   },
+   "ft_all_seed2": {
+    "fact": 0.05299999937415123,
+    "policy": 0.007000000216066837,
+    "testimony": 0.004000000189989805,
+    "value": 0.9369999766349792
+   }
+  },
+  {
+   "id": "E088",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-ai-in-gov-council-ai-rfi-2025#p0065:0",
+   "doc_id": "nitrd-90fr9088-ai-in-gov-council-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.0418,
+    "policy": 0.0785,
+    "testimony": 0.0059,
+    "value": 0.8737
+   },
+   "ft_all_seed2": {
+    "fact": 0.03700000047683716,
+    "policy": 0.6029999852180481,
+    "testimony": 0.0020000000949949026,
+    "value": 0.3569999933242798
+   }
+  },
+  {
+   "id": "E089",
+   "stratum": "hard_neither",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-adobe-rfi-2025#p0022:796",
+   "doc_id": "nitrd-90fr9088-adobe-rfi-2025",
+   "hw2": {
+    "fact": 0.0262,
+    "policy": 0.0851,
+    "testimony": 0.0027,
+    "value": 0.886
+   },
+   "ft_all_seed2": {
+    "fact": 0.014000000432133675,
+    "policy": 0.014000000432133675,
+    "testimony": 0.0010000000474974513,
+    "value": 0.9700000286102295
+   }
+  },
+  {
+   "id": "E090",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-making-ai-work-ai-rfi-2025#p0022:0",
+   "doc_id": "nitrd-90fr9088-making-ai-work-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.0475,
+    "policy": 0.0012,
+    "testimony": 0.0189,
+    "value": 0.9324
+   },
+   "ft_all_seed2": {
+    "fact": 0.09600000083446503,
+    "policy": 0.017999999225139618,
+    "testimony": 0.014999999664723873,
+    "value": 0.8709999918937683
+   }
+  },
+  {
+   "id": "E091",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-ncai-ai-rfi-2025#p0053:244",
+   "doc_id": "nitrd-90fr9088-ncai-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.3212,
+    "policy": 0.3544,
+    "testimony": 0.0265,
+    "value": 0.298
+   },
+   "ft_all_seed2": {
+    "fact": 0.5289999842643738,
+    "policy": 0.23899999260902405,
+    "testimony": 0.09000000357627869,
+    "value": 0.1420000046491623
+   }
+  },
+  {
+   "id": "E092",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-aaba-rfi-2025#p0060:24",
+   "doc_id": "nitrd-90fr9088-aaba-rfi-2025",
+   "hw2": {
+    "fact": 0.0504,
+    "policy": 0.0043,
+    "testimony": 0.0187,
+    "value": 0.9266
+   },
+   "ft_all_seed2": {
+    "fact": 0.07800000160932541,
+    "policy": 0.014999999664723873,
+    "testimony": 0.004999999888241291,
+    "value": 0.9020000100135803
+   }
+  },
+  {
+   "id": "E093",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-ucsdh-ucsfh-ai-rfi-2025#p0004:370",
+   "doc_id": "nitrd-90fr9088-ucsdh-ucsfh-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.0256,
+    "policy": 0.001,
+    "testimony": 0.0267,
+    "value": 0.9467
+   },
+   "ft_all_seed2": {
+    "fact": 0.028999999165534973,
+    "policy": 0.007000000216066837,
+    "testimony": 0.003000000026077032,
+    "value": 0.9610000252723694
+   }
+  },
+  {
+   "id": "E094",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-nclc-ai-rfi-2025#p0001:483",
+   "doc_id": "nitrd-90fr9088-nclc-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.0463,
+    "policy": 0.0015,
+    "testimony": 0.0037,
+    "value": 0.9485
+   },
+   "ft_all_seed2": {
+    "fact": 0.02500000037252903,
+    "policy": 0.004000000189989805,
+    "testimony": 0.0010000000474974513,
+    "value": 0.9700000286102295
+   }
+  },
+  {
+   "id": "E095",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-siia-ai-rfi-2025#p0030:736",
+   "doc_id": "nitrd-90fr9088-siia-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.1257,
+    "policy": 0.0502,
+    "testimony": 0.0982,
+    "value": 0.7258
+   },
+   "ft_all_seed2": {
+    "fact": 0.04600000008940697,
+    "policy": 0.29899999499320984,
+    "testimony": 0.013000000268220901,
+    "value": 0.6420000195503235
+   }
+  },
+  {
+   "id": "E096",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-ncai-ai-rfi-2025#p0004:331",
+   "doc_id": "nitrd-90fr9088-ncai-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.0131,
+    "policy": 0.1031,
+    "testimony": 0.0114,
+    "value": 0.8724
+   },
+   "ft_all_seed2": {
+    "fact": 0.027000000700354576,
+    "policy": 0.08299999684095383,
+    "testimony": 0.00800000037997961,
+    "value": 0.8809999823570251
+   }
+  },
+  {
+   "id": "E097",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-ncai-ai-rfi-2025#p0038:0",
+   "doc_id": "nitrd-90fr9088-ncai-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.0128,
+    "policy": 0.0615,
+    "testimony": 0.0396,
+    "value": 0.8861
+   },
+   "ft_all_seed2": {
+    "fact": 0.027000000700354576,
+    "policy": 0.5820000171661377,
+    "testimony": 0.004999999888241291,
+    "value": 0.3869999945163727
+   }
+  },
+  {
+   "id": "E098",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-ai-policy-network-ai-rfi-2025#p0055:0",
+   "doc_id": "nitrd-90fr9088-ai-policy-network-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.0741,
+    "policy": 0.1327,
+    "testimony": 0.0166,
+    "value": 0.7766
+   },
+   "ft_all_seed2": {
+    "fact": 0.052000001072883606,
+    "policy": 0.20999999344348907,
+    "testimony": 0.006000000052154064,
+    "value": 0.7319999933242798
+   }
+  },
+  {
+   "id": "E099",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-partnership-for-public-service-rfi-2025#p0019:129",
+   "doc_id": "nitrd-90fr9088-partnership-for-public-service-rfi-2025",
+   "hw2": {
+    "fact": 0.4853,
+    "policy": 0.0525,
+    "testimony": 0.0582,
+    "value": 0.4041
+   },
+   "ft_all_seed2": {
+    "fact": 0.3499999940395355,
+    "policy": 0.03099999949336052,
+    "testimony": 0.004000000189989805,
+    "value": 0.6150000095367432
+   }
+  },
+  {
+   "id": "E100",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-ali-ai-rfi-2025#p0002:0",
+   "doc_id": "nitrd-90fr9088-ali-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.029,
+    "policy": 0.0082,
+    "testimony": 0.0156,
+    "value": 0.9471
+   },
+   "ft_all_seed2": {
+    "fact": 0.10100000351667404,
+    "policy": 0.02800000086426735,
+    "testimony": 0.014000000432133675,
+    "value": 0.8569999933242798
+   }
+  },
+  {
+   "id": "E101",
+   "stratum": "hard_neither",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-semi-ai-rfi-2025#p0032:0",
+   "doc_id": "nitrd-90fr9088-semi-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.1507,
+    "policy": 0.012,
+    "testimony": 0.0041,
+    "value": 0.8333
+   },
+   "ft_all_seed2": {
+    "fact": 0.05700000002980232,
+    "policy": 0.061000000685453415,
+    "testimony": 0.0020000000949949026,
+    "value": 0.8809999823570251
+   }
+  },
+  {
+   "id": "E102",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-ai-rfi-2025-9586#p0011:236",
+   "doc_id": "nitrd-90fr9088-ai-rfi-2025-9586",
+   "hw2": {
+    "fact": 0.18,
+    "policy": 0.0132,
+    "testimony": 0.0629,
+    "value": 0.7439
+   },
+   "ft_all_seed2": {
+    "fact": 0.03799999877810478,
+    "policy": 0.01600000075995922,
+    "testimony": 0.0020000000949949026,
+    "value": 0.9449999928474426
+   }
+  },
+  {
+   "id": "E103",
+   "stratum": "hard_neither",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-tech-policy-institute-cornell-university-rfi-2025#p0013:244",
+   "doc_id": "nitrd-90fr9088-tech-policy-institute-cornell-university-rfi-2025",
+   "hw2": {
+    "fact": 0.0902,
+    "policy": 0.0305,
+    "testimony": 0.0942,
+    "value": 0.7852
+   },
+   "ft_all_seed2": {
+    "fact": 0.07699999958276749,
+    "policy": 0.1860000044107437,
+    "testimony": 0.004999999888241291,
+    "value": 0.7329999804496765
+   }
+  },
+  {
+   "id": "E104",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-ai-rfi-2025-1512#p0013:0",
+   "doc_id": "nitrd-90fr9088-ai-rfi-2025-1512",
+   "hw2": {
+    "fact": 0.0939,
+    "policy": 0.1875,
+    "testimony": 0.0571,
+    "value": 0.6615
+   },
+   "ft_all_seed2": {
+    "fact": 0.006000000052154064,
+    "policy": 0.9729999899864197,
+    "testimony": 0.0020000000949949026,
+    "value": 0.019999999552965164
+   }
+  },
+  {
+   "id": "E105",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-semianalysis-ai-rfi-2025#p0018:0",
+   "doc_id": "nitrd-90fr9088-semianalysis-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.0756,
+    "policy": 0.0205,
+    "testimony": 0.0247,
+    "value": 0.8791
+   },
+   "ft_all_seed2": {
+    "fact": 0.061000000685453415,
+    "policy": 0.09200000017881393,
+    "testimony": 0.00800000037997961,
+    "value": 0.8379999995231628
+   }
+  },
+  {
+   "id": "E106",
+   "stratum": "hard_neither",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-corning-ai-rfi-2025#p0010:427",
+   "doc_id": "nitrd-90fr9088-corning-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.3251,
+    "policy": 0.0484,
+    "testimony": 0.1443,
+    "value": 0.4823
+   },
+   "ft_all_seed2": {
+    "fact": 0.16699999570846558,
+    "policy": 0.09700000286102295,
+    "testimony": 0.02500000037252903,
+    "value": 0.7120000123977661
+   }
+  },
+  {
+   "id": "E107",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-vermillio-ai-rfi-2025#p0031:128",
+   "doc_id": "nitrd-90fr9088-vermillio-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.0019,
+    "policy": 0.0456,
+    "testimony": 0.0008,
+    "value": 0.9516
+   },
+   "ft_all_seed2": {
+    "fact": 0.00800000037997961,
+    "policy": 0.628000020980835,
+    "testimony": 0.003000000026077032,
+    "value": 0.3619999885559082
+   }
+  },
+  {
+   "id": "E108",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-innocense-project-ai-rfi-2025#p0022:103",
+   "doc_id": "nitrd-90fr9088-innocense-project-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.0008,
+    "policy": 0.0001,
+    "testimony": 0.0002,
+    "value": 0.9989
+   },
+   "ft_all_seed2": {
+    "fact": 0.004999999888241291,
+    "policy": 0.0010000000474974513,
+    "testimony": 0.0,
+    "value": 0.9929999709129333
+   }
+  },
+  {
+   "id": "E109",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-ai-rfi-2025-1387#p0013:31",
+   "doc_id": "nitrd-90fr9088-ai-rfi-2025-1387",
+   "hw2": {
+    "fact": 0.2013,
+    "policy": 0.0486,
+    "testimony": 0.0118,
+    "value": 0.7383
+   },
+   "ft_all_seed2": {
+    "fact": 0.28700000047683716,
+    "policy": 0.03200000151991844,
+    "testimony": 0.008999999612569809,
+    "value": 0.6710000038146973
+   }
+  },
+  {
+   "id": "E110",
+   "stratum": "hard_hw2_only",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-ai-rfi-2025-3147#p0127:0",
+   "doc_id": "nitrd-90fr9088-ai-rfi-2025-3147",
+   "hw2": {
+    "fact": 0.0217,
+    "policy": 0.7575,
+    "testimony": 0.0027,
+    "value": 0.2181
+   },
+   "ft_all_seed2": {
+    "fact": 0.06300000101327896,
+    "policy": 0.33899998664855957,
+    "testimony": 0.006000000052154064,
+    "value": 0.5920000076293945
+   }
+  },
+  {
+   "id": "E111",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-ai-rfi-2025-3221#p0045:510",
+   "doc_id": "nitrd-90fr9088-ai-rfi-2025-3221",
+   "hw2": {
+    "fact": 0.0308,
+    "policy": 0.402,
+    "testimony": 0.009,
+    "value": 0.5582
+   },
+   "ft_all_seed2": {
+    "fact": 0.029999999329447746,
+    "policy": 0.32199999690055847,
+    "testimony": 0.003000000026077032,
+    "value": 0.6439999938011169
+   }
+  },
+  {
+   "id": "E112",
+   "stratum": "hard_ft_only",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-ai2030-ai-rfi-2025#p0050:643",
+   "doc_id": "nitrd-90fr9088-ai2030-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.0245,
+    "policy": 0.1739,
+    "testimony": 0.0009,
+    "value": 0.8007
+   },
+   "ft_all_seed2": {
+    "fact": 0.010999999940395355,
+    "policy": 0.8709999918937683,
+    "testimony": 0.0010000000474974513,
+    "value": 0.11699999868869781
+   }
+  },
+  {
+   "id": "E113",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-naw-ai-rfi-2025#p0039:155",
+   "doc_id": "nitrd-90fr9088-naw-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.0126,
+    "policy": 0.1884,
+    "testimony": 0.0026,
+    "value": 0.7964
+   },
+   "ft_all_seed2": {
+    "fact": 0.006000000052154064,
+    "policy": 0.9480000138282776,
+    "testimony": 0.0010000000474974513,
+    "value": 0.04399999976158142
+   }
+  },
+  {
+   "id": "E114",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-us-chamber-of-commerce-ai-rfi-2025#p0045:300",
+   "doc_id": "nitrd-90fr9088-us-chamber-of-commerce-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.1815,
+    "policy": 0.2419,
+    "testimony": 0.2561,
+    "value": 0.3205
+   },
+   "ft_all_seed2": {
+    "fact": 0.35499998927116394,
+    "policy": 0.20800000429153442,
+    "testimony": 0.2070000022649765,
+    "value": 0.2290000021457672
+   }
+  },
+  {
+   "id": "E115",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-ai-rfi-2025-1349#p0005:0",
+   "doc_id": "nitrd-90fr9088-ai-rfi-2025-1349",
+   "hw2": {
+    "fact": 0.0547,
+    "policy": 0.0601,
+    "testimony": 0.0847,
+    "value": 0.8005
+   },
+   "ft_all_seed2": {
+    "fact": 0.029999999329447746,
+    "policy": 0.12999999523162842,
+    "testimony": 0.00800000037997961,
+    "value": 0.8320000171661377
+   }
+  },
+  {
+   "id": "E116",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-lubrizol-ai-rfi-2025#p0022:558",
+   "doc_id": "nitrd-90fr9088-lubrizol-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.0719,
+    "policy": 0.0023,
+    "testimony": 0.0105,
+    "value": 0.9153
+   },
+   "ft_all_seed2": {
+    "fact": 0.04899999871850014,
+    "policy": 0.012000000104308128,
+    "testimony": 0.004000000189989805,
+    "value": 0.9350000023841858
+   }
+  },
+  {
+   "id": "E117",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-ai-rfi-2025-3147#p0136:449",
+   "doc_id": "nitrd-90fr9088-ai-rfi-2025-3147",
+   "hw2": {
+    "fact": 0.0053,
+    "policy": 0.8498,
+    "testimony": 0.0004,
+    "value": 0.1445
+   },
+   "ft_all_seed2": {
+    "fact": 0.003000000026077032,
+    "policy": 0.9800000190734863,
+    "testimony": 0.0010000000474974513,
+    "value": 0.01600000075995922
+   }
+  },
+  {
+   "id": "E118",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-alteryx-ai-rfi-2025#p0002:0",
+   "doc_id": "nitrd-90fr9088-alteryx-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.0774,
+    "policy": 0.0139,
+    "testimony": 0.0364,
+    "value": 0.8723
+   },
+   "ft_all_seed2": {
+    "fact": 0.03799999877810478,
+    "policy": 0.026000000536441803,
+    "testimony": 0.007000000216066837,
+    "value": 0.9300000071525574
+   }
+  },
+  {
+   "id": "E119",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-ai-rfi-2025-1555#p0011:600",
+   "doc_id": "nitrd-90fr9088-ai-rfi-2025-1555",
+   "hw2": {
+    "fact": 0.0107,
+    "policy": 0.0064,
+    "testimony": 0.0013,
+    "value": 0.9817
+   },
+   "ft_all_seed2": {
+    "fact": 0.010999999940395355,
+    "policy": 0.008999999612569809,
+    "testimony": 0.0020000000949949026,
+    "value": 0.9779999852180481
+   }
+  },
+  {
+   "id": "E120",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-anote-ai-rfi-2025#p0012:180",
+   "doc_id": "nitrd-90fr9088-anote-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.3695,
+    "policy": 0.031,
+    "testimony": 0.0792,
+    "value": 0.5203
+   },
+   "ft_all_seed2": {
+    "fact": 0.11500000208616257,
+    "policy": 0.09300000220537186,
+    "testimony": 0.013000000268220901,
+    "value": 0.7789999842643738
+   }
+  },
+  {
+   "id": "E121",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-rikkalaw-ai-rfi-2025#p0003:0",
+   "doc_id": "nitrd-90fr9088-rikkalaw-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.0471,
+    "policy": 0.2159,
+    "testimony": 0.0224,
+    "value": 0.7146
+   },
+   "ft_all_seed2": {
+    "fact": 0.3610000014305115,
+    "policy": 0.07000000029802322,
+    "testimony": 0.023000000044703484,
+    "value": 0.5460000038146973
+   }
+  },
+  {
+   "id": "E122",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-advamed-ai-rfi-2025#p0027:0",
+   "doc_id": "nitrd-90fr9088-advamed-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.2538,
+    "policy": 0.041,
+    "testimony": 0.1791,
+    "value": 0.5261
+   },
+   "ft_all_seed2": {
+    "fact": 0.10899999737739563,
+    "policy": 0.20499999821186066,
+    "testimony": 0.017000000923871994,
+    "value": 0.6679999828338623
+   }
+  },
+  {
+   "id": "E123",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-am-ai-rfi-2025#p0004:444",
+   "doc_id": "nitrd-90fr9088-am-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.3379,
+    "policy": 0.183,
+    "testimony": 0.0068,
+    "value": 0.4722
+   },
+   "ft_all_seed2": {
+    "fact": 0.5199999809265137,
+    "policy": 0.03099999949336052,
+    "testimony": 0.004999999888241291,
+    "value": 0.4449999928474426
+   }
+  },
+  {
+   "id": "E124",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-ai-rfi-2025-1387#p0082:0",
+   "doc_id": "nitrd-90fr9088-ai-rfi-2025-1387",
+   "hw2": {
+    "fact": 0.0949,
+    "policy": 0.0473,
+    "testimony": 0.0019,
+    "value": 0.8559
+   },
+   "ft_all_seed2": {
+    "fact": 0.03799999877810478,
+    "policy": 0.008999999612569809,
+    "testimony": 0.0010000000474974513,
+    "value": 0.9520000219345093
+   }
+  },
+  {
+   "id": "E125",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-ai-rfi-2025-1420#p0006:0",
+   "doc_id": "nitrd-90fr9088-ai-rfi-2025-1420",
+   "hw2": {
+    "fact": 0.0471,
+    "policy": 0.2159,
+    "testimony": 0.0224,
+    "value": 0.7146
+   },
+   "ft_all_seed2": {
+    "fact": 0.3610000014305115,
+    "policy": 0.07000000029802322,
+    "testimony": 0.023000000044703484,
+    "value": 0.5460000038146973
+   }
+  },
+  {
+   "id": "E126",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-ai-rfi-2025-1322#p0002:0",
+   "doc_id": "nitrd-90fr9088-ai-rfi-2025-1322",
+   "hw2": {
+    "fact": 0.3351,
+    "policy": 0.0927,
+    "testimony": 0.0643,
+    "value": 0.5078
+   },
+   "ft_all_seed2": {
+    "fact": 0.3499999940395355,
+    "policy": 0.10199999809265137,
+    "testimony": 0.40400001406669617,
+    "value": 0.14399999380111694
+   }
+  },
+  {
+   "id": "E127",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-aisafetyinitiative-ai-rfi-2025#p0185:277",
+   "doc_id": "nitrd-90fr9088-aisafetyinitiative-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.053,
+    "policy": 0.0567,
+    "testimony": 0.1932,
+    "value": 0.6971
+   },
+   "ft_all_seed2": {
+    "fact": 0.5730000138282776,
+    "policy": 0.0689999982714653,
+    "testimony": 0.13699999451637268,
+    "value": 0.22200000286102295
+   }
+  },
+  {
+   "id": "E128",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-priya-donti-ai-rfi-2025#p0035:86",
+   "doc_id": "nitrd-90fr9088-priya-donti-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.113,
+    "policy": 0.1077,
+    "testimony": 0.0037,
+    "value": 0.7756
+   },
+   "ft_all_seed2": {
+    "fact": 0.052000001072883606,
+    "policy": 0.5550000071525574,
+    "testimony": 0.0020000000949949026,
+    "value": 0.39100000262260437
+   }
+  },
+  {
+   "id": "E129",
+   "stratum": "hard_hw2_only",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-workday-rfi-2025#p0017:172",
+   "doc_id": "nitrd-90fr9088-workday-rfi-2025",
+   "hw2": {
+    "fact": 0.0196,
+    "policy": 0.5528,
+    "testimony": 0.0035,
+    "value": 0.4242
+   },
+   "ft_all_seed2": {
+    "fact": 0.10199999809265137,
+    "policy": 0.19499999284744263,
+    "testimony": 0.004000000189989805,
+    "value": 0.6980000138282776
+   }
+  },
+  {
+   "id": "E130",
+   "stratum": "hard_ft_only",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-eewdf-ai-rfi-2025#p0023:538",
+   "doc_id": "nitrd-90fr9088-eewdf-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.0427,
+    "policy": 0.2433,
+    "testimony": 0.0059,
+    "value": 0.7081
+   },
+   "ft_all_seed2": {
+    "fact": 0.007000000216066837,
+    "policy": 0.9459999799728394,
+    "testimony": 0.0010000000474974513,
+    "value": 0.04500000178813934
+   }
+  },
+  {
+   "id": "E131",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-njedge-ai-rfi-2025#p0021:128",
+   "doc_id": "nitrd-90fr9088-njedge-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.0044,
+    "policy": 0.0865,
+    "testimony": 0.0012,
+    "value": 0.9079
+   },
+   "ft_all_seed2": {
+    "fact": 0.007000000216066837,
+    "policy": 0.0430000014603138,
+    "testimony": 0.0010000000474974513,
+    "value": 0.9490000009536743
+   }
+  },
+  {
+   "id": "E132",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-wwics-ai-rfi-2025#p0005:145",
+   "doc_id": "nitrd-90fr9088-wwics-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.0304,
+    "policy": 0.1202,
+    "testimony": 0.0027,
+    "value": 0.8467
+   },
+   "ft_all_seed2": {
+    "fact": 0.057999998331069946,
+    "policy": 0.0989999994635582,
+    "testimony": 0.0020000000949949026,
+    "value": 0.8410000205039978
+   }
+  },
+  {
+   "id": "E133",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-credtent-rfi-2025#p0029:0",
+   "doc_id": "nitrd-90fr9088-credtent-rfi-2025",
+   "hw2": {
+    "fact": 0.1277,
+    "policy": 0.1215,
+    "testimony": 0.022,
+    "value": 0.7288
+   },
+   "ft_all_seed2": {
+    "fact": 0.03200000151991844,
+    "policy": 0.07400000095367432,
+    "testimony": 0.003000000026077032,
+    "value": 0.890999972820282
+   }
+  },
+  {
+   "id": "E134",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-windborne-ai-rfi-2025#p0058:456",
+   "doc_id": "nitrd-90fr9088-windborne-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.4853,
+    "policy": 0.0525,
+    "testimony": 0.0582,
+    "value": 0.4041
+   },
+   "ft_all_seed2": {
+    "fact": 0.3499999940395355,
+    "policy": 0.03099999949336052,
+    "testimony": 0.004000000189989805,
+    "value": 0.6150000095367432
+   }
+  },
+  {
+   "id": "E135",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-c4ip-rfi-2025#p0105:0",
+   "doc_id": "nitrd-90fr9088-c4ip-rfi-2025",
+   "hw2": {
+    "fact": 0.0485,
+    "policy": 0.22,
+    "testimony": 0.0036,
+    "value": 0.7279
+   },
+   "ft_all_seed2": {
+    "fact": 0.006000000052154064,
+    "policy": 0.9860000014305115,
+    "testimony": 0.0010000000474974513,
+    "value": 0.007000000216066837
+   }
+  },
+  {
+   "id": "E136",
+   "stratum": "hard_ft_only",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-priya-donti-ai-rfi-2025#p0004:217",
+   "doc_id": "nitrd-90fr9088-priya-donti-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.0353,
+    "policy": 0.0289,
+    "testimony": 0.0032,
+    "value": 0.9327
+   },
+   "ft_all_seed2": {
+    "fact": 0.054999999701976776,
+    "policy": 0.6980000138282776,
+    "testimony": 0.003000000026077032,
+    "value": 0.24400000274181366
+   }
+  },
+  {
+   "id": "E137",
+   "stratum": "hard_ft_only",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-pmc-ai-rfi-2025#p0012:6",
+   "doc_id": "nitrd-90fr9088-pmc-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.1827,
+    "policy": 0.0968,
+    "testimony": 0.0123,
+    "value": 0.7081
+   },
+   "ft_all_seed2": {
+    "fact": 0.013000000268220901,
+    "policy": 0.902999997138977,
+    "testimony": 0.0010000000474974513,
+    "value": 0.08299999684095383
+   }
+  },
+  {
+   "id": "E138",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-ds4everyone-ai-rfi-2025#p0018:765",
+   "doc_id": "nitrd-90fr9088-ds4everyone-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.0132,
+    "policy": 0.1107,
+    "testimony": 0.0086,
+    "value": 0.8675
+   },
+   "ft_all_seed2": {
+    "fact": 0.03200000151991844,
+    "policy": 0.17499999701976776,
+    "testimony": 0.006000000052154064,
+    "value": 0.7870000004768372
+   }
+  },
+  {
+   "id": "E139",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-siemens-ai-rfi-2025#p0037:0",
+   "doc_id": "nitrd-90fr9088-siemens-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.6392,
+    "policy": 0.0121,
+    "testimony": 0.0166,
+    "value": 0.3321
+   },
+   "ft_all_seed2": {
+    "fact": 0.32499998807907104,
+    "policy": 0.017999999225139618,
+    "testimony": 0.02199999988079071,
+    "value": 0.6349999904632568
+   }
+  },
+  {
+   "id": "E140",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-ai-rfi-2025-1400#p0066:52",
+   "doc_id": "nitrd-90fr9088-ai-rfi-2025-1400",
+   "hw2": {
+    "fact": 0.1758,
+    "policy": 0.0054,
+    "testimony": 0.5412,
+    "value": 0.2775
+   },
+   "ft_all_seed2": {
+    "fact": 0.6330000162124634,
+    "policy": 0.007000000216066837,
+    "testimony": 0.12200000137090683,
+    "value": 0.23800000548362732
+   }
+  },
+  {
+   "id": "E141",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-vantage-ai-rfi-2025#p0012:497",
+   "doc_id": "nitrd-90fr9088-vantage-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.0377,
+    "policy": 0.0073,
+    "testimony": 0.0669,
+    "value": 0.8881
+   },
+   "ft_all_seed2": {
+    "fact": 0.05299999937415123,
+    "policy": 0.05000000074505806,
+    "testimony": 0.006000000052154064,
+    "value": 0.890999972820282
+   }
+  },
+  {
+   "id": "E142",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-ai-in-gov-council-ai-rfi-2025#p0058:178",
+   "doc_id": "nitrd-90fr9088-ai-in-gov-council-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.2176,
+    "policy": 0.013,
+    "testimony": 0.1439,
+    "value": 0.6254
+   },
+   "ft_all_seed2": {
+    "fact": 0.10899999737739563,
+    "policy": 0.06199999898672104,
+    "testimony": 0.02500000037252903,
+    "value": 0.8029999732971191
+   }
+  },
+  {
+   "id": "E143",
+   "stratum": "hard_ft_only",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-wwics-ai-rfi-2025#p0030:565",
+   "doc_id": "nitrd-90fr9088-wwics-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.0412,
+    "policy": 0.1039,
+    "testimony": 0.005,
+    "value": 0.8499
+   },
+   "ft_all_seed2": {
+    "fact": 0.010999999940395355,
+    "policy": 0.9290000200271606,
+    "testimony": 0.0020000000949949026,
+    "value": 0.05900000035762787
+   }
+  },
+  {
+   "id": "E144",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-ctia-ai-rfi-2025#p0035:0",
+   "doc_id": "nitrd-90fr9088-ctia-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.008,
+    "policy": 0.8754,
+    "testimony": 0.0007,
+    "value": 0.1159
+   },
+   "ft_all_seed2": {
+    "fact": 0.00800000037997961,
+    "policy": 0.9309999942779541,
+    "testimony": 0.0010000000474974513,
+    "value": 0.05999999865889549
+   }
+  },
+  {
+   "id": "E145",
+   "stratum": "hard_neither",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-nam-ai-rfi-2025#p0043:0",
+   "doc_id": "nitrd-90fr9088-nam-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.1905,
+    "policy": 0.1019,
+    "testimony": 0.0283,
+    "value": 0.6793
+   },
+   "ft_all_seed2": {
+    "fact": 0.18700000643730164,
+    "policy": 0.20000000298023224,
+    "testimony": 0.007000000216066837,
+    "value": 0.6060000061988831
+   }
+  },
+  {
+   "id": "E146",
+   "stratum": "hard_ft_only",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-siemens-ai-rfi-2025#p0067:309",
+   "doc_id": "nitrd-90fr9088-siemens-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.0236,
+    "policy": 0.0928,
+    "testimony": 0.0112,
+    "value": 0.8724
+   },
+   "ft_all_seed2": {
+    "fact": 0.010999999940395355,
+    "policy": 0.7120000123977661,
+    "testimony": 0.0020000000949949026,
+    "value": 0.2750000059604645
+   }
+  },
+  {
+   "id": "E147",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-aaai-ai-rfi-2025#p0007:97",
+   "doc_id": "nitrd-90fr9088-aaai-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.0237,
+    "policy": 0.046,
+    "testimony": 0.0032,
+    "value": 0.927
+   },
+   "ft_all_seed2": {
+    "fact": 0.04500000178813934,
+    "policy": 0.1809999942779541,
+    "testimony": 0.004000000189989805,
+    "value": 0.7710000276565552
+   }
+  },
+  {
+   "id": "E148",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-the-future-society-ai-rfi-2025#p0013:190",
+   "doc_id": "nitrd-90fr9088-the-future-society-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.4641,
+    "policy": 0.1409,
+    "testimony": 0.0185,
+    "value": 0.3764
+   },
+   "ft_all_seed2": {
+    "fact": 0.16500000655651093,
+    "policy": 0.4050000011920929,
+    "testimony": 0.010999999940395355,
+    "value": 0.4189999997615814
+   }
+  },
+  {
+   "id": "E149",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-cohere-ai-rfi-2025#p0027:259",
+   "doc_id": "nitrd-90fr9088-cohere-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.0198,
+    "policy": 0.1922,
+    "testimony": 0.0023,
+    "value": 0.7857
+   },
+   "ft_all_seed2": {
+    "fact": 0.014999999664723873,
+    "policy": 0.8100000023841858,
+    "testimony": 0.0020000000949949026,
+    "value": 0.17299999296665192
+   }
+  },
+  {
+   "id": "E150",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-eewdf-ai-rfi-2025#p0043:179",
+   "doc_id": "nitrd-90fr9088-eewdf-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.0116,
+    "policy": 0.0273,
+    "testimony": 0.0302,
+    "value": 0.9309
+   },
+   "ft_all_seed2": {
+    "fact": 0.019999999552965164,
+    "policy": 0.06599999964237213,
+    "testimony": 0.014999999664723873,
+    "value": 0.8980000019073486
+   }
+  },
+  {
+   "id": "E151",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-ochin-ai-rfi-2025#p0020:0",
+   "doc_id": "nitrd-90fr9088-ochin-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.2287,
+    "policy": 0.0064,
+    "testimony": 0.1346,
+    "value": 0.6304
+   },
+   "ft_all_seed2": {
+    "fact": 0.21299999952316284,
+    "policy": 0.035999998450279236,
+    "testimony": 0.006000000052154064,
+    "value": 0.7450000047683716
+   }
+  },
+  {
+   "id": "E152",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-ari2-ai-rfi-2025#p0014:0",
+   "doc_id": "nitrd-90fr9088-ari2-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.2297,
+    "policy": 0.2059,
+    "testimony": 0.0372,
+    "value": 0.5271
+   },
+   "ft_all_seed2": {
+    "fact": 0.5329999923706055,
+    "policy": 0.125,
+    "testimony": 0.0820000022649765,
+    "value": 0.25999999046325684
+   }
+  },
+  {
+   "id": "E153",
+   "stratum": "hard_hw2_only",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-epic-rfi-2025#p0023:197",
+   "doc_id": "nitrd-90fr9088-epic-rfi-2025",
+   "hw2": {
+    "fact": 0.2978,
+    "policy": 0.4694,
+    "testimony": 0.0114,
+    "value": 0.2214
+   },
+   "ft_all_seed2": {
+    "fact": 0.5299999713897705,
+    "policy": 0.3529999852180481,
+    "testimony": 0.009999999776482582,
+    "value": 0.10700000077486038
+   }
+  },
+  {
+   "id": "E154",
+   "stratum": "hard_neither",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-ai-rfi-2025-1555#p0016:0",
+   "doc_id": "nitrd-90fr9088-ai-rfi-2025-1555",
+   "hw2": {
+    "fact": 0.0457,
+    "policy": 0.0572,
+    "testimony": 0.0167,
+    "value": 0.8804
+   },
+   "ft_all_seed2": {
+    "fact": 0.01899999938905239,
+    "policy": 0.04500000178813934,
+    "testimony": 0.0020000000949949026,
+    "value": 0.9340000152587891
+   }
+  },
+  {
+   "id": "E155",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-additiveai-ai-rfi-2025#p0005:0",
+   "doc_id": "nitrd-90fr9088-additiveai-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.1407,
+    "policy": 0.0357,
+    "testimony": 0.0308,
+    "value": 0.7927
+   },
+   "ft_all_seed2": {
+    "fact": 0.028999999165534973,
+    "policy": 0.020999999716877937,
+    "testimony": 0.003000000026077032,
+    "value": 0.9470000267028809
+   }
+  },
+  {
+   "id": "E156",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-ai-healthcare-coalition-ai-rfi-2025#p0034:0",
+   "doc_id": "nitrd-90fr9088-ai-healthcare-coalition-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.4028,
+    "policy": 0.0803,
+    "testimony": 0.0546,
+    "value": 0.4623
+   },
+   "ft_all_seed2": {
+    "fact": 0.24400000274181366,
+    "policy": 0.014000000432133675,
+    "testimony": 0.008999999612569809,
+    "value": 0.7329999804496765
+   }
+  },
+  {
+   "id": "E157",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-frc-ai-rfi-2025#p0010:106",
+   "doc_id": "nitrd-90fr9088-frc-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.0109,
+    "policy": 0.0091,
+    "testimony": 0.0123,
+    "value": 0.9676
+   },
+   "ft_all_seed2": {
+    "fact": 0.004999999888241291,
+    "policy": 0.004999999888241291,
+    "testimony": 0.0010000000474974513,
+    "value": 0.9879999756813049
+   }
+  },
+  {
+   "id": "E158",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-advamed-ai-rfi-2025#p0021:623",
+   "doc_id": "nitrd-90fr9088-advamed-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.4521,
+    "policy": 0.0467,
+    "testimony": 0.0428,
+    "value": 0.4584
+   },
+   "ft_all_seed2": {
+    "fact": 0.0560000017285347,
+    "policy": 0.012000000104308128,
+    "testimony": 0.0020000000949949026,
+    "value": 0.9290000200271606
+   }
+  },
+  {
+   "id": "E159",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-martaalistudios-ai-rfi-2025#p0009:293",
+   "doc_id": "nitrd-90fr9088-martaalistudios-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.1656,
+    "policy": 0.0637,
+    "testimony": 0.0227,
+    "value": 0.7479
+   },
+   "ft_all_seed2": {
+    "fact": 0.013000000268220901,
+    "policy": 0.10599999874830246,
+    "testimony": 0.0020000000949949026,
+    "value": 0.8790000081062317
+   }
+  },
+  {
+   "id": "E160",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-ai-in-gov-council-ai-rfi-2025#p0004:0",
+   "doc_id": "nitrd-90fr9088-ai-in-gov-council-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.1206,
+    "policy": 0.0482,
+    "testimony": 0.0464,
+    "value": 0.7848
+   },
+   "ft_all_seed2": {
+    "fact": 0.03700000047683716,
+    "policy": 0.0989999994635582,
+    "testimony": 0.006000000052154064,
+    "value": 0.8579999804496765
+   }
+  },
+  {
+   "id": "E161",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-transluce-ai-rfi-2025#p0005:0",
+   "doc_id": "nitrd-90fr9088-transluce-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.0738,
+    "policy": 0.0398,
+    "testimony": 0.0046,
+    "value": 0.8817
+   },
+   "ft_all_seed2": {
+    "fact": 0.03200000151991844,
+    "policy": 0.014000000432133675,
+    "testimony": 0.0020000000949949026,
+    "value": 0.9520000219345093
+   }
+  },
+  {
+   "id": "E162",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-wwics-ai-rfi-2025#p0017:136",
+   "doc_id": "nitrd-90fr9088-wwics-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.1116,
+    "policy": 0.0111,
+    "testimony": 0.0235,
+    "value": 0.8538
+   },
+   "ft_all_seed2": {
+    "fact": 0.039000000804662704,
+    "policy": 0.00800000037997961,
+    "testimony": 0.010999999940395355,
+    "value": 0.9430000185966492
+   }
+  },
+  {
+   "id": "E163",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-ultrapass-ai-rfi-2025#p0002:149",
+   "doc_id": "nitrd-90fr9088-ultrapass-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.1767,
+    "policy": 0.0207,
+    "testimony": 0.0296,
+    "value": 0.7731
+   },
+   "ft_all_seed2": {
+    "fact": 0.02500000037252903,
+    "policy": 0.007000000216066837,
+    "testimony": 0.0010000000474974513,
+    "value": 0.9660000205039978
+   }
+  },
+  {
+   "id": "E164",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-ethical-ai-training-rfi-2025#p0027:0",
+   "doc_id": "nitrd-90fr9088-ethical-ai-training-rfi-2025",
+   "hw2": {
+    "fact": 0.0181,
+    "policy": 0.2348,
+    "testimony": 0.0146,
+    "value": 0.7325
+   },
+   "ft_all_seed2": {
+    "fact": 0.052000001072883606,
+    "policy": 0.24799999594688416,
+    "testimony": 0.004000000189989805,
+    "value": 0.6959999799728394
+   }
+  },
+  {
+   "id": "E165",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-gci-ai-rfi-2025#p0031:145",
+   "doc_id": "nitrd-90fr9088-gci-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.1957,
+    "policy": 0.5326,
+    "testimony": 0.0778,
+    "value": 0.1939
+   },
+   "ft_all_seed2": {
+    "fact": 0.5230000019073486,
+    "policy": 0.22699999809265137,
+    "testimony": 0.14800000190734863,
+    "value": 0.10300000011920929
+   }
+  },
+  {
+   "id": "E166",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-c4ip-rfi-2025#p0042:361",
+   "doc_id": "nitrd-90fr9088-c4ip-rfi-2025",
+   "hw2": {
+    "fact": 0.0071,
+    "policy": 0.0109,
+    "testimony": 0.0046,
+    "value": 0.9774
+   },
+   "ft_all_seed2": {
+    "fact": 0.017000000923871994,
+    "policy": 0.03099999949336052,
+    "testimony": 0.003000000026077032,
+    "value": 0.9490000009536743
+   }
+  },
+  {
+   "id": "E167",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-hfes-rfi-2025#p0012:1127",
+   "doc_id": "nitrd-90fr9088-hfes-rfi-2025",
+   "hw2": {
+    "fact": 0.3473,
+    "policy": 0.3067,
+    "testimony": 0.0427,
+    "value": 0.3034
+   },
+   "ft_all_seed2": {
+    "fact": 0.17599999904632568,
+    "policy": 0.1340000033378601,
+    "testimony": 0.026000000536441803,
+    "value": 0.6639999747276306
+   }
+  },
+  {
+   "id": "E168",
+   "stratum": "hard_ft_only",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-responsible-innovation-labs-ai-rfi-2025#p0019:249",
+   "doc_id": "nitrd-90fr9088-responsible-innovation-labs-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.0317,
+    "policy": 0.4079,
+    "testimony": 0.0037,
+    "value": 0.5566
+   },
+   "ft_all_seed2": {
+    "fact": 0.006000000052154064,
+    "policy": 0.9779999852180481,
+    "testimony": 0.0010000000474974513,
+    "value": 0.014000000432133675
+   }
+  },
+  {
+   "id": "E169",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-ai-rfi-2025-1443#p0008:0",
+   "doc_id": "nitrd-90fr9088-ai-rfi-2025-1443",
+   "hw2": {
+    "fact": 0.0621,
+    "policy": 0.0345,
+    "testimony": 0.0035,
+    "value": 0.8999
+   },
+   "ft_all_seed2": {
+    "fact": 0.04500000178813934,
+    "policy": 0.02500000037252903,
+    "testimony": 0.003000000026077032,
+    "value": 0.9269999861717224
+   }
+  },
+  {
+   "id": "E170",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-siam-ai-rfi-2025#p0021:220",
+   "doc_id": "nitrd-90fr9088-siam-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.0508,
+    "policy": 0.0798,
+    "testimony": 0.0192,
+    "value": 0.8502
+   },
+   "ft_all_seed2": {
+    "fact": 0.004999999888241291,
+    "policy": 0.9789999723434448,
+    "testimony": 0.0010000000474974513,
+    "value": 0.014999999664723873
+   }
+  },
+  {
+   "id": "E171",
+   "stratum": "hard_ft_only",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-nathan-favini-ai-rfi-2025#p0011:0",
+   "doc_id": "nitrd-90fr9088-nathan-favini-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.1694,
+    "policy": 0.0109,
+    "testimony": 0.0651,
+    "value": 0.7545
+   },
+   "ft_all_seed2": {
+    "fact": 0.019999999552965164,
+    "policy": 0.902999997138977,
+    "testimony": 0.003000000026077032,
+    "value": 0.07400000095367432
+   }
+  },
+  {
+   "id": "E172",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-ai-rfi-2025-1357#p0016:0",
+   "doc_id": "nitrd-90fr9088-ai-rfi-2025-1357",
+   "hw2": {
+    "fact": 0.1763,
+    "policy": 0.0029,
+    "testimony": 0.1981,
+    "value": 0.6228
+   },
+   "ft_all_seed2": {
+    "fact": 0.2370000034570694,
+    "policy": 0.017000000923871994,
+    "testimony": 0.02199999988079071,
+    "value": 0.7250000238418579
+   }
+  },
+  {
+   "id": "E173",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-assoc-of-american-publishers-ai-rfi-2025#p0005:0",
+   "doc_id": "nitrd-90fr9088-assoc-of-american-publishers-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.0424,
+    "policy": 0.0191,
+    "testimony": 0.0076,
+    "value": 0.9309
+   },
+   "ft_all_seed2": {
+    "fact": 0.023000000044703484,
+    "policy": 0.052000001072883606,
+    "testimony": 0.00800000037997961,
+    "value": 0.9169999957084656
+   }
+  },
+  {
+   "id": "E174",
+   "stratum": "hard_hw2_only",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-codeorg-rfi-2025#p0024:0",
+   "doc_id": "nitrd-90fr9088-codeorg-rfi-2025",
+   "hw2": {
+    "fact": 0.0552,
+    "policy": 0.6997,
+    "testimony": 0.0041,
+    "value": 0.241
+   },
+   "ft_all_seed2": {
+    "fact": 0.017999999225139618,
+    "policy": 0.029999999329447746,
+    "testimony": 0.0010000000474974513,
+    "value": 0.9509999752044678
+   }
+  },
+  {
+   "id": "E175",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-ai-rfi-2025-9586#p0018:0",
+   "doc_id": "nitrd-90fr9088-ai-rfi-2025-9586",
+   "hw2": {
+    "fact": 0.0373,
+    "policy": 0.0151,
+    "testimony": 0.0349,
+    "value": 0.9127
+   },
+   "ft_all_seed2": {
+    "fact": 0.2370000034570694,
+    "policy": 0.09700000286102295,
+    "testimony": 0.050999999046325684,
+    "value": 0.6140000224113464
+   }
+  },
+  {
+   "id": "E176",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-tech-policy-institute-cornell-university-rfi-2025#p0003:143",
+   "doc_id": "nitrd-90fr9088-tech-policy-institute-cornell-university-rfi-2025",
+   "hw2": {
+    "fact": 0.0663,
+    "policy": 0.0011,
+    "testimony": 0.0072,
+    "value": 0.9254
+   },
+   "ft_all_seed2": {
+    "fact": 0.07800000160932541,
+    "policy": 0.03200000151991844,
+    "testimony": 0.00800000037997961,
+    "value": 0.8809999823570251
+   }
+  },
+  {
+   "id": "E177",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-ncai-ai-rfi-2025#p0014:0",
+   "doc_id": "nitrd-90fr9088-ncai-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.0158,
+    "policy": 0.0877,
+    "testimony": 0.0123,
+    "value": 0.8842
+   },
+   "ft_all_seed2": {
+    "fact": 0.028999999165534973,
+    "policy": 0.019999999552965164,
+    "testimony": 0.003000000026077032,
+    "value": 0.9480000138282776
+   }
+  },
+  {
+   "id": "E178",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-ai-rfi-2025-1555#p0035:248",
+   "doc_id": "nitrd-90fr9088-ai-rfi-2025-1555",
+   "hw2": {
+    "fact": 0.4401,
+    "policy": 0.0096,
+    "testimony": 0.0435,
+    "value": 0.5069
+   },
+   "ft_all_seed2": {
+    "fact": 0.47699999809265137,
+    "policy": 0.004000000189989805,
+    "testimony": 0.020999999716877937,
+    "value": 0.49799999594688416
+   }
+  },
+  {
+   "id": "E179",
+   "stratum": "hard_neither",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-mlcommons-ai-rfi-2025#p0017:518",
+   "doc_id": "nitrd-90fr9088-mlcommons-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.0111,
+    "policy": 0.0352,
+    "testimony": 0.0004,
+    "value": 0.9532
+   },
+   "ft_all_seed2": {
+    "fact": 0.03500000014901161,
+    "policy": 0.0560000017285347,
+    "testimony": 0.0010000000474974513,
+    "value": 0.9079999923706055
+   }
+  },
+  {
+   "id": "E180",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-pmc-ai-rfi-2025#p0020:0",
+   "doc_id": "nitrd-90fr9088-pmc-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.1222,
+    "policy": 0.1664,
+    "testimony": 0.1052,
+    "value": 0.6062
+   },
+   "ft_all_seed2": {
+    "fact": 0.06300000101327896,
+    "policy": 0.3100000023841858,
+    "testimony": 0.019999999552965164,
+    "value": 0.6079999804496765
+   }
+  },
+  {
+   "id": "E181",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-nam-ai-rfi-2025#p0050:190",
+   "doc_id": "nitrd-90fr9088-nam-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.0152,
+    "policy": 0.0162,
+    "testimony": 0.0035,
+    "value": 0.9651
+   },
+   "ft_all_seed2": {
+    "fact": 0.01600000075995922,
+    "policy": 0.007000000216066837,
+    "testimony": 0.0010000000474974513,
+    "value": 0.9760000109672546
+   }
+  },
+  {
+   "id": "E182",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-ai-rfi-2025-1322#p0042:0",
+   "doc_id": "nitrd-90fr9088-ai-rfi-2025-1322",
+   "hw2": {
+    "fact": 0.5202,
+    "policy": 0.01,
+    "testimony": 0.0686,
+    "value": 0.4011
+   },
+   "ft_all_seed2": {
+    "fact": 0.3889999985694885,
+    "policy": 0.032999999821186066,
+    "testimony": 0.027000000700354576,
+    "value": 0.5509999990463257
+   }
+  },
+  {
+   "id": "E183",
+   "stratum": "hard_neither",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-lubrizol-ai-rfi-2025#p0023:539",
+   "doc_id": "nitrd-90fr9088-lubrizol-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.2114,
+    "policy": 0.0624,
+    "testimony": 0.0823,
+    "value": 0.6439
+   },
+   "ft_all_seed2": {
+    "fact": 0.5440000295639038,
+    "policy": 0.14399999380111694,
+    "testimony": 0.08900000154972076,
+    "value": 0.22300000488758087
+   }
+  },
+  {
+   "id": "E184",
+   "stratum": "hard_hw2_only",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-ctia-ai-rfi-2025#p0214:64",
+   "doc_id": "nitrd-90fr9088-ctia-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.0254,
+    "policy": 0.6282,
+    "testimony": 0.0189,
+    "value": 0.3275
+   },
+   "ft_all_seed2": {
+    "fact": 0.023000000044703484,
+    "policy": 0.4819999933242798,
+    "testimony": 0.006000000052154064,
+    "value": 0.48899999260902405
+   }
+  },
+  {
+   "id": "E185",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-rikkalaw-ai-rfi-2025#p0055:378",
+   "doc_id": "nitrd-90fr9088-rikkalaw-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.2573,
+    "policy": 0.0259,
+    "testimony": 0.0103,
+    "value": 0.7066
+   },
+   "ft_all_seed2": {
+    "fact": 0.1120000034570694,
+    "policy": 0.04100000113248825,
+    "testimony": 0.004999999888241291,
+    "value": 0.8429999947547913
+   }
+  },
+  {
+   "id": "E186",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-alteryx-ai-rfi-2025#p0016:206",
+   "doc_id": "nitrd-90fr9088-alteryx-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.1099,
+    "policy": 0.0063,
+    "testimony": 0.0157,
+    "value": 0.8681
+   },
+   "ft_all_seed2": {
+    "fact": 0.10400000214576721,
+    "policy": 0.012000000104308128,
+    "testimony": 0.003000000026077032,
+    "value": 0.8799999952316284
+   }
+  },
+  {
+   "id": "E187",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-lca-ai-rfi-2025#p0008:0",
+   "doc_id": "nitrd-90fr9088-lca-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.0658,
+    "policy": 0.0358,
+    "testimony": 0.0424,
+    "value": 0.856
+   },
+   "ft_all_seed2": {
+    "fact": 0.3269999921321869,
+    "policy": 0.010999999940395355,
+    "testimony": 0.00800000037997961,
+    "value": 0.6549999713897705
+   }
+  },
+  {
+   "id": "E188",
+   "stratum": "hard_ft_only",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-hfh-ai-rfi-2025#p0042:0",
+   "doc_id": "nitrd-90fr9088-hfh-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.1107,
+    "policy": 0.1489,
+    "testimony": 0.0858,
+    "value": 0.6546
+   },
+   "ft_all_seed2": {
+    "fact": 0.014000000432133675,
+    "policy": 0.9049999713897705,
+    "testimony": 0.003000000026077032,
+    "value": 0.07800000160932541
+   }
+  },
+  {
+   "id": "E189",
+   "stratum": "hard_ft_only",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-new-york-state-ai-rfi-2025#p0016:0",
+   "doc_id": "nitrd-90fr9088-new-york-state-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.0111,
+    "policy": 0.3062,
+    "testimony": 0.0008,
+    "value": 0.6819
+   },
+   "ft_all_seed2": {
+    "fact": 0.004999999888241291,
+    "policy": 0.9779999852180481,
+    "testimony": 0.0010000000474974513,
+    "value": 0.01600000075995922
+   }
+  },
+  {
+   "id": "E190",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-alteryx-ai-rfi-2025#p0014:147",
+   "doc_id": "nitrd-90fr9088-alteryx-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.0255,
+    "policy": 0.0213,
+    "testimony": 0.0038,
+    "value": 0.9494
+   },
+   "ft_all_seed2": {
+    "fact": 0.02199999988079071,
+    "policy": 0.024000000208616257,
+    "testimony": 0.0020000000949949026,
+    "value": 0.9520000219345093
+   }
+  },
+  {
+   "id": "E191",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-university-at-albany-ai-rfi-2025#p0004:528",
+   "doc_id": "nitrd-90fr9088-university-at-albany-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.0308,
+    "policy": 0.2043,
+    "testimony": 0.003,
+    "value": 0.7619
+   },
+   "ft_all_seed2": {
+    "fact": 0.01600000075995922,
+    "policy": 0.05700000002980232,
+    "testimony": 0.0020000000949949026,
+    "value": 0.925000011920929
+   }
+  },
+  {
+   "id": "E192",
+   "stratum": "hard_neither",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-universityofrochester-ai-rfi-2025#p0007:0",
+   "doc_id": "nitrd-90fr9088-universityofrochester-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.0509,
+    "policy": 0.2257,
+    "testimony": 0.0023,
+    "value": 0.721
+   },
+   "ft_all_seed2": {
+    "fact": 0.023000000044703484,
+    "policy": 0.03099999949336052,
+    "testimony": 0.003000000026077032,
+    "value": 0.9430000185966492
+   }
+  },
+  {
+   "id": "E193",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-iproov-rfi-2025#p0036:166",
+   "doc_id": "nitrd-90fr9088-iproov-rfi-2025",
+   "hw2": {
+    "fact": 0.0214,
+    "policy": 0.2209,
+    "testimony": 0.0006,
+    "value": 0.7571
+   },
+   "ft_all_seed2": {
+    "fact": 0.004999999888241291,
+    "policy": 0.9419999718666077,
+    "testimony": 0.0010000000474974513,
+    "value": 0.05299999937415123
+   }
+  },
+  {
+   "id": "E194",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-cohere-ai-rfi-2025#p0002:214",
+   "doc_id": "nitrd-90fr9088-cohere-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.1169,
+    "policy": 0.0249,
+    "testimony": 0.1004,
+    "value": 0.7578
+   },
+   "ft_all_seed2": {
+    "fact": 0.06800000369548798,
+    "policy": 0.08100000023841858,
+    "testimony": 0.012000000104308128,
+    "value": 0.8379999995231628
+   }
+  },
+  {
+   "id": "E195",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-siam-ai-rfi-2025#p0017:344",
+   "doc_id": "nitrd-90fr9088-siam-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.1151,
+    "policy": 0.0516,
+    "testimony": 0.0046,
+    "value": 0.8287
+   },
+   "ft_all_seed2": {
+    "fact": 0.08799999952316284,
+    "policy": 0.039000000804662704,
+    "testimony": 0.004000000189989805,
+    "value": 0.8690000176429749
+   }
+  },
+  {
+   "id": "E196",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-tech-policy-institute-cornell-university-rfi-2025#p0010:402",
+   "doc_id": "nitrd-90fr9088-tech-policy-institute-cornell-university-rfi-2025",
+   "hw2": {
+    "fact": 0.1035,
+    "policy": 0.0045,
+    "testimony": 0.018,
+    "value": 0.874
+   },
+   "ft_all_seed2": {
+    "fact": 0.029999999329447746,
+    "policy": 0.012000000104308128,
+    "testimony": 0.0020000000949949026,
+    "value": 0.9559999704360962
+   }
+  },
+  {
+   "id": "E197",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-ctia-ai-rfi-2025#p0231:0",
+   "doc_id": "nitrd-90fr9088-ctia-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.0204,
+    "policy": 0.0092,
+    "testimony": 0.0109,
+    "value": 0.9594
+   },
+   "ft_all_seed2": {
+    "fact": 0.023000000044703484,
+    "policy": 0.019999999552965164,
+    "testimony": 0.0020000000949949026,
+    "value": 0.9559999704360962
+   }
+  },
+  {
+   "id": "E198",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-padma-raghavan-ai-rfi-2025#p0021:744",
+   "doc_id": "nitrd-90fr9088-padma-raghavan-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.01,
+    "policy": 0.0012,
+    "testimony": 0.0228,
+    "value": 0.966
+   },
+   "ft_all_seed2": {
+    "fact": 0.06800000369548798,
+    "policy": 0.014000000432133675,
+    "testimony": 0.00800000037997961,
+    "value": 0.9100000262260437
+   }
+  },
+  {
+   "id": "E199",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-ari2-ai-rfi-2025#p0014:285",
+   "doc_id": "nitrd-90fr9088-ari2-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.0631,
+    "policy": 0.0701,
+    "testimony": 0.1073,
+    "value": 0.7596
+   },
+   "ft_all_seed2": {
+    "fact": 0.49799999594688416,
+    "policy": 0.023000000044703484,
+    "testimony": 0.11699999868869781,
+    "value": 0.3619999885559082
+   }
+  },
+  {
+   "id": "E200",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-ai-rfi-2025-1352#p0028:0",
+   "doc_id": "nitrd-90fr9088-ai-rfi-2025-1352",
+   "hw2": {
+    "fact": 0.194,
+    "policy": 0.0691,
+    "testimony": 0.1642,
+    "value": 0.5727
+   },
+   "ft_all_seed2": {
+    "fact": 0.07000000029802322,
+    "policy": 0.7609999775886536,
+    "testimony": 0.014000000432133675,
+    "value": 0.1550000011920929
+   }
+  },
+  {
+   "id": "E201",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-nmhc-ai-rfi-2025#p0016:173",
+   "doc_id": "nitrd-90fr9088-nmhc-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.0374,
+    "policy": 0.0422,
+    "testimony": 0.1772,
+    "value": 0.7432
+   },
+   "ft_all_seed2": {
+    "fact": 0.032999999821186066,
+    "policy": 0.07999999821186066,
+    "testimony": 0.00800000037997961,
+    "value": 0.8790000081062317
+   }
+  },
+  {
+   "id": "E202",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-acr-ai-rfi-2025#p0006:936",
+   "doc_id": "nitrd-90fr9088-acr-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.3126,
+    "policy": 0.0071,
+    "testimony": 0.0659,
+    "value": 0.6144
+   },
+   "ft_all_seed2": {
+    "fact": 0.08100000023841858,
+    "policy": 0.11500000208616257,
+    "testimony": 0.008999999612569809,
+    "value": 0.7950000166893005
+   }
+  },
+  {
+   "id": "E203",
+   "stratum": "hard_neither",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-verance-ai-rfi-2025#p0011:218",
+   "doc_id": "nitrd-90fr9088-verance-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.2239,
+    "policy": 0.2461,
+    "testimony": 0.0045,
+    "value": 0.5255
+   },
+   "ft_all_seed2": {
+    "fact": 0.29600000381469727,
+    "policy": 0.1809999942779541,
+    "testimony": 0.006000000052154064,
+    "value": 0.5170000195503235
+   }
+  },
+  {
+   "id": "E204",
+   "stratum": "hard_hw2_only",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-ai-rfi-2025-3147#p0052:0",
+   "doc_id": "nitrd-90fr9088-ai-rfi-2025-3147",
+   "hw2": {
+    "fact": 0.0217,
+    "policy": 0.7575,
+    "testimony": 0.0027,
+    "value": 0.2181
+   },
+   "ft_all_seed2": {
+    "fact": 0.06300000101327896,
+    "policy": 0.33899998664855957,
+    "testimony": 0.006000000052154064,
+    "value": 0.5920000076293945
+   }
+  },
+  {
+   "id": "E205",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-dakotastateuniversity-ai-rfi-2025#p0005:121",
+   "doc_id": "nitrd-90fr9088-dakotastateuniversity-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.0125,
+    "policy": 0.2319,
+    "testimony": 0.0046,
+    "value": 0.751
+   },
+   "ft_all_seed2": {
+    "fact": 0.012000000104308128,
+    "policy": 0.029999999329447746,
+    "testimony": 0.0020000000949949026,
+    "value": 0.9549999833106995
+   }
+  },
+  {
+   "id": "E206",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-hfh-ai-rfi-2025#p0030:129",
+   "doc_id": "nitrd-90fr9088-hfh-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.0125,
+    "policy": 0.0193,
+    "testimony": 0.004,
+    "value": 0.9642
+   },
+   "ft_all_seed2": {
+    "fact": 0.010999999940395355,
+    "policy": 0.014999999664723873,
+    "testimony": 0.0010000000474974513,
+    "value": 0.9729999899864197
+   }
+  },
+  {
+   "id": "E207",
+   "stratum": "hard_neither",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-mantech-ai-rfi-2025#p0012:338",
+   "doc_id": "nitrd-90fr9088-mantech-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.0817,
+    "policy": 0.0205,
+    "testimony": 0.019,
+    "value": 0.8789
+   },
+   "ft_all_seed2": {
+    "fact": 0.125,
+    "policy": 0.16300000250339508,
+    "testimony": 0.006000000052154064,
+    "value": 0.7059999704360962
+   }
+  },
+  {
+   "id": "E208",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-alteryx-ai-rfi-2025#p0006:0",
+   "doc_id": "nitrd-90fr9088-alteryx-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.1235,
+    "policy": 0.0191,
+    "testimony": 0.0079,
+    "value": 0.8494
+   },
+   "ft_all_seed2": {
+    "fact": 0.11299999803304672,
+    "policy": 0.22599999606609344,
+    "testimony": 0.004999999888241291,
+    "value": 0.656000018119812
+   }
+  },
+  {
+   "id": "E209",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-flagship-pioneering-ai-rfi-2025#p0039:0",
+   "doc_id": "nitrd-90fr9088-flagship-pioneering-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.0103,
+    "policy": 0.039,
+    "testimony": 0.0558,
+    "value": 0.8949
+   },
+   "ft_all_seed2": {
+    "fact": 0.008999999612569809,
+    "policy": 0.003000000026077032,
+    "testimony": 0.0020000000949949026,
+    "value": 0.9860000014305115
+   }
+  },
+  {
+   "id": "E210",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-boston-dynamics-ai-rfi-2025#p0027:60",
+   "doc_id": "nitrd-90fr9088-boston-dynamics-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.0493,
+    "policy": 0.0013,
+    "testimony": 0.0042,
+    "value": 0.9452
+   },
+   "ft_all_seed2": {
+    "fact": 0.05999999865889549,
+    "policy": 0.010999999940395355,
+    "testimony": 0.004000000189989805,
+    "value": 0.925000011920929
+   }
+  },
+  {
+   "id": "E211",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-mpa-ai-rfi-2025#p0028:601",
+   "doc_id": "nitrd-90fr9088-mpa-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.0127,
+    "policy": 0.4285,
+    "testimony": 0.0021,
+    "value": 0.5566
+   },
+   "ft_all_seed2": {
+    "fact": 0.008999999612569809,
+    "policy": 0.1860000044107437,
+    "testimony": 0.0010000000474974513,
+    "value": 0.8040000200271606
+   }
+  },
+  {
+   "id": "E212",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-ai-rfi-2025-1357#p0004:658",
+   "doc_id": "nitrd-90fr9088-ai-rfi-2025-1357",
+   "hw2": {
+    "fact": 0.0098,
+    "policy": 0.338,
+    "testimony": 0.0004,
+    "value": 0.6518
+   },
+   "ft_all_seed2": {
+    "fact": 0.023000000044703484,
+    "policy": 0.17800000309944153,
+    "testimony": 0.0020000000949949026,
+    "value": 0.796999990940094
+   }
+  },
+  {
+   "id": "E213",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-spring-group-ai-rfi-2025#p0009:145",
+   "doc_id": "nitrd-90fr9088-spring-group-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.0041,
+    "policy": 0.0058,
+    "testimony": 0.0009,
+    "value": 0.9891
+   },
+   "ft_all_seed2": {
+    "fact": 0.008999999612569809,
+    "policy": 0.004000000189989805,
+    "testimony": 0.0020000000949949026,
+    "value": 0.9850000143051147
+   }
+  },
+  {
+   "id": "E214",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-ai-rfi-2025-1352#p0016:0",
+   "doc_id": "nitrd-90fr9088-ai-rfi-2025-1352",
+   "hw2": {
+    "fact": 0.0031,
+    "policy": 0.0599,
+    "testimony": 0.0015,
+    "value": 0.9354
+   },
+   "ft_all_seed2": {
+    "fact": 0.008999999612569809,
+    "policy": 0.02500000037252903,
+    "testimony": 0.0020000000949949026,
+    "value": 0.9649999737739563
+   }
+  },
+  {
+   "id": "E215",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-datavant-ai-rfi-2025#p0037:290",
+   "doc_id": "nitrd-90fr9088-datavant-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.0258,
+    "policy": 0.0187,
+    "testimony": 0.0177,
+    "value": 0.9379
+   },
+   "ft_all_seed2": {
+    "fact": 0.03700000047683716,
+    "policy": 0.026000000536441803,
+    "testimony": 0.0020000000949949026,
+    "value": 0.9350000023841858
+   }
+  },
+  {
+   "id": "E216",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-hfes-rfi-2025#p0001:430",
+   "doc_id": "nitrd-90fr9088-hfes-rfi-2025",
+   "hw2": {
+    "fact": 0.0023,
+    "policy": 0.001,
+    "testimony": 0.0001,
+    "value": 0.9965
+   },
+   "ft_all_seed2": {
+    "fact": 0.00800000037997961,
+    "policy": 0.0020000000949949026,
+    "testimony": 0.0010000000474974513,
+    "value": 0.9900000095367432
+   }
+  },
+  {
+   "id": "E217",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-cohere-ai-rfi-2025#p0019:0",
+   "doc_id": "nitrd-90fr9088-cohere-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.0098,
+    "policy": 0.4177,
+    "testimony": 0.0008,
+    "value": 0.5717
+   },
+   "ft_all_seed2": {
+    "fact": 0.006000000052154064,
+    "policy": 0.949999988079071,
+    "testimony": 0.0010000000474974513,
+    "value": 0.0430000014603138
+   }
+  },
+  {
+   "id": "E218",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-ai-rfi-2025-1348#p0005:0",
+   "doc_id": "nitrd-90fr9088-ai-rfi-2025-1348",
+   "hw2": {
+    "fact": 0.0762,
+    "policy": 0.1321,
+    "testimony": 0.0468,
+    "value": 0.7449
+   },
+   "ft_all_seed2": {
+    "fact": 0.02800000086426735,
+    "policy": 0.31700000166893005,
+    "testimony": 0.010999999940395355,
+    "value": 0.6430000066757202
+   }
+  },
+  {
+   "id": "E219",
+   "stratum": "hard_ft_only",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-am-ai-rfi-2025#p0080:436",
+   "doc_id": "nitrd-90fr9088-am-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.0243,
+    "policy": 0.0689,
+    "testimony": 0.0058,
+    "value": 0.9011
+   },
+   "ft_all_seed2": {
+    "fact": 0.008999999612569809,
+    "policy": 0.9710000157356262,
+    "testimony": 0.0020000000949949026,
+    "value": 0.017999999225139618
+   }
+  },
+  {
+   "id": "E220",
+   "stratum": "hard_hw2_only",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-fwd-us-ai-rfi-2025#p0049:120",
+   "doc_id": "nitrd-90fr9088-fwd-us-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.0245,
+    "policy": 0.6598,
+    "testimony": 0.0017,
+    "value": 0.314
+   },
+   "ft_all_seed2": {
+    "fact": 0.02199999988079071,
+    "policy": 0.3499999940395355,
+    "testimony": 0.004999999888241291,
+    "value": 0.621999979019165
+   }
+  },
+  {
+   "id": "E221",
+   "stratum": "hard_ft_only",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-ctia-ai-rfi-2025#p0235:0",
+   "doc_id": "nitrd-90fr9088-ctia-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.2126,
+    "policy": 0.3036,
+    "testimony": 0.0343,
+    "value": 0.4495
+   },
+   "ft_all_seed2": {
+    "fact": 0.014000000432133675,
+    "policy": 0.8640000224113464,
+    "testimony": 0.0020000000949949026,
+    "value": 0.11999999731779099
+   }
+  },
+  {
+   "id": "E222",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-hfh-ai-rfi-2025#p0031:266",
+   "doc_id": "nitrd-90fr9088-hfh-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.0179,
+    "policy": 0.0027,
+    "testimony": 0.0018,
+    "value": 0.9777
+   },
+   "ft_all_seed2": {
+    "fact": 0.010999999940395355,
+    "policy": 0.0020000000949949026,
+    "testimony": 0.0010000000474974513,
+    "value": 0.9860000014305115
+   }
+  },
+  {
+   "id": "E223",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-aisafetyinitiative-ai-rfi-2025#p0021:0",
+   "doc_id": "nitrd-90fr9088-aisafetyinitiative-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.0113,
+    "policy": 0.1688,
+    "testimony": 0.0009,
+    "value": 0.819
+   },
+   "ft_all_seed2": {
+    "fact": 0.023000000044703484,
+    "policy": 0.453000009059906,
+    "testimony": 0.003000000026077032,
+    "value": 0.5199999809265137
+   }
+  },
+  {
+   "id": "E224",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-ai-rfi-2025-0845#p0009:194",
+   "doc_id": "nitrd-90fr9088-ai-rfi-2025-0845",
+   "hw2": {
+    "fact": 0.0454,
+    "policy": 0.011,
+    "testimony": 0.01,
+    "value": 0.9336
+   },
+   "ft_all_seed2": {
+    "fact": 0.10300000011920929,
+    "policy": 0.03500000014901161,
+    "testimony": 0.007000000216066837,
+    "value": 0.8550000190734863
+   }
+  },
+  {
+   "id": "E225",
+   "stratum": "hard_neither",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-decision-zone-usa-ai-rfi-2025#p0029:96",
+   "doc_id": "nitrd-90fr9088-decision-zone-usa-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.0263,
+    "policy": 0.0053,
+    "testimony": 0.0048,
+    "value": 0.9637
+   },
+   "ft_all_seed2": {
+    "fact": 0.028999999165534973,
+    "policy": 0.2770000100135803,
+    "testimony": 0.0020000000949949026,
+    "value": 0.6919999718666077
+   }
+  },
+  {
+   "id": "E226",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-hfh-ai-rfi-2025#p0035:172",
+   "doc_id": "nitrd-90fr9088-hfh-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.0039,
+    "policy": 0.0028,
+    "testimony": 0.0023,
+    "value": 0.9911
+   },
+   "ft_all_seed2": {
+    "fact": 0.006000000052154064,
+    "policy": 0.003000000026077032,
+    "testimony": 0.0010000000474974513,
+    "value": 0.9909999966621399
+   }
+  },
+  {
+   "id": "E227",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-cyber-florida-ai-rfi-2025#p0006:275",
+   "doc_id": "nitrd-90fr9088-cyber-florida-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.1215,
+    "policy": 0.0183,
+    "testimony": 0.0061,
+    "value": 0.8541
+   },
+   "ft_all_seed2": {
+    "fact": 0.06400000303983688,
+    "policy": 0.014999999664723873,
+    "testimony": 0.004000000189989805,
+    "value": 0.9169999957084656
+   }
+  },
+  {
+   "id": "E228",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-responsible-innovation-labs-ai-rfi-2025#p0024:207",
+   "doc_id": "nitrd-90fr9088-responsible-innovation-labs-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.0447,
+    "policy": 0.0077,
+    "testimony": 0.0032,
+    "value": 0.9444
+   },
+   "ft_all_seed2": {
+    "fact": 0.017000000923871994,
+    "policy": 0.004000000189989805,
+    "testimony": 0.0010000000474974513,
+    "value": 0.9769999980926514
+   }
+  },
+  {
+   "id": "E229",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-ai-rfi-2025-1357#p0008:530",
+   "doc_id": "nitrd-90fr9088-ai-rfi-2025-1357",
+   "hw2": {
+    "fact": 0.0704,
+    "policy": 0.0151,
+    "testimony": 0.0411,
+    "value": 0.8734
+   },
+   "ft_all_seed2": {
+    "fact": 0.07900000363588333,
+    "policy": 0.027000000700354576,
+    "testimony": 0.017000000923871994,
+    "value": 0.8769999742507935
+   }
+  },
+  {
+   "id": "E230",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-ai2-rfi-2025#p0014:299",
+   "doc_id": "nitrd-90fr9088-ai2-rfi-2025",
+   "hw2": {
+    "fact": 0.0777,
+    "policy": 0.0196,
+    "testimony": 0.0141,
+    "value": 0.8887
+   },
+   "ft_all_seed2": {
+    "fact": 0.019999999552965164,
+    "policy": 0.5270000100135803,
+    "testimony": 0.004000000189989805,
+    "value": 0.4480000138282776
+   }
+  },
+  {
+   "id": "E231",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-siemens-ai-rfi-2025#p0064:368",
+   "doc_id": "nitrd-90fr9088-siemens-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.0073,
+    "policy": 0.0049,
+    "testimony": 0.0009,
+    "value": 0.9868
+   },
+   "ft_all_seed2": {
+    "fact": 0.024000000208616257,
+    "policy": 0.003000000026077032,
+    "testimony": 0.0020000000949949026,
+    "value": 0.9710000157356262
+   }
+  },
+  {
+   "id": "E232",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-ai-rfi-2025-1555#p0050:0",
+   "doc_id": "nitrd-90fr9088-ai-rfi-2025-1555",
+   "hw2": {
+    "fact": 0.051,
+    "policy": 0.3307,
+    "testimony": 0.002,
+    "value": 0.6162
+   },
+   "ft_all_seed2": {
+    "fact": 0.004999999888241291,
+    "policy": 0.9810000061988831,
+    "testimony": 0.0010000000474974513,
+    "value": 0.014000000432133675
+   }
+  },
+  {
+   "id": "E233",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-fwd-us-ai-rfi-2025#p0027:257",
+   "doc_id": "nitrd-90fr9088-fwd-us-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.1506,
+    "policy": 0.0776,
+    "testimony": 0.1753,
+    "value": 0.5965
+   },
+   "ft_all_seed2": {
+    "fact": 0.37599998712539673,
+    "policy": 0.039000000804662704,
+    "testimony": 0.06599999964237213,
+    "value": 0.5180000066757202
+   }
+  },
+  {
+   "id": "E234",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-ai-rfi-2025-3147#p0111:0",
+   "doc_id": "nitrd-90fr9088-ai-rfi-2025-3147",
+   "hw2": {
+    "fact": 0.0599,
+    "policy": 0.015,
+    "testimony": 0.0229,
+    "value": 0.9022
+   },
+   "ft_all_seed2": {
+    "fact": 0.008999999612569809,
+    "policy": 0.8970000147819519,
+    "testimony": 0.003000000026077032,
+    "value": 0.09099999815225601
+   }
+  },
+  {
+   "id": "E235",
+   "stratum": "hard_hw2_only",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-c4ip-rfi-2025#p0112:0",
+   "doc_id": "nitrd-90fr9088-c4ip-rfi-2025",
+   "hw2": {
+    "fact": 0.317,
+    "policy": 0.4953,
+    "testimony": 0.0208,
+    "value": 0.1669
+   },
+   "ft_all_seed2": {
+    "fact": 0.32499998807907104,
+    "policy": 0.14499999582767487,
+    "testimony": 0.017000000923871994,
+    "value": 0.5139999985694885
+   }
+  },
+  {
+   "id": "E236",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-ai-rfi-2025-2271#p0011:286",
+   "doc_id": "nitrd-90fr9088-ai-rfi-2025-2271",
+   "hw2": {
+    "fact": 0.1158,
+    "policy": 0.3,
+    "testimony": 0.0933,
+    "value": 0.4909
+   },
+   "ft_all_seed2": {
+    "fact": 0.003000000026077032,
+    "policy": 0.9890000224113464,
+    "testimony": 0.0010000000474974513,
+    "value": 0.007000000216066837
+   }
+  },
+  {
+   "id": "E237",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-mpa-ai-rfi-2025#p0033:99",
+   "doc_id": "nitrd-90fr9088-mpa-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.0711,
+    "policy": 0.1472,
+    "testimony": 0.0367,
+    "value": 0.745
+   },
+   "ft_all_seed2": {
+    "fact": 0.11999999731779099,
+    "policy": 0.012000000104308128,
+    "testimony": 0.007000000216066837,
+    "value": 0.8610000014305115
+   }
+  },
+  {
+   "id": "E238",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-ultrapass-ai-rfi-2025#p0005:346",
+   "doc_id": "nitrd-90fr9088-ultrapass-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.1191,
+    "policy": 0.015,
+    "testimony": 0.0035,
+    "value": 0.8624
+   },
+   "ft_all_seed2": {
+    "fact": 0.03799999877810478,
+    "policy": 0.010999999940395355,
+    "testimony": 0.0020000000949949026,
+    "value": 0.9490000009536743
+   }
+  },
+  {
+   "id": "E239",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-iproov-rfi-2025#p0034:0",
+   "doc_id": "nitrd-90fr9088-iproov-rfi-2025",
+   "hw2": {
+    "fact": 0.0709,
+    "policy": 0.109,
+    "testimony": 0.0581,
+    "value": 0.7621
+   },
+   "ft_all_seed2": {
+    "fact": 0.03099999949336052,
+    "policy": 0.2800000011920929,
+    "testimony": 0.007000000216066837,
+    "value": 0.6819999814033508
+   }
+  },
+  {
+   "id": "E240",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-ds4everyone-ai-rfi-2025#p0003:0",
+   "doc_id": "nitrd-90fr9088-ds4everyone-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.0084,
+    "policy": 0.0057,
+    "testimony": 0.0387,
+    "value": 0.9472
+   },
+   "ft_all_seed2": {
+    "fact": 0.024000000208616257,
+    "policy": 0.05999999865889549,
+    "testimony": 0.017000000923871994,
+    "value": 0.8999999761581421
+   }
+  },
+  {
+   "id": "E241",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-ai-rfi-2025-1357#p0019:182",
+   "doc_id": "nitrd-90fr9088-ai-rfi-2025-1357",
+   "hw2": {
+    "fact": 0.0092,
+    "policy": 0.039,
+    "testimony": 0.0024,
+    "value": 0.9495
+   },
+   "ft_all_seed2": {
+    "fact": 0.017000000923871994,
+    "policy": 0.01899999938905239,
+    "testimony": 0.003000000026077032,
+    "value": 0.9620000123977661
+   }
+  },
+  {
+   "id": "E242",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-rikkalaw-ai-rfi-2025#p0048:258",
+   "doc_id": "nitrd-90fr9088-rikkalaw-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.0333,
+    "policy": 0.0475,
+    "testimony": 0.0024,
+    "value": 0.9168
+   },
+   "ft_all_seed2": {
+    "fact": 0.029999999329447746,
+    "policy": 0.02500000037252903,
+    "testimony": 0.0020000000949949026,
+    "value": 0.9430000185966492
+   }
+  },
+  {
+   "id": "E243",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-ai-rfi-2025-1470#p0046:125",
+   "doc_id": "nitrd-90fr9088-ai-rfi-2025-1470",
+   "hw2": {
+    "fact": 0.0036,
+    "policy": 0.0006,
+    "testimony": 0.0082,
+    "value": 0.9876
+   },
+   "ft_all_seed2": {
+    "fact": 0.019999999552965164,
+    "policy": 0.014000000432133675,
+    "testimony": 0.0020000000949949026,
+    "value": 0.9639999866485596
+   }
+  },
+  {
+   "id": "E244",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-us-chamber-of-commerce-ai-rfi-2025#p0022:250",
+   "doc_id": "nitrd-90fr9088-us-chamber-of-commerce-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.0389,
+    "policy": 0.0744,
+    "testimony": 0.0026,
+    "value": 0.8841
+   },
+   "ft_all_seed2": {
+    "fact": 0.014999999664723873,
+    "policy": 0.8429999947547913,
+    "testimony": 0.0020000000949949026,
+    "value": 0.14000000059604645
+   }
+  },
+  {
+   "id": "E245",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-ai-rfi-2025-1581#p0002:0",
+   "doc_id": "nitrd-90fr9088-ai-rfi-2025-1581",
+   "hw2": {
+    "fact": 0.3351,
+    "policy": 0.0927,
+    "testimony": 0.0643,
+    "value": 0.5078
+   },
+   "ft_all_seed2": {
+    "fact": 0.3499999940395355,
+    "policy": 0.10199999809265137,
+    "testimony": 0.40400001406669617,
+    "value": 0.14399999380111694
+   }
+  },
+  {
+   "id": "E246",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-cohere-ai-rfi-2025#p0024:193",
+   "doc_id": "nitrd-90fr9088-cohere-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.0397,
+    "policy": 0.5223,
+    "testimony": 0.0021,
+    "value": 0.4359
+   },
+   "ft_all_seed2": {
+    "fact": 0.023000000044703484,
+    "policy": 0.05999999865889549,
+    "testimony": 0.0010000000474974513,
+    "value": 0.9160000085830688
+   }
+  },
+  {
+   "id": "E247",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-eewdf-ai-rfi-2025#p0033:0",
+   "doc_id": "nitrd-90fr9088-eewdf-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.468,
+    "policy": 0.0159,
+    "testimony": 0.0092,
+    "value": 0.5068
+   },
+   "ft_all_seed2": {
+    "fact": 0.08100000023841858,
+    "policy": 0.1860000044107437,
+    "testimony": 0.004999999888241291,
+    "value": 0.7279999852180481
+   }
+  },
+  {
+   "id": "E248",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-ai-rfi-2025-9031#p0019:136",
+   "doc_id": "nitrd-90fr9088-ai-rfi-2025-9031",
+   "hw2": {
+    "fact": 0.0049,
+    "policy": 0.0065,
+    "testimony": 0.0093,
+    "value": 0.9793
+   },
+   "ft_all_seed2": {
+    "fact": 0.05000000074505806,
+    "policy": 0.2770000100135803,
+    "testimony": 0.00800000037997961,
+    "value": 0.6660000085830688
+   }
+  },
+  {
+   "id": "E249",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-aaba-rfi-2025#p0065:0",
+   "doc_id": "nitrd-90fr9088-aaba-rfi-2025",
+   "hw2": {
+    "fact": 0.1812,
+    "policy": 0.0231,
+    "testimony": 0.0235,
+    "value": 0.7722
+   },
+   "ft_all_seed2": {
+    "fact": 0.1459999978542328,
+    "policy": 0.23399999737739563,
+    "testimony": 0.013000000268220901,
+    "value": 0.6060000061988831
+   }
+  },
+  {
+   "id": "E250",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-mpa-ai-rfi-2025#p0029:66",
+   "doc_id": "nitrd-90fr9088-mpa-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.5525,
+    "policy": 0.0329,
+    "testimony": 0.2883,
+    "value": 0.1263
+   },
+   "ft_all_seed2": {
+    "fact": 0.7979999780654907,
+    "policy": 0.019999999552965164,
+    "testimony": 0.05700000002980232,
+    "value": 0.125
+   }
+  },
+  {
+   "id": "E251",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-mpa-ai-rfi-2025#p0020:347",
+   "doc_id": "nitrd-90fr9088-mpa-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.0196,
+    "policy": 0.2932,
+    "testimony": 0.0034,
+    "value": 0.6839
+   },
+   "ft_all_seed2": {
+    "fact": 0.008999999612569809,
+    "policy": 0.9340000152587891,
+    "testimony": 0.0010000000474974513,
+    "value": 0.0560000017285347
+   }
+  },
+  {
+   "id": "E252",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-am-ai-rfi-2025#p0050:0",
+   "doc_id": "nitrd-90fr9088-am-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.011,
+    "policy": 0.0283,
+    "testimony": 0.004,
+    "value": 0.9567
+   },
+   "ft_all_seed2": {
+    "fact": 0.03200000151991844,
+    "policy": 0.30300000309944153,
+    "testimony": 0.007000000216066837,
+    "value": 0.6570000052452087
+   }
+  },
+  {
+   "id": "E253",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-ase-ai-rfi-2025#p0008:716",
+   "doc_id": "nitrd-90fr9088-ase-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.033,
+    "policy": 0.0073,
+    "testimony": 0.0131,
+    "value": 0.9466
+   },
+   "ft_all_seed2": {
+    "fact": 0.03799999877810478,
+    "policy": 0.01899999938905239,
+    "testimony": 0.0010000000474974513,
+    "value": 0.9419999718666077
+   }
+  },
+  {
+   "id": "E254",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-spring-group-ai-rfi-2025#p0007:206",
+   "doc_id": "nitrd-90fr9088-spring-group-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.0244,
+    "policy": 0.219,
+    "testimony": 0.0051,
+    "value": 0.7514
+   },
+   "ft_all_seed2": {
+    "fact": 0.0430000014603138,
+    "policy": 0.18199999630451202,
+    "testimony": 0.007000000216066837,
+    "value": 0.7680000066757202
+   }
+  },
+  {
+   "id": "E255",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-c4ip-rfi-2025#p0042:169",
+   "doc_id": "nitrd-90fr9088-c4ip-rfi-2025",
+   "hw2": {
+    "fact": 0.0177,
+    "policy": 0.0191,
+    "testimony": 0.0141,
+    "value": 0.9491
+   },
+   "ft_all_seed2": {
+    "fact": 0.29499998688697815,
+    "policy": 0.04600000008940697,
+    "testimony": 0.010999999940395355,
+    "value": 0.6489999890327454
+   }
+  },
+  {
+   "id": "E256",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-transluce-ai-rfi-2025#p0007:0",
+   "doc_id": "nitrd-90fr9088-transluce-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.0716,
+    "policy": 0.0017,
+    "testimony": 0.0065,
+    "value": 0.9201
+   },
+   "ft_all_seed2": {
+    "fact": 0.024000000208616257,
+    "policy": 0.0020000000949949026,
+    "testimony": 0.0010000000474974513,
+    "value": 0.972000002861023
+   }
+  },
+  {
+   "id": "E257",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-ai-rfi-2025-3147#p0112:88",
+   "doc_id": "nitrd-90fr9088-ai-rfi-2025-3147",
+   "hw2": {
+    "fact": 0.0896,
+    "policy": 0.0031,
+    "testimony": 0.0204,
+    "value": 0.8868
+   },
+   "ft_all_seed2": {
+    "fact": 0.035999998450279236,
+    "policy": 0.007000000216066837,
+    "testimony": 0.0020000000949949026,
+    "value": 0.9549999833106995
+   }
+  },
+  {
+   "id": "E258",
+   "stratum": "hard_ft_only",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-priya-donti-ai-rfi-2025#p0034:430",
+   "doc_id": "nitrd-90fr9088-priya-donti-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.2668,
+    "policy": 0.0965,
+    "testimony": 0.0083,
+    "value": 0.6284
+   },
+   "ft_all_seed2": {
+    "fact": 0.024000000208616257,
+    "policy": 0.9480000138282776,
+    "testimony": 0.0010000000474974513,
+    "value": 0.02800000086426735
+   }
+  },
+  {
+   "id": "E259",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-codeorg-rfi-2025#p0018:346",
+   "doc_id": "nitrd-90fr9088-codeorg-rfi-2025",
+   "hw2": {
+    "fact": 0.3556,
+    "policy": 0.0289,
+    "testimony": 0.007,
+    "value": 0.6085
+   },
+   "ft_all_seed2": {
+    "fact": 0.48500001430511475,
+    "policy": 0.014000000432133675,
+    "testimony": 0.023000000044703484,
+    "value": 0.4779999852180481
+   }
+  },
+  {
+   "id": "E260",
+   "stratum": "hard_hw2_only",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-making-ai-work-ai-rfi-2025#p0028:365",
+   "doc_id": "nitrd-90fr9088-making-ai-work-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.0066,
+    "policy": 0.6419,
+    "testimony": 0.0003,
+    "value": 0.3513
+   },
+   "ft_all_seed2": {
+    "fact": 0.01899999938905239,
+    "policy": 0.21799999475479126,
+    "testimony": 0.0010000000474974513,
+    "value": 0.7630000114440918
+   }
+  },
+  {
+   "id": "E261",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-advocate-health-ai-rfi-2025#p0024:474",
+   "doc_id": "nitrd-90fr9088-advocate-health-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.3437,
+    "policy": 0.0168,
+    "testimony": 0.0072,
+    "value": 0.6322
+   },
+   "ft_all_seed2": {
+    "fact": 0.18400000035762787,
+    "policy": 0.014000000432133675,
+    "testimony": 0.004000000189989805,
+    "value": 0.796999990940094
+   }
+  },
+  {
+   "id": "E262",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-ctia-ai-rfi-2025#p0154:0",
+   "doc_id": "nitrd-90fr9088-ctia-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.0178,
+    "policy": 0.0795,
+    "testimony": 0.0012,
+    "value": 0.9015
+   },
+   "ft_all_seed2": {
+    "fact": 0.014000000432133675,
+    "policy": 0.008999999612569809,
+    "testimony": 0.0010000000474974513,
+    "value": 0.9760000109672546
+   }
+  },
+  {
+   "id": "E263",
+   "stratum": "hard_neither",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-nabh-rfi-2025#p0009:198",
+   "doc_id": "nitrd-90fr9088-nabh-rfi-2025",
+   "hw2": {
+    "fact": 0.6559,
+    "policy": 0.0113,
+    "testimony": 0.0185,
+    "value": 0.3143
+   },
+   "ft_all_seed2": {
+    "fact": 0.8889999985694885,
+    "policy": 0.004000000189989805,
+    "testimony": 0.006000000052154064,
+    "value": 0.10100000351667404
+   }
+  },
+  {
+   "id": "E264",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-ai-rfi-2025-0893#p0025:0",
+   "doc_id": "nitrd-90fr9088-ai-rfi-2025-0893",
+   "hw2": {
+    "fact": 0.0465,
+    "policy": 0.1081,
+    "testimony": 0.0023,
+    "value": 0.8432
+   },
+   "ft_all_seed2": {
+    "fact": 0.02199999988079071,
+    "policy": 0.3449999988079071,
+    "testimony": 0.0020000000949949026,
+    "value": 0.6320000290870667
+   }
+  },
+  {
+   "id": "E265",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-ai2030-ai-rfi-2025#p0041:660",
+   "doc_id": "nitrd-90fr9088-ai2030-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.0546,
+    "policy": 0.1841,
+    "testimony": 0.004,
+    "value": 0.7574
+   },
+   "ft_all_seed2": {
+    "fact": 0.00800000037997961,
+    "policy": 0.9350000023841858,
+    "testimony": 0.0010000000474974513,
+    "value": 0.0560000017285347
+   }
+  },
+  {
+   "id": "E266",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-brown-university-ai-rfi-2025#p0022:882",
+   "doc_id": "nitrd-90fr9088-brown-university-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.0811,
+    "policy": 0.0049,
+    "testimony": 0.0023,
+    "value": 0.9117
+   },
+   "ft_all_seed2": {
+    "fact": 0.028999999165534973,
+    "policy": 0.008999999612569809,
+    "testimony": 0.003000000026077032,
+    "value": 0.9589999914169312
+   }
+  },
+  {
+   "id": "E267",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-ctia-ai-rfi-2025#p0182:42",
+   "doc_id": "nitrd-90fr9088-ctia-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.1639,
+    "policy": 0.015,
+    "testimony": 0.4028,
+    "value": 0.4183
+   },
+   "ft_all_seed2": {
+    "fact": 0.7919999957084656,
+    "policy": 0.014999999664723873,
+    "testimony": 0.057999998331069946,
+    "value": 0.13500000536441803
+   }
+  },
+  {
+   "id": "E268",
+   "stratum": "hard_neither",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-ari2-ai-rfi-2025#p0037:296",
+   "doc_id": "nitrd-90fr9088-ari2-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.0047,
+    "policy": 0.0049,
+    "testimony": 0.0079,
+    "value": 0.9825
+   },
+   "ft_all_seed2": {
+    "fact": 0.017000000923871994,
+    "policy": 0.03099999949336052,
+    "testimony": 0.0020000000949949026,
+    "value": 0.949999988079071
+   }
+  },
+  {
+   "id": "E269",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-eei-ai-rfi-2025#p0043:0",
+   "doc_id": "nitrd-90fr9088-eei-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.2277,
+    "policy": 0.0062,
+    "testimony": 0.0138,
+    "value": 0.7523
+   },
+   "ft_all_seed2": {
+    "fact": 0.22300000488758087,
+    "policy": 0.008999999612569809,
+    "testimony": 0.004999999888241291,
+    "value": 0.7630000114440918
+   }
+  },
+  {
+   "id": "E270",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-joint-commission-enterprise-ai-rfi-2025#p0003:651",
+   "doc_id": "nitrd-90fr9088-joint-commission-enterprise-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.7541,
+    "policy": 0.0034,
+    "testimony": 0.0677,
+    "value": 0.1748
+   },
+   "ft_all_seed2": {
+    "fact": 0.8799999952316284,
+    "policy": 0.009999999776482582,
+    "testimony": 0.008999999612569809,
+    "value": 0.10100000351667404
+   }
+  },
+  {
+   "id": "E271",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-hfh-ai-rfi-2025#p0046:0",
+   "doc_id": "nitrd-90fr9088-hfh-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.0596,
+    "policy": 0.143,
+    "testimony": 0.0228,
+    "value": 0.7746
+   },
+   "ft_all_seed2": {
+    "fact": 0.020999999716877937,
+    "policy": 0.7070000171661377,
+    "testimony": 0.003000000026077032,
+    "value": 0.2680000066757202
+   }
+  },
+  {
+   "id": "E272",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-ctia-ai-rfi-2025#p0047:0",
+   "doc_id": "nitrd-90fr9088-ctia-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.218,
+    "policy": 0.0172,
+    "testimony": 0.0439,
+    "value": 0.721
+   },
+   "ft_all_seed2": {
+    "fact": 0.1889999955892563,
+    "policy": 0.035999998450279236,
+    "testimony": 0.013000000268220901,
+    "value": 0.7620000243186951
+   }
+  },
+  {
+   "id": "E273",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-anonymous10-ai-rfi-2025#p0005:464",
+   "doc_id": "nitrd-90fr9088-anonymous10-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.0002,
+    "policy": 0.0958,
+    "testimony": 0.0022,
+    "value": 0.9017
+   },
+   "ft_all_seed2": {
+    "fact": 0.007000000216066837,
+    "policy": 0.09000000357627869,
+    "testimony": 0.004999999888241291,
+    "value": 0.8970000147819519
+   }
+  },
+  {
+   "id": "E274",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-spring-group-ai-rfi-2025#p0049:152",
+   "doc_id": "nitrd-90fr9088-spring-group-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.0251,
+    "policy": 0.0681,
+    "testimony": 0.0228,
+    "value": 0.8839
+   },
+   "ft_all_seed2": {
+    "fact": 0.04100000113248825,
+    "policy": 0.054999999701976776,
+    "testimony": 0.007000000216066837,
+    "value": 0.8970000147819519
+   }
+  },
+  {
+   "id": "E275",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-mpa-ai-rfi-2025#p0016:514",
+   "doc_id": "nitrd-90fr9088-mpa-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.0557,
+    "policy": 0.0072,
+    "testimony": 0.0029,
+    "value": 0.9342
+   },
+   "ft_all_seed2": {
+    "fact": 0.027000000700354576,
+    "policy": 0.004999999888241291,
+    "testimony": 0.0010000000474974513,
+    "value": 0.9660000205039978
+   }
+  },
+  {
+   "id": "E276",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-workday-rfi-2025#p0024:0",
+   "doc_id": "nitrd-90fr9088-workday-rfi-2025",
+   "hw2": {
+    "fact": 0.1089,
+    "policy": 0.0178,
+    "testimony": 0.0068,
+    "value": 0.8664
+   },
+   "ft_all_seed2": {
+    "fact": 0.1379999965429306,
+    "policy": 0.03700000047683716,
+    "testimony": 0.012000000104308128,
+    "value": 0.8130000233650208
+   }
+  },
+  {
+   "id": "E277",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-wwics-ai-rfi-2025#p0034:0",
+   "doc_id": "nitrd-90fr9088-wwics-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.0469,
+    "policy": 0.0063,
+    "testimony": 0.6534,
+    "value": 0.2934
+   },
+   "ft_all_seed2": {
+    "fact": 0.421999990940094,
+    "policy": 0.023000000044703484,
+    "testimony": 0.40299999713897705,
+    "value": 0.15299999713897705
+   }
+  },
+  {
+   "id": "E278",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-cis-ai-rfi-2025#p0011:205",
+   "doc_id": "nitrd-90fr9088-cis-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.2454,
+    "policy": 0.0087,
+    "testimony": 0.1518,
+    "value": 0.5941
+   },
+   "ft_all_seed2": {
+    "fact": 0.10100000351667404,
+    "policy": 0.052000001072883606,
+    "testimony": 0.00800000037997961,
+    "value": 0.8389999866485596
+   }
+  },
+  {
+   "id": "E279",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-bpi-ai-rfi-2025#p0021:652",
+   "doc_id": "nitrd-90fr9088-bpi-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.4649,
+    "policy": 0.0738,
+    "testimony": 0.0173,
+    "value": 0.444
+   },
+   "ft_all_seed2": {
+    "fact": 0.13099999725818634,
+    "policy": 0.010999999940395355,
+    "testimony": 0.006000000052154064,
+    "value": 0.8519999980926514
+   }
+  },
+  {
+   "id": "E280",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-ai2030-ai-rfi-2025#p0049:176",
+   "doc_id": "nitrd-90fr9088-ai2030-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.06,
+    "policy": 0.5633,
+    "testimony": 0.0095,
+    "value": 0.3671
+   },
+   "ft_all_seed2": {
+    "fact": 0.013000000268220901,
+    "policy": 0.9490000009536743,
+    "testimony": 0.0020000000949949026,
+    "value": 0.03700000047683716
+   }
+  },
+  {
+   "id": "E281",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-cisco-ai-rfi-2025#p0034:0",
+   "doc_id": "nitrd-90fr9088-cisco-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.093,
+    "policy": 0.2155,
+    "testimony": 0.0231,
+    "value": 0.6684
+   },
+   "ft_all_seed2": {
+    "fact": 0.04100000113248825,
+    "policy": 0.061000000685453415,
+    "testimony": 0.0020000000949949026,
+    "value": 0.8960000276565552
+   }
+  },
+  {
+   "id": "E282",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-hfes-rfi-2025#p0019:493",
+   "doc_id": "nitrd-90fr9088-hfes-rfi-2025",
+   "hw2": {
+    "fact": 0.0474,
+    "policy": 0.3084,
+    "testimony": 0.0014,
+    "value": 0.6428
+   },
+   "ft_all_seed2": {
+    "fact": 0.01899999938905239,
+    "policy": 0.8859999775886536,
+    "testimony": 0.0010000000474974513,
+    "value": 0.09399999678134918
+   }
+  },
+  {
+   "id": "E283",
+   "stratum": "hard_ft_only",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-ncai-ai-rfi-2025#p0009:119",
+   "doc_id": "nitrd-90fr9088-ncai-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.0105,
+    "policy": 0.2291,
+    "testimony": 0.0014,
+    "value": 0.759
+   },
+   "ft_all_seed2": {
+    "fact": 0.024000000208616257,
+    "policy": 0.9440000057220459,
+    "testimony": 0.0010000000474974513,
+    "value": 0.03099999949336052
+   }
+  },
+  {
+   "id": "E284",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-boise-state-uni-ai-rfi-2025#p0013:0",
+   "doc_id": "nitrd-90fr9088-boise-state-uni-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.0431,
+    "policy": 0.1064,
+    "testimony": 0.0076,
+    "value": 0.8429
+   },
+   "ft_all_seed2": {
+    "fact": 0.007000000216066837,
+    "policy": 0.968999981880188,
+    "testimony": 0.0010000000474974513,
+    "value": 0.023000000044703484
+   }
+  },
+  {
+   "id": "E285",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-afp-ai-rfi-2025#p0013:766",
+   "doc_id": "nitrd-90fr9088-afp-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.277,
+    "policy": 0.0256,
+    "testimony": 0.0188,
+    "value": 0.6786
+   },
+   "ft_all_seed2": {
+    "fact": 0.5329999923706055,
+    "policy": 0.03400000184774399,
+    "testimony": 0.03400000184774399,
+    "value": 0.39899998903274536
+   }
+  },
+  {
+   "id": "E286",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-datavant-ai-rfi-2025#p0044:389",
+   "doc_id": "nitrd-90fr9088-datavant-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.0028,
+    "policy": 0.0235,
+    "testimony": 0.0327,
+    "value": 0.9411
+   },
+   "ft_all_seed2": {
+    "fact": 0.017999999225139618,
+    "policy": 0.23199999332427979,
+    "testimony": 0.05900000035762787,
+    "value": 0.6899999976158142
+   }
+  },
+  {
+   "id": "E287",
+   "stratum": "hard_ft_only",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-ai2030-ai-rfi-2025#p0064:86",
+   "doc_id": "nitrd-90fr9088-ai2030-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.0298,
+    "policy": 0.0407,
+    "testimony": 0.0008,
+    "value": 0.9287
+   },
+   "ft_all_seed2": {
+    "fact": 0.006000000052154064,
+    "policy": 0.968999981880188,
+    "testimony": 0.0010000000474974513,
+    "value": 0.024000000208616257
+   }
+  },
+  {
+   "id": "E288",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-siam-ai-rfi-2025#p0017:0",
+   "doc_id": "nitrd-90fr9088-siam-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.0278,
+    "policy": 0.0311,
+    "testimony": 0.0123,
+    "value": 0.9288
+   },
+   "ft_all_seed2": {
+    "fact": 0.05400000140070915,
+    "policy": 0.05400000140070915,
+    "testimony": 0.04399999976158142,
+    "value": 0.847000002861023
+   }
+  },
+  {
+   "id": "E289",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-ai-rfi-2025-0845#p0010:119",
+   "doc_id": "nitrd-90fr9088-ai-rfi-2025-0845",
+   "hw2": {
+    "fact": 0.035,
+    "policy": 0.0006,
+    "testimony": 0.0314,
+    "value": 0.933
+   },
+   "ft_all_seed2": {
+    "fact": 0.09300000220537186,
+    "policy": 0.01600000075995922,
+    "testimony": 0.008999999612569809,
+    "value": 0.8809999823570251
+   }
+  },
+  {
+   "id": "E290",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-dakotastateuniversity-ai-rfi-2025#p0016:547",
+   "doc_id": "nitrd-90fr9088-dakotastateuniversity-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.1784,
+    "policy": 0.0097,
+    "testimony": 0.3366,
+    "value": 0.4753
+   },
+   "ft_all_seed2": {
+    "fact": 0.5350000262260437,
+    "policy": 0.03400000184774399,
+    "testimony": 0.12600000202655792,
+    "value": 0.3059999942779541
+   }
+  },
+  {
+   "id": "E291",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-iptc-ai-rfi-2025#p0024:154",
+   "doc_id": "nitrd-90fr9088-iptc-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.2351,
+    "policy": 0.036,
+    "testimony": 0.1841,
+    "value": 0.5449
+   },
+   "ft_all_seed2": {
+    "fact": 0.10100000351667404,
+    "policy": 0.00800000037997961,
+    "testimony": 0.004999999888241291,
+    "value": 0.8859999775886536
+   }
+  },
+  {
+   "id": "E292",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-ai-rfi-2025-1387#p0086:0",
+   "doc_id": "nitrd-90fr9088-ai-rfi-2025-1387",
+   "hw2": {
+    "fact": 0.2711,
+    "policy": 0.0112,
+    "testimony": 0.0711,
+    "value": 0.6467
+   },
+   "ft_all_seed2": {
+    "fact": 0.07599999755620956,
+    "policy": 0.017000000923871994,
+    "testimony": 0.006000000052154064,
+    "value": 0.9010000228881836
+   }
+  },
+  {
+   "id": "E293",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-nam-ai-rfi-2025#p0061:231",
+   "doc_id": "nitrd-90fr9088-nam-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.0165,
+    "policy": 0.0383,
+    "testimony": 0.0276,
+    "value": 0.9176
+   },
+   "ft_all_seed2": {
+    "fact": 0.03400000184774399,
+    "policy": 0.0430000014603138,
+    "testimony": 0.007000000216066837,
+    "value": 0.9160000085830688
+   }
+  },
+  {
+   "id": "E294",
+   "stratum": "hard_hw2_only",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-partnership-for-public-service-rfi-2025#p0005:0",
+   "doc_id": "nitrd-90fr9088-partnership-for-public-service-rfi-2025",
+   "hw2": {
+    "fact": 0.0283,
+    "policy": 0.7323,
+    "testimony": 0.0056,
+    "value": 0.2338
+   },
+   "ft_all_seed2": {
+    "fact": 0.06300000101327896,
+    "policy": 0.1809999942779541,
+    "testimony": 0.003000000026077032,
+    "value": 0.753000020980835
+   }
+  },
+  {
+   "id": "E295",
+   "stratum": "hard_hw2_only",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-priya-donti-ai-rfi-2025#p0028:365",
+   "doc_id": "nitrd-90fr9088-priya-donti-ai-rfi-2025",
+   "hw2": {
+    "fact": 0.0066,
+    "policy": 0.6419,
+    "testimony": 0.0003,
+    "value": 0.3513
+   },
+   "ft_all_seed2": {
+    "fact": 0.01899999938905239,
+    "policy": 0.21799999475479126,
+    "testimony": 0.0010000000474974513,
+    "value": 0.7630000114440918
+   }
+  }
+ ]
+}

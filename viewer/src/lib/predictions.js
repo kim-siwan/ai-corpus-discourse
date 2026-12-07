@@ -14,7 +14,7 @@ const API = import.meta.env.VITE_API ?? 'http://localhost:8000'
 export const LABELS = ['fact', 'policy', 'testimony', 'value']
 
 export const UNVALIDATED =
-  'Model trained on CDCP citizen comments (CFPB rule), not validated on these submissions.'
+  'Model trained on CDCP citizen comments (CFPB rule); checked on these submissions only against a small blind sample — see the Model tab.'
 
 // Whether predictions are shown at all. Off while hand-coding, so the model's
 // guess is not on screen when the coder makes theirs. Remembered per browser.

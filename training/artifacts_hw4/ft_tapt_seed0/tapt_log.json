@@ -1,0 +1,77 @@
+{
+ "config": {
+  "seed": 0,
+  "batch_size": 32,
+  "max_length": 128,
+  "mlm_probability": 0.15,
+  "head_steps": 300,
+  "head_lr": 0.001,
+  "epochs": 1,
+  "lr": 5e-05,
+  "warmup_fraction": 0.06,
+  "weight_decay": 0.01,
+  "n_monitor": 1000,
+  "limit": null,
+  "base": "sentence-transformers/all-MiniLM-L6-v2"
+ },
+ "n_pool_sentences": 62385,
+ "n_train": 61385,
+ "n_monitor": 1000,
+ "monitor_loss": {
+  "start": 10.904404692888058,
+  "after_stage_A": 6.563437881457614,
+  "after_stage_B": 4.146452238153947
+ },
+ "checks_after_stage_A": {
+  "max_abs_change_word_embeddings": 0.0,
+  "max_abs_change_layer0_query": 0.0,
+  "max_abs_change_head_transform": 0.16315707564353943,
+  "n_trainable_stage_A": 179130
+ },
+ "seconds_stage_A": 28.3,
+ "seconds_stage_B": 3412.1,
+ "stage_B_steps": 1919,
+ "stage_B_curve": [
+  {
+   "step": 200,
+   "train_loss": 5.1137
+  },
+  {
+   "step": 400,
+   "train_loss": 4.8086
+  },
+  {
+   "step": 600,
+   "train_loss": 5.3086
+  },
+  {
+   "step": 800,
+   "train_loss": 4.5931
+  },
+  {
+   "step": 1000,
+   "train_loss": 4.6795
+  },
+  {
+   "step": 1200,
+   "train_loss": 4.517
+  },
+  {
+   "step": 1400,
+   "train_loss": 5.0895
+  },
+  {
+   "step": 1600,
+   "train_loss": 4.4858
+  },
+  {
+   "step": 1800,
+   "train_loss": 4.4105
+  },
+  {
+   "step": 1919,
+   "train_loss": 4.7775
+  }
+ ],
+ "seconds_total": 3445.0
+}

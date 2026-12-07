@@ -1,0 +1,323 @@
+{
+ "coded_file": "hw4/coding/pilot_30_coded.csv",
+ "n_coded": 30,
+ "coded_is_prefix": true,
+ "last_id": "P30",
+ "n_x_excluded": 0,
+ "n_unsure": 4,
+ "random": {
+  "hw2": {
+   "tp": 1,
+   "fp": 0,
+   "fn": 5,
+   "tn": 14,
+   "precision": 1.0,
+   "recall": 0.16666666666666666,
+   "f1": 0.2857142857142857,
+   "ci95": {
+    "precision": [
+     1.0,
+     1.0
+    ],
+    "recall": [
+     0.0,
+     0.5
+    ],
+    "f1": [
+     0.0,
+     0.667
+    ]
+   }
+  },
+  "ft_all_seed2": {
+   "tp": 5,
+   "fp": 0,
+   "fn": 1,
+   "tn": 14,
+   "precision": 1.0,
+   "recall": 0.8333333333333334,
+   "f1": 0.9090909090909091,
+   "ci95": {
+    "precision": [
+     1.0,
+     1.0
+    ],
+    "recall": [
+     0.5,
+     1.0
+    ],
+    "f1": [
+     0.667,
+     1.0
+    ]
+   }
+  }
+ },
+ "random_without_unsure": {
+  "hw2": {
+   "tp": 1,
+   "fp": 0,
+   "fn": 4,
+   "tn": 12,
+   "precision": 1.0,
+   "recall": 0.2,
+   "f1": 0.33333333333333337
+  },
+  "ft_all_seed2": {
+   "tp": 5,
+   "fp": 0,
+   "fn": 0,
+   "tn": 12,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0
+  }
+ },
+ "paired_random": {
+  "hw2 vs ft_all_seed2": {
+   "only_first_right": 0,
+   "only_second_right": 4,
+   "p_exact": 0.125
+  }
+ },
+ "hard": {
+  "hard": {
+   "n": 10,
+   "n_demand": 10,
+   "correct": {
+    "hw2": 3,
+    "ft_all_seed2": 7
+   }
+  }
+ },
+ "random_n": 20,
+ "random_n_demand": 6,
+ "errors": [
+  {
+   "id": "P02",
+   "stratum": "hard",
+   "gold": "y",
+   "unsure": false,
+   "wrong": [
+    "hw2"
+   ],
+   "p_policy": {
+    "hw2": 0.1518,
+    "ft_all_seed2": 0.953000009059906
+   },
+   "sentence": "That should include both optimizing currently operating facilities and reducing downtime for facilities currently offline.",
+   "note": ""
+  },
+  {
+   "id": "P04",
+   "stratum": "random",
+   "gold": "y",
+   "unsure": false,
+   "wrong": [
+    "hw2"
+   ],
+   "p_policy": {
+    "hw2": 0.3653,
+    "ft_all_seed2": 0.9819999933242798
+   },
+   "sentence": "9 \u2022 Work with Congress to Address State AI Laws: The administration should consider a federal AI law that preempts the growing number of state AI laws.",
+   "note": ""
+  },
+  {
+   "id": "P05",
+   "stratum": "hard",
+   "gold": "y",
+   "unsure": false,
+   "wrong": [
+    "hw2"
+   ],
+   "p_policy": {
+    "hw2": 0.0375,
+    "ft_all_seed2": 0.6899999976158142
+   },
+   "sentence": "\u25cf Require that high-impact systems integrate logging features that support post-hoc incident investigation by authorized government agencies or third-party auditors.",
+   "note": ""
+  },
+  {
+   "id": "P06",
+   "stratum": "hard",
+   "gold": "y",
+   "unsure": true,
+   "wrong": [
+    "ft_all_seed2"
+   ],
+   "p_policy": {
+    "hw2": 0.4842,
+    "ft_all_seed2": 0.3790000081062317
+   },
+   "sentence": "AI security certifications are required, and compliance with ISO/IEC 42001 AI Management Systems is enforced to ensure that AI models meet cybersecurity best practices (ISO, 2024).",
+   "note": "insufficient context to confirm"
+  },
+  {
+   "id": "P07",
+   "stratum": "hard",
+   "gold": "y",
+   "unsure": false,
+   "wrong": [
+    "hw2"
+   ],
+   "p_policy": {
+    "hw2": 0.03,
+    "ft_all_seed2": 0.8600000143051147
+   },
+   "sentence": "Guidehouse Page 3 Federal AI Action Plan Response to Request for Information March 15, 2025 the federal government should establish pre-vetted AI contract vehicles that allow agencies to fast-track integration of proven AI tools, with a \u201cFast Track\u201d program that enables agencies to experiment and deploy AI solutions they have already tested within their own or other agencies\u2019 regulatory sandboxes.",
+   "note": ""
+  },
+  {
+   "id": "P09",
+   "stratum": "random",
+   "gold": "y",
+   "unsure": false,
+   "wrong": [
+    "hw2"
+   ],
+   "p_policy": {
+    "hw2": 0.0743,
+    "ft_all_seed2": 0.9509999752044678
+   },
+   "sentence": "Both AI developers and health care entities that use AI tools must be accountable for issues that negatively impact the care delivery process.",
+   "note": ""
+  },
+  {
+   "id": "P10",
+   "stratum": "random",
+   "gold": "y",
+   "unsure": false,
+   "wrong": [
+    "hw2"
+   ],
+   "p_policy": {
+    "hw2": 0.0093,
+    "ft_all_seed2": 0.9549999833106995
+   },
+   "sentence": "Programs must be built with intentional flexibility, where changes are not seen as setbacks but as necessary adaptations to new information.",
+   "note": ""
+  },
+  {
+   "id": "P13",
+   "stratum": "random",
+   "gold": "y",
+   "unsure": false,
+   "wrong": [
+    "hw2"
+   ],
+   "p_policy": {
+    "hw2": 0.0151,
+    "ft_all_seed2": 0.7329999804496765
+   },
+   "sentence": "DARPA and/or Intelligence Advanced Research Projects Activity (IARPA) should fund high-risk, highreward projects aimed at fundamental advances in AI robustness and reliability.",
+   "note": ""
+  },
+  {
+   "id": "P14",
+   "stratum": "hard",
+   "gold": "y",
+   "unsure": false,
+   "wrong": [
+    "hw2"
+   ],
+   "p_policy": {
+    "hw2": 0.1649,
+    "ft_all_seed2": 0.9729999899864197
+   },
+   "sentence": "To meet the President\u2019s goals, the AI Plan should also include economic development initiatives that encourage and streamline private investment in energy infrastructure that can support AI.",
+   "note": ""
+  },
+  {
+   "id": "P17",
+   "stratum": "hard",
+   "gold": "y",
+   "unsure": false,
+   "wrong": [
+    "hw2"
+   ],
+   "p_policy": {
+    "hw2": 0.1366,
+    "ft_all_seed2": 0.8539999723434448
+   },
+   "sentence": "Instead of restricting AI training through excessive copyright barriers, policymakers should focus on investment and leveraging the skills of authors in contributing to AI training, equipping individuals with the skills and resources necessary to work alongside AI to facilitate its development.",
+   "note": ""
+  },
+  {
+   "id": "P20",
+   "stratum": "random",
+   "gold": "y",
+   "unsure": true,
+   "wrong": [
+    "hw2",
+    "ft_all_seed2"
+   ],
+   "p_policy": {
+    "hw2": 0.1012,
+    "ft_all_seed2": 0.25999999046325684
+   },
+   "sentence": "Additionally, establishing \u2022 Standardization of AI risk evaluation clear guidelines for converting existing AI- criteria across agencies to create enabled contracts to outcome-based consistent expectations for vendors and models will help agencies adopt this model accelerate procurement of proven effectively while minimizing risks.",
+   "note": ""
+  },
+  {
+   "id": "P22",
+   "stratum": "hard",
+   "gold": "y",
+   "unsure": false,
+   "wrong": [
+    "ft_all_seed2"
+   ],
+   "p_policy": {
+    "hw2": 0.6417,
+    "ft_all_seed2": 0.414000004529953
+   },
+   "sentence": "However, leaders will require adequate resources and personnel to achieve this.",
+   "note": ""
+  },
+  {
+   "id": "P26",
+   "stratum": "hard",
+   "gold": "y",
+   "unsure": false,
+   "wrong": [
+    "hw2"
+   ],
+   "p_policy": {
+    "hw2": 0.0324,
+    "ft_all_seed2": 0.8420000076293945
+   },
+   "sentence": "\u2022 Mandate Faster Studies and Cost Transparency \u2013 Require ISOs and utilities to complete interconnection studies within 12-18 months.",
+   "note": ""
+  },
+  {
+   "id": "P27",
+   "stratum": "hard",
+   "gold": "y",
+   "unsure": false,
+   "wrong": [
+    "hw2"
+   ],
+   "p_policy": {
+    "hw2": 0.1836,
+    "ft_all_seed2": 0.492000013589859
+   },
+   "sentence": "As adversaries continue to evolve and find new ways to target victims, organizations must increase their emphasis on cybersecurity practices that leverage the most effective technologies - and that includes AI.",
+   "note": ""
+  },
+  {
+   "id": "P29",
+   "stratum": "hard",
+   "gold": "y",
+   "unsure": false,
+   "wrong": [
+    "ft_all_seed2"
+   ],
+   "p_policy": {
+    "hw2": 0.667,
+    "ft_all_seed2": 0.054999999701976776
+   },
+   "sentence": "To achieve this goal, a pragmatic approach to security is required.",
+   "note": ""
+  }
+ ]
+}

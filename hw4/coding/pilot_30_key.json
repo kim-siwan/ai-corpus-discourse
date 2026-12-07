@@ -1,0 +1,521 @@
+{
+ "note": "Open only after coding is finished.",
+ "seed": 4,
+ "n_pool_sentences": 62385,
+ "n_deontic_candidates_scored": 2500,
+ "hard_rule": "deontic; HW2 vs FT-all seed 2 disagree on policy; up to 3 HW2-only, rest FT-all-only",
+ "n_hw2_only_available": 17,
+ "n_ft_only_available": 1384,
+ "items": [
+  {
+   "id": "P01",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-center-for-existential-safety-ai-rfi-2025#p0033:0",
+   "hw2": {
+    "fact": 0.1924,
+    "policy": 0.3287,
+    "testimony": 0.0741,
+    "value": 0.4048
+   },
+   "ft_all_seed2": {
+    "fact": 0.10400000214576721,
+    "policy": 0.18700000643730164,
+    "testimony": 0.1420000046491623,
+    "value": 0.5669999718666077
+   }
+  },
+  {
+   "id": "P02",
+   "stratum": "hard",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-geckorobotics-ai-rfi-2025#p0013:234",
+   "hw2": {
+    "fact": 0.0303,
+    "policy": 0.1518,
+    "testimony": 0.0018,
+    "value": 0.8161
+   },
+   "ft_all_seed2": {
+    "fact": 0.004000000189989805,
+    "policy": 0.953000009059906,
+    "testimony": 0.0010000000474974513,
+    "value": 0.041999999433755875
+   }
+  },
+  {
+   "id": "P03",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-ascap-ai-rfi-2025#p0004:0",
+   "hw2": {
+    "fact": 0.1609,
+    "policy": 0.0346,
+    "testimony": 0.0101,
+    "value": 0.7944
+   },
+   "ft_all_seed2": {
+    "fact": 0.3179999887943268,
+    "policy": 0.15700000524520874,
+    "testimony": 0.029999999329447746,
+    "value": 0.4950000047683716
+   }
+  },
+  {
+   "id": "P04",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-accenture-ai-rfi-2025#p0067:0",
+   "hw2": {
+    "fact": 0.2306,
+    "policy": 0.3653,
+    "testimony": 0.021,
+    "value": 0.3831
+   },
+   "ft_all_seed2": {
+    "fact": 0.004999999888241291,
+    "policy": 0.9819999933242798,
+    "testimony": 0.0010000000474974513,
+    "value": 0.012000000104308128
+   }
+  },
+  {
+   "id": "P05",
+   "stratum": "hard",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-integral-ai-ai-rfi-2025#p0035:308",
+   "hw2": {
+    "fact": 0.3794,
+    "policy": 0.0375,
+    "testimony": 0.026,
+    "value": 0.5571
+   },
+   "ft_all_seed2": {
+    "fact": 0.10599999874830246,
+    "policy": 0.6899999976158142,
+    "testimony": 0.004000000189989805,
+    "value": 0.20000000298023224
+   }
+  },
+  {
+   "id": "P06",
+   "stratum": "hard",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-cirat-ai-rfi-2025#p0029:617",
+   "hw2": {
+    "fact": 0.2516,
+    "policy": 0.4842,
+    "testimony": 0.009,
+    "value": 0.2553
+   },
+   "ft_all_seed2": {
+    "fact": 0.4480000138282776,
+    "policy": 0.3790000081062317,
+    "testimony": 0.00800000037997961,
+    "value": 0.164000004529953
+   }
+  },
+  {
+   "id": "P07",
+   "stratum": "hard",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-guidehouse-ai-rfi-2025#p0025:0",
+   "hw2": {
+    "fact": 0.1551,
+    "policy": 0.03,
+    "testimony": 0.0743,
+    "value": 0.7406
+   },
+   "ft_all_seed2": {
+    "fact": 0.02800000086426735,
+    "policy": 0.8600000143051147,
+    "testimony": 0.003000000026077032,
+    "value": 0.10899999737739563
+   }
+  },
+  {
+   "id": "P08",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-ai-rfi-2025-9401#p0063:128",
+   "hw2": {
+    "fact": 0.2012,
+    "policy": 0.0112,
+    "testimony": 0.0198,
+    "value": 0.7678
+   },
+   "ft_all_seed2": {
+    "fact": 0.04399999976158142,
+    "policy": 0.03200000151991844,
+    "testimony": 0.003000000026077032,
+    "value": 0.9210000038146973
+   }
+  },
+  {
+   "id": "P09",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-kp-ai-rfi-2025#p0026:0",
+   "hw2": {
+    "fact": 0.3411,
+    "policy": 0.0743,
+    "testimony": 0.0156,
+    "value": 0.569
+   },
+   "ft_all_seed2": {
+    "fact": 0.01899999938905239,
+    "policy": 0.9509999752044678,
+    "testimony": 0.0010000000474974513,
+    "value": 0.028999999165534973
+   }
+  },
+  {
+   "id": "P10",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-ai-rfi-2025-7243#p0043:153",
+   "hw2": {
+    "fact": 0.11,
+    "policy": 0.0093,
+    "testimony": 0.0041,
+    "value": 0.8766
+   },
+   "ft_all_seed2": {
+    "fact": 0.017000000923871994,
+    "policy": 0.9549999833106995,
+    "testimony": 0.0010000000474974513,
+    "value": 0.027000000700354576
+   }
+  },
+  {
+   "id": "P11",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-isa-ai-rfi-2025#p0005:705",
+   "hw2": {
+    "fact": 0.1279,
+    "policy": 0.0099,
+    "testimony": 0.0456,
+    "value": 0.8166
+   },
+   "ft_all_seed2": {
+    "fact": 0.024000000208616257,
+    "policy": 0.013000000268220901,
+    "testimony": 0.0020000000949949026,
+    "value": 0.9610000252723694
+   }
+  },
+  {
+   "id": "P12",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-cqa-ai-rfi-2025#p0010:79",
+   "hw2": {
+    "fact": 0.3147,
+    "policy": 0.0599,
+    "testimony": 0.1155,
+    "value": 0.5098
+   },
+   "ft_all_seed2": {
+    "fact": 0.24699999392032623,
+    "policy": 0.07400000095367432,
+    "testimony": 0.017999999225139618,
+    "value": 0.6610000133514404
+   }
+  },
+  {
+   "id": "P13",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-cnas-ai-rfi-2025#p0050:711",
+   "hw2": {
+    "fact": 0.0361,
+    "policy": 0.0151,
+    "testimony": 0.0233,
+    "value": 0.9256
+   },
+   "ft_all_seed2": {
+    "fact": 0.02500000037252903,
+    "policy": 0.7329999804496765,
+    "testimony": 0.004999999888241291,
+    "value": 0.23800000548362732
+   }
+  },
+  {
+   "id": "P14",
+   "stratum": "hard",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-duke-energy-ai-rfi-2025#p0016:157",
+   "hw2": {
+    "fact": 0.0472,
+    "policy": 0.1649,
+    "testimony": 0.0079,
+    "value": 0.78
+   },
+   "ft_all_seed2": {
+    "fact": 0.00800000037997961,
+    "policy": 0.9729999899864197,
+    "testimony": 0.0010000000474974513,
+    "value": 0.017999999225139618
+   }
+  },
+  {
+   "id": "P15",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-ai-rfi-2025-1988#p0006:86",
+   "hw2": {
+    "fact": 0.0298,
+    "policy": 0.0047,
+    "testimony": 0.057,
+    "value": 0.9086
+   },
+   "ft_all_seed2": {
+    "fact": 0.024000000208616257,
+    "policy": 0.010999999940395355,
+    "testimony": 0.04399999976158142,
+    "value": 0.9210000038146973
+   }
+  },
+  {
+   "id": "P16",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-verizon-ai-rfi-2025#p0004:0",
+   "hw2": {
+    "fact": 0.1875,
+    "policy": 0.0541,
+    "testimony": 0.0487,
+    "value": 0.7097
+   },
+   "ft_all_seed2": {
+    "fact": 0.08799999952316284,
+    "policy": 0.027000000700354576,
+    "testimony": 0.004000000189989805,
+    "value": 0.8809999823570251
+   }
+  },
+  {
+   "id": "P17",
+   "stratum": "hard",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-authors-alliance-ai-rfi-2025#p0039:268",
+   "hw2": {
+    "fact": 0.1273,
+    "policy": 0.1366,
+    "testimony": 0.0122,
+    "value": 0.7239
+   },
+   "ft_all_seed2": {
+    "fact": 0.008999999612569809,
+    "policy": 0.8539999723434448,
+    "testimony": 0.0010000000474974513,
+    "value": 0.13600000739097595
+   }
+  },
+  {
+   "id": "P18",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-ai-trust-foundation-ai-rfi-2025#p0005:204",
+   "hw2": {
+    "fact": 0.2691,
+    "policy": 0.0118,
+    "testimony": 0.3183,
+    "value": 0.4008
+   },
+   "ft_all_seed2": {
+    "fact": 0.6079999804496765,
+    "policy": 0.05000000074505806,
+    "testimony": 0.0860000029206276,
+    "value": 0.25600001215934753
+   }
+  },
+  {
+   "id": "P19",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-orf-ai-rfi-2025#p0022:127",
+   "hw2": {
+    "fact": 0.4853,
+    "policy": 0.0525,
+    "testimony": 0.0582,
+    "value": 0.4041
+   },
+   "ft_all_seed2": {
+    "fact": 0.3499999940395355,
+    "policy": 0.03099999949336052,
+    "testimony": 0.004000000189989805,
+    "value": 0.6150000095367432
+   }
+  },
+  {
+   "id": "P20",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-icf-ai-rfi-2025#p0007:0",
+   "hw2": {
+    "fact": 0.0298,
+    "policy": 0.1012,
+    "testimony": 0.0024,
+    "value": 0.8666
+   },
+   "ft_all_seed2": {
+    "fact": 0.03099999949336052,
+    "policy": 0.25999999046325684,
+    "testimony": 0.0020000000949949026,
+    "value": 0.7059999704360962
+   }
+  },
+  {
+   "id": "P21",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-amazon-ai-rfi-2025#p0011:216",
+   "hw2": {
+    "fact": 0.0795,
+    "policy": 0.0348,
+    "testimony": 0.0334,
+    "value": 0.8524
+   },
+   "ft_all_seed2": {
+    "fact": 0.08799999952316284,
+    "policy": 0.05299999937415123,
+    "testimony": 0.010999999940395355,
+    "value": 0.8479999899864197
+   }
+  },
+  {
+   "id": "P22",
+   "stratum": "hard",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-ai-rfi-2025-7342#p0029:574",
+   "hw2": {
+    "fact": 0.0299,
+    "policy": 0.6417,
+    "testimony": 0.0015,
+    "value": 0.327
+   },
+   "ft_all_seed2": {
+    "fact": 0.03500000014901161,
+    "policy": 0.414000004529953,
+    "testimony": 0.0020000000949949026,
+    "value": 0.550000011920929
+   }
+  },
+  {
+   "id": "P23",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-fsscc-ai-rfi-2025#p0008:328",
+   "hw2": {
+    "fact": 0.0222,
+    "policy": 0.836,
+    "testimony": 0.0013,
+    "value": 0.1405
+   },
+   "ft_all_seed2": {
+    "fact": 0.01600000075995922,
+    "policy": 0.9070000052452087,
+    "testimony": 0.003000000026077032,
+    "value": 0.07400000095367432
+   }
+  },
+  {
+   "id": "P24",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-connected-nation-ai-rfi-2025#p0045:229",
+   "hw2": {
+    "fact": 0.0919,
+    "policy": 0.0209,
+    "testimony": 0.0017,
+    "value": 0.8855
+   },
+   "ft_all_seed2": {
+    "fact": 0.3779999911785126,
+    "policy": 0.01899999938905239,
+    "testimony": 0.008999999612569809,
+    "value": 0.593999981880188
+   }
+  },
+  {
+   "id": "P25",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-aiai-ai-rfi-2025#p0061:203",
+   "hw2": {
+    "fact": 0.004,
+    "policy": 0.1231,
+    "testimony": 0.0035,
+    "value": 0.8694
+   },
+   "ft_all_seed2": {
+    "fact": 0.00800000037997961,
+    "policy": 0.11699999868869781,
+    "testimony": 0.0010000000474974513,
+    "value": 0.8730000257492065
+   }
+  },
+  {
+   "id": "P26",
+   "stratum": "hard",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-ge-vernova-ai-rfi-2025#p0046:0",
+   "hw2": {
+    "fact": 0.0747,
+    "policy": 0.0324,
+    "testimony": 0.2002,
+    "value": 0.6928
+   },
+   "ft_all_seed2": {
+    "fact": 0.08399999886751175,
+    "policy": 0.8420000076293945,
+    "testimony": 0.007000000216066837,
+    "value": 0.06800000369548798
+   }
+  },
+  {
+   "id": "P27",
+   "stratum": "hard",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-ai-rfi-2025-1514#p0016:420",
+   "hw2": {
+    "fact": 0.2754,
+    "policy": 0.1836,
+    "testimony": 0.0366,
+    "value": 0.5044
+   },
+   "ft_all_seed2": {
+    "fact": 0.04500000178813934,
+    "policy": 0.492000013589859,
+    "testimony": 0.003000000026077032,
+    "value": 0.460999995470047
+   }
+  },
+  {
+   "id": "P28",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-lavacrypt-rfi-2025#p0011:496",
+   "hw2": {
+    "fact": 0.3323,
+    "policy": 0.0099,
+    "testimony": 0.0928,
+    "value": 0.565
+   },
+   "ft_all_seed2": {
+    "fact": 0.19499999284744263,
+    "policy": 0.24400000274181366,
+    "testimony": 0.032999999821186066,
+    "value": 0.527999997138977
+   }
+  },
+  {
+   "id": "P29",
+   "stratum": "hard",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-ai-rfi-2025-1887#p0012:262",
+   "hw2": {
+    "fact": 0.0115,
+    "policy": 0.667,
+    "testimony": 0.0011,
+    "value": 0.3204
+   },
+   "ft_all_seed2": {
+    "fact": 0.017000000923871994,
+    "policy": 0.054999999701976776,
+    "testimony": 0.0010000000474974513,
+    "value": 0.9269999861717224
+   }
+  },
+  {
+   "id": "P30",
+   "stratum": "random",
+   "ann_id": "cdcp-pred-v1:nitrd-90fr9088-avia-ai-rfi-2025#p0012:112",
+   "hw2": {
+    "fact": 0.2105,
+    "policy": 0.0076,
+    "testimony": 0.0117,
+    "value": 0.7702
+   },
+   "ft_all_seed2": {
+    "fact": 0.6050000190734863,
+    "policy": 0.029999999329447746,
+    "testimony": 0.006000000052154064,
+    "value": 0.35899999737739563
+   }
+  }
+ ]
+}

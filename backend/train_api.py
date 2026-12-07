@@ -15,7 +15,7 @@ asks whether Stop was pressed.
 
 Two rules from the HW2 plan are enforced here, not left to the caller:
   - runs are saved under training/runs/ and never into training/artifacts/,
-    which holds the model the app serves;
+    which holds the HW2 model (the HW4 served model is in training/artifacts_hw4/);
   - interactive runs never score the CDCP test split (it is used once, for
     the served model only).
 
@@ -45,14 +45,19 @@ router = APIRouter()
 
 @router.get("/train/served")
 def served() -> dict:
-    """What the served model is and how it trained — read from its artifact files."""
+    """What the served model is and how it trained — read from its artifact files.
+    `kind` says which model predict.py serves (RFI_MODEL): "hw2" reads
+    training/artifacts/, "ft-tapt" reads training/artifacts_hw4/ft_tapt_seed0/."""
+    import predict  # only its constants; the model itself is loaded once by app.py
+
+    folder = ARTIFACTS if predict.MODEL_KEY == "hw2" else predict.FT_TAPT_RUN
     try:
-        config = json.loads((ARTIFACTS / "config.json").read_text())
-        history = json.loads((ARTIFACTS / "history.json").read_text())
-        metrics = json.loads((ARTIFACTS / "metrics.json").read_text())
+        config = json.loads((folder / "config.json").read_text())
+        history = json.loads((folder / "history.json").read_text())
+        metrics = json.loads((folder / "metrics.json").read_text())
     except FileNotFoundError as e:
         raise HTTPException(503, f"no trained model: {Path(e.filename).name} is missing")
-    return {"config": config, "history": history, "metrics": metrics}
+    return {"kind": predict.MODEL_KEY, "config": config, "history": history, "metrics": metrics}
 
 
 # ---------------------------------------------------------------- interactive training

@@ -1,0 +1,187 @@
+{
+ "rule": "FT-all, seed 0, 4 epochs per lr; choose the lr whose lowest dev loss is lowest. Test never used.",
+ "hw3_chosen": 1e-05,
+ "extended_with": [
+  3e-06,
+  5e-06
+ ],
+ "lowest_dev_loss_lr": 1e-05,
+ "note": "reported only; FT-all and FT-TAPT are both run at 1e-5 (decided before this run)",
+ "runs": [
+  {
+   "encoder_lr": 3e-06,
+   "min_dev_loss": 0.5375367999076843,
+   "at_epoch": 4,
+   "dev_error_at_min": 0.19428571428571428,
+   "dev_policy_f1_at_min": 0.8760330578512396,
+   "history": [
+    {
+     "epoch": 0,
+     "train_loss": 1.3943456411361694,
+     "train_error": 0.7633114514952589,
+     "train_loss_running": null,
+     "dev_loss": 1.3905096054077148,
+     "dev_error": 0.7714285714285715,
+     "dev_macro_f1": 0.1824143075938536,
+     "dev_policy_precision": 0.03488372093023256,
+     "dev_policy_recall": 0.046875,
+     "dev_policy_f1": 0.04
+    },
+    {
+     "epoch": 1,
+     "train_loss": 1.009122371673584,
+     "train_error": 0.4110138584974471,
+     "train_loss_running": 1.2547012421973915,
+     "dev_loss": 0.9870206713676453,
+     "dev_error": 0.38095238095238093,
+     "dev_macro_f1": 0.38129453474918507,
+     "dev_policy_precision": 0.0,
+     "dev_policy_recall": 0.0,
+     "dev_policy_f1": 0.0
+    },
+    {
+     "epoch": 2,
+     "train_loss": 0.6409398317337036,
+     "train_error": 0.22975929978118162,
+     "train_loss_running": 0.834244793930719,
+     "dev_loss": 0.6496914625167847,
+     "dev_error": 0.2361904761904762,
+     "dev_macro_f1": 0.7444581451792511,
+     "dev_policy_precision": 0.8545454545454545,
+     "dev_policy_recall": 0.734375,
+     "dev_policy_f1": 0.7899159663865546
+    },
+    {
+     "epoch": 3,
+     "train_loss": 0.5124168992042542,
+     "train_error": 0.1962071480671043,
+     "train_loss_running": 0.6087576362282731,
+     "dev_loss": 0.559394359588623,
+     "dev_error": 0.2057142857142857,
+     "dev_macro_f1": 0.7824463907225485,
+     "dev_policy_precision": 0.9122807017543859,
+     "dev_policy_recall": 0.8125,
+     "dev_policy_f1": 0.859504132231405
+    },
+    {
+     "epoch": 4,
+     "train_loss": 0.44968780875205994,
+     "train_error": 0.1699489423778264,
+     "train_loss_running": 0.5300580964878548,
+     "dev_loss": 0.5375367999076843,
+     "dev_error": 0.19428571428571428,
+     "dev_macro_f1": 0.7998301256162725,
+     "dev_policy_precision": 0.9298245614035088,
+     "dev_policy_recall": 0.828125,
+     "dev_policy_f1": 0.8760330578512396
+    }
+   ],
+   "new_in_hw4": true
+  },
+  {
+   "encoder_lr": 5e-06,
+   "min_dev_loss": 0.5150689482688904,
+   "at_epoch": 4,
+   "dev_error_at_min": 0.17714285714285713,
+   "dev_policy_f1_at_min": 0.8852459016393442,
+   "history": [
+    {
+     "epoch": 0,
+     "train_loss": 1.3943456411361694,
+     "train_error": 0.7633114514952589,
+     "train_loss_running": null,
+     "dev_loss": 1.3905096054077148,
+     "dev_error": 0.7714285714285715,
+     "dev_macro_f1": 0.1824143075938536,
+     "dev_policy_precision": 0.03488372093023256,
+     "dev_policy_recall": 0.046875,
+     "dev_policy_f1": 0.04
+    },
+    {
+     "epoch": 1,
+     "train_loss": 0.9535214900970459,
+     "train_error": 0.4022611232676878,
+     "train_loss_running": 1.240796405215596,
+     "dev_loss": 0.9248546957969666,
+     "dev_error": 0.3657142857142857,
+     "dev_macro_f1": 0.39131331888992055,
+     "dev_policy_precision": 0.0,
+     "dev_policy_recall": 0.0,
+     "dev_policy_f1": 0.0
+    },
+    {
+     "epoch": 2,
+     "train_loss": 0.5663613080978394,
+     "train_error": 0.21298322392414296,
+     "train_loss_running": 0.7652072532232418,
+     "dev_loss": 0.5871196389198303,
+     "dev_error": 0.21142857142857144,
+     "dev_macro_f1": 0.7742410076728085,
+     "dev_policy_precision": 0.9074074074074074,
+     "dev_policy_recall": 0.765625,
+     "dev_policy_f1": 0.8305084745762712
+    },
+    {
+     "epoch": 3,
+     "train_loss": 0.4620204269886017,
+     "train_error": 0.17286652078774617,
+     "train_loss_running": 0.5556029819471892,
+     "dev_loss": 0.5385251641273499,
+     "dev_error": 0.2019047619047619,
+     "dev_macro_f1": 0.790730001674483,
+     "dev_policy_precision": 0.9152542372881356,
+     "dev_policy_recall": 0.84375,
+     "dev_policy_f1": 0.8780487804878049
+    },
+    {
+     "epoch": 4,
+     "train_loss": 0.39121121168136597,
+     "train_error": 0.14332603938730853,
+     "train_loss_running": 0.48118758738734,
+     "dev_loss": 0.5150689482688904,
+     "dev_error": 0.17714285714285713,
+     "dev_macro_f1": 0.8160164456723588,
+     "dev_policy_precision": 0.9310344827586207,
+     "dev_policy_recall": 0.84375,
+     "dev_policy_f1": 0.8852459016393442
+    }
+   ],
+   "new_in_hw4": true
+  },
+  {
+   "encoder_lr": 1e-05,
+   "min_dev_loss": 0.5005311369895935,
+   "at_epoch": 4,
+   "dev_error_at_min": 0.18666666666666668,
+   "dev_policy_f1_at_min": 0.8943089430894309
+  },
+  {
+   "encoder_lr": 2e-05,
+   "min_dev_loss": 0.5226169228553772,
+   "at_epoch": 4,
+   "dev_error_at_min": 0.18666666666666668,
+   "dev_policy_f1_at_min": 0.8976377952755905
+  },
+  {
+   "encoder_lr": 3e-05,
+   "min_dev_loss": 0.5434339046478271,
+   "at_epoch": 4,
+   "dev_error_at_min": 0.19047619047619047,
+   "dev_policy_f1_at_min": 0.8976377952755905
+  },
+  {
+   "encoder_lr": 5e-05,
+   "min_dev_loss": 0.5541207790374756,
+   "at_epoch": 2,
+   "dev_error_at_min": 0.20952380952380953,
+   "dev_policy_f1_at_min": 0.8870967741935484
+  },
+  {
+   "encoder_lr": 0.0001,
+   "min_dev_loss": 0.5793098211288452,
+   "at_epoch": 1,
+   "dev_error_at_min": 0.21142857142857144,
+   "dev_policy_f1_at_min": 0.8275862068965517
+  }
+ ]
+}

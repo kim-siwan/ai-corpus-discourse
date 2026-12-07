@@ -1,21 +1,23 @@
-"""Label every sentence of the RFI corpus once (HW2, Day B step 2).
+"""Label every sentence of the RFI corpus once (HW2 Day B step 2; HW4 model swap).
 
 Uses the same code path as the live endpoints in predict.py — same sentence
 splitter, same encoder, same network — so what the app shows from these files
 is what POST /predict would return.
 
-    training/.venv/bin/python backend/predict_corpus.py      # ~4 min, CPU
+    training/.venv/bin/python backend/predict_corpus.py                 # served model (ft-tapt)
+    RFI_MODEL=hw2 training/.venv/bin/python backend/predict_corpus.py   # HW2 files again
 
 Writes three things:
 
-  A. training/predictions/cdcp-pred-v1.jsonl   (gitignored, ~35 MB)
+  A. training/predictions/<scheme>.jsonl        (gitignored, ~35 MB; v1 = HW2, v2 = HW4 ft-tapt)
      One stand-off annotation per sentence, in the same fields as the
      annotations table, plus `probs`. Compare with hand codes (coder "kim")
      using the same code. Not written to annotations.db.
   B. viewer/public/predictions/                (committed, small)
      index.json             segment_id -> predicted label codes ("pv" = policy + value)
      docs/<doc_id>.json     segment_id -> [[start, end, label, [p_fact, p_policy, p_testimony, p_value]], ...]
-  C. training/results/rfi_policy_share.json    how much of the RFI is predicted policy
+  C. how much of the RFI is predicted policy:
+     training/results/rfi_policy_share.json (HW2), training/results/hw4/rfi_policy_share_ft_tapt.json (HW4)
 
 Offsets are code points into the paragraph (segment) text, as everywhere else.
 """
@@ -32,9 +34,10 @@ import numpy as np
 import predict
 from predict import FULLTEXT, MODEL_INFO, ROOT, SEGMENTS, model_text, split_sentences
 
-OUT_FULL = ROOT / "training" / "predictions" / "cdcp-pred-v1.jsonl"
+OUT_FULL = ROOT / "training" / "predictions" / f"{MODEL_INFO['scheme']}.jsonl"
 OUT_VIEWER = ROOT / "viewer" / "public" / "predictions"
-OUT_REPORT = ROOT / "training" / "results" / "rfi_policy_share.json"
+OUT_REPORT = (ROOT / "training" / "results" / "rfi_policy_share.json" if predict.MODEL_KEY == "hw2"
+              else ROOT / "training" / "results" / "hw4" / "rfi_policy_share_ft_tapt.json")
 
 CODES = {"fact": "f", "policy": "p", "testimony": "t", "value": "v"}
 THRESHOLDS = [0.4, 0.3, 0.2]
@@ -68,9 +71,7 @@ def main() -> None:
     print(f"{len(segments):,} paragraphs in {len(docs)} documents -> {len(rows):,} sentences")
 
     # ---- 2. encode and classify, all at once
-    X = p.encoder.encode([r[4] for r in rows], batch_size=128, normalize_embeddings=True,
-                         convert_to_numpy=True, show_progress_bar=True)
-    probs = p.model.predict_proba(p.torch.from_numpy(X)).numpy()
+    probs = p.predict_proba([r[4] for r in rows], batch_size=128)
     pred = probs.argmax(axis=1)
 
     # ---- A. full stand-off annotations
@@ -175,11 +176,10 @@ def main() -> None:
 
 def cdcp_deontic_reference(p, POLICY: int) -> dict:
     """The same heuristic on CDCP dev, where the true labels are known."""
-    import cdcp  # training/ is on sys.path via predict.Predictor
-    from embed import embed
+    import cdcp  # training/ is on sys.path via the predictor classes
 
     dev = cdcp.load("dev")
-    probs = p.model.predict_proba(p.torch.from_numpy(embed([e.text for e in dev], "minilm"))).numpy()
+    probs = p.predict_proba([e.text for e in dev])
     pred = probs.argmax(axis=1)
     true = np.array([e.label == "policy" for e in dev])
     has = np.array([bool(DEONTIC.search(e.text)) for e in dev])

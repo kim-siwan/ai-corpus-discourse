@@ -107,13 +107,15 @@ class SentenceEncoder(nn.Module):
     SentenceTransformer(all-MiniLM-L6-v2).encode(..., normalize_embeddings=True),
     but written out so that gradients can flow through it."""
 
-    def __init__(self, max_length: int = 256):
+    def __init__(self, max_length: int = 256, path: str = ENCODER_MODEL):
         super().__init__()
         from transformers import AutoModel, AutoTokenizer
 
-        self.tokenizer = AutoTokenizer.from_pretrained(ENCODER_MODEL)
+        # `path` defaults to the pre-trained MiniLM (HW3). HW4 passes a local folder
+        # holding a MiniLM that was further pre-trained on RFI text (training/tapt.py).
+        self.tokenizer = AutoTokenizer.from_pretrained(path)
         # add_pooling_layer=False: BERT's [CLS] pooler is not used by this model.
-        self.bert = AutoModel.from_pretrained(ENCODER_MODEL, add_pooling_layer=False)
+        self.bert = AutoModel.from_pretrained(path, add_pooling_layer=False)
         self.max_length = max_length
 
     def forward(self, texts: list[str]) -> torch.Tensor:
@@ -132,7 +134,8 @@ class FineTuneModel(nn.Module):
 
     def __init__(self, cfg: dict):
         super().__init__()
-        self.encoder = SentenceEncoder(cfg["max_length"])
+        # "encoder_path" is optional and absent from DEFAULTS, so HW3 configs are unchanged.
+        self.encoder = SentenceEncoder(cfg["max_length"], cfg.get("encoder_path") or ENCODER_MODEL)
         self.head = SentenceTypeMLP(in_dim=384, hidden=cfg["hidden"], n_classes=len(cdcp.LABELS),
                                     activation=cfg["activation"], dropout=cfg["dropout"])
         self.mode = cfg["mode"]

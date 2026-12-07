@@ -1,7 +1,19 @@
-"""Sentence-type predictions (HW2): fact / policy / testimony / value.
+"""Sentence-type predictions: fact / policy / testimony / value.
 
-Loads the trained network from training/artifacts/ once, when the server
-starts, and labels each sentence of a text:
+Loads one trained model once, when the server starts, and labels each
+sentence of a text. Which model is chosen with the RFI_MODEL environment
+variable:
+
+    ft-tapt  (default, HW4) MiniLM adapted to RFI text by masked-word training
+             (training/tapt.py), then fine-tuned end to end on CDCP
+             (training/hw4_finetune.py). Weights: training/artifacts_hw4/ft_tapt_seed0/
+             (a copy of training/runs/hw4/ft_tapt_seed0) -- the seed with the lowest
+             CDCP dev loss of the six HW3/HW4 runs.
+    hw2      frozen MiniLM + the MLP from training/artifacts/ (HW2)
+
+    RFI_MODEL=hw2 training/.venv/bin/uvicorn app:app --app-dir backend --port 8000
+
+Endpoints:
 
     POST /predict                      {"text": "..."}  -> any pasted text
     GET  /predict/segment/{segment_id}                  -> one RFI paragraph
@@ -20,11 +32,12 @@ training/.venv, so run the server from there to get predictions:
 Started from backend/.venv instead, everything from HW1 works as before and
 these two endpoints answer 503.
 
-Predictions on RFI text are unvalidated: the network was trained on CDCP,
+Predictions on RFI text are unvalidated: the networks were trained on CDCP,
 citizen comments on a CFPB rule, not on organizational submissions.
 """
 
 import json
+import os
 import re
 import sys
 from functools import lru_cache
@@ -35,20 +48,71 @@ from pydantic import BaseModel, Field
 
 ROOT = Path(__file__).resolve().parent.parent
 ARTIFACTS = ROOT / "training" / "artifacts"
+FT_TAPT_RUN = ROOT / "training" / "artifacts_hw4" / "ft_tapt_seed0"
 SEGMENTS = ROOT / "pipeline" / "data" / "segments.json"
 FULLTEXT = ROOT / "pipeline" / "data" / "fulltext"
 
-MODEL_INFO = {
-    "name": "minilm-mlp",
-    "scheme": "cdcp-pred-v1",
-    "coder": "model:minilm-mlp",
-    "trained_on": "CDCP (citizen comments, CFPB debt-collection rule)",
-    "validated_on_rfi": False,
+MODELS = {
+    "hw2": {
+        "name": "minilm-mlp",
+        "scheme": "cdcp-pred-v1",
+        "coder": "model:minilm-mlp",
+        "trained_on": "CDCP (citizen comments, CFPB debt-collection rule)",
+        "validated_on_rfi": False,
+    },
+    "ft-tapt": {
+        "name": "minilm-tapt-ft",
+        "scheme": "cdcp-pred-v2",
+        "coder": "model:minilm-tapt-ft",
+        "trained_on": "CDCP (citizen comments, CFPB debt-collection rule); "
+                      "encoder first adapted to unlabeled RFI text (pool documents only)",
+        "validated_on_rfi": False,
+    },
 }
+MODEL_KEY = os.environ.get("RFI_MODEL", "ft-tapt")
+if MODEL_KEY not in MODELS:
+    raise SystemExit(f"RFI_MODEL must be one of {sorted(MODELS)}, not {MODEL_KEY!r}")
+MODEL_INFO = MODELS[MODEL_KEY]
 
 
-class Predictor:
-    """The encoder and the trained MLP, loaded together so they cannot drift apart."""
+class _Base:
+    """What both models share: sentences in, one label + probabilities per sentence out.
+    A subclass sets self.labels and implements predict_proba(texts) -> (n, 4) array."""
+
+    def predict(self, text: str) -> dict:
+        return {"model": MODEL_INFO, **self.predict_many([text])[0]}
+
+    def predict_many(self, texts: list[str]) -> list[dict]:
+        """Several texts — e.g. every paragraph of a document — in one encoder
+        pass, which is much faster than one call per paragraph. Offsets in
+        each result point into its own text."""
+        spans = [split_sentences(t) for t in texts]
+        inputs = [model_text(t[start:end]) for t, sp in zip(texts, spans) for start, end in sp]
+        probs = self.predict_proba(inputs).tolist() if inputs else []
+
+        out, k = [], 0
+        for text, sp in zip(texts, spans):
+            sentences = []
+            for start, end in sp:
+                p = probs[k]
+                k += 1
+                best = max(range(len(self.labels)), key=lambda i: p[i])
+                sentences.append({
+                    "start": start, "end": end, "text": text[start:end],
+                    "label": self.labels[best],
+                    "probs": {label: round(v, 4) for label, v in zip(self.labels, p)},
+                })
+            found = {s["label"] for s in sentences}
+            out.append({
+                "sentences": sentences,
+                "labels": [label for label in self.labels if label in found],  # fixed order
+                "contains_demand": "policy" in found,
+            })
+        return out
+
+
+class Predictor(_Base):
+    """HW2: the frozen encoder and the trained MLP, loaded together so they cannot drift apart."""
 
     def __init__(self, artifacts: Path):
         import torch
@@ -70,41 +134,36 @@ class Predictor:
         self.encoder = SentenceTransformer(label_map["encoder_model"], device="cpu")
         self.torch = torch
 
-    def predict(self, text: str) -> dict:
-        return {"model": MODEL_INFO, **self.predict_many([text])[0]}
+    def predict_proba(self, texts: list[str], batch_size: int = 64):
+        # Same encoder and normalization as in training (embed.py).
+        X = self.encoder.encode(texts, batch_size=batch_size, normalize_embeddings=True,
+                                convert_to_numpy=True, show_progress_bar=False)
+        return self.model.predict_proba(self.torch.from_numpy(X)).numpy()
 
-    def predict_many(self, texts: list[str]) -> list[dict]:
-        """Several texts — e.g. every paragraph of a document — in one encoder
-        pass, which is much faster than one call per paragraph. Offsets in
-        each result point into its own text."""
-        spans = [split_sentences(t) for t in texts]
-        inputs = [model_text(t[start:end]) for t, sp in zip(texts, spans) for start, end in sp]
-        probs = []
-        if inputs:
-            # Same encoder and normalization as in training (embed.py).
-            X = self.encoder.encode(inputs, batch_size=64, normalize_embeddings=True,
-                                    convert_to_numpy=True, show_progress_bar=False)
-            probs = self.model.predict_proba(self.torch.from_numpy(X)).tolist()
 
-        out, k = [], 0
-        for text, sp in zip(texts, spans):
-            sentences = []
-            for start, end in sp:
-                p = probs[k]
-                k += 1
-                best = max(range(len(self.labels)), key=lambda i: p[i])
-                sentences.append({
-                    "start": start, "end": end, "text": text[start:end],
-                    "label": self.labels[best],
-                    "probs": {label: round(v, 4) for label, v in zip(self.labels, p)},
-                })
-            found = {s["label"] for s in sentences}
-            out.append({
-                "sentences": sentences,
-                "labels": [label for label in self.labels if label in found],  # fixed order
-                "contains_demand": "policy" in found,
-            })
-        return out
+class FineTunePredictor(_Base):
+    """HW4: encoder and classifier head trained together (training/finetune.py),
+    so the whole network comes from one model.pt."""
+
+    def __init__(self, run_dir: Path):
+        import torch
+
+        sys.path.insert(0, str(ROOT / "training"))
+        from cdcp import LABELS
+        from finetune import ENCODER_MODEL, FineTuneModel
+
+        config = json.loads((run_dir / "config.json").read_text())
+        # model.pt holds every weight, encoder included, so the encoder is built
+        # from the base MiniLM (same shape, same tokenizer) and then overwritten.
+        # Serving does not need the TAPT checkpoint folder itself.
+        config["encoder_path"] = ENCODER_MODEL
+        self.labels = LABELS
+        self.model = FineTuneModel(config)
+        self.model.load_state_dict(torch.load(run_dir / "model.pt", map_location="cpu", weights_only=True))
+        self.model.eval()
+
+    def predict_proba(self, texts: list[str], batch_size: int = 64):
+        return self.model.predict_proba(texts, batch_size)
 
 
 # ---------------------------------------------------------------- sentences
@@ -154,9 +213,9 @@ def model_text(sentence: str) -> str:
 # ---------------------------------------------------------------- loading
 
 
-def _load() -> tuple[Predictor | None, str | None]:
+def _load() -> tuple[_Base | None, str | None]:
     try:
-        return Predictor(ARTIFACTS), None
+        return (Predictor(ARTIFACTS) if MODEL_KEY == "hw2" else FineTunePredictor(FT_TAPT_RUN)), None
     except ImportError as e:
         return None, f"prediction needs training/.venv ({e.name} is not installed here)"
     except FileNotFoundError as e:
@@ -167,7 +226,7 @@ def _load() -> tuple[Predictor | None, str | None]:
 predictor, unavailable = _load()
 
 
-def _require() -> Predictor:
+def _require() -> _Base:
     if predictor is None:
         raise HTTPException(503, unavailable)
     return predictor

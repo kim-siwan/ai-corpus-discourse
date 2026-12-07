@@ -1,0 +1,44 @@
+{
+ "source": "America’s AI Action Plan (The White House, July 2025), Pillar I, section 'Empower American Workers in the Age of AI', printed pp. 6–7 (PDF pp. 9–10). File: pipeline/data/action_plan/Americas-AI-Action-Plan.pdf",
+ "text_note": "Recommended Policy Actions verbatim; line breaks joined, footnote markers and page furniture removed. W6 keeps the original wording 'identify surface scalable'.",
+ "labels_by": "Siwan Kim, 2026-12-06",
+ "section": "Empower American Workers in the Age of AI",
+ "actions": [
+  {
+   "id": "W1",
+   "label": "Prioritize AI Skills in Education and Workforce Funding",
+   "page": "6",
+   "text": "Led by the Department of Labor (DOL), the Department of Education (ED), NSF, and DOC, prioritize AI skill development as a core objective of relevant education and workforce funding streams. This should include promoting the integration of AI skill development into relevant programs, including career and technical education (CTE), workforce training, apprenticeships, and other federally supported skills initiatives."
+  },
+  {
+   "id": "W2",
+   "label": "Clarify Tax Rules for Employer-Funded AI Training",
+   "page": "6",
+   "text": "Led by the Department of the Treasury, issue guidance clarifying that many AI literacy and AI skill development programs may qualify as eligible educational assistance under Section 132 of the Internal Revenue Code, given AI’s widespread impact reshaping the tasks and skills required across industries and occupations. In applicable situations, this will enable employers to offer tax-free reimbursement for AI-related training and help scale private-sector investment in AI skill development, preserving jobs for American workers."
+  },
+  {
+   "id": "W3",
+   "label": "Track AI’s Labor Market Effects",
+   "page": "6",
+   "text": "Led by the Bureau of Labor Statistics (BLS) and DOC through the Census Bureau and the Bureau of Economic Analysis (BEA), study AI’s impact on the labor market by using data they already collect on these topics, such as the firm-level AI adoption trends the Census Bureau tracks in its Business Trends and Outlook Survey. These agencies could then provide analysis of AI adoption, job creation, displacement, and wage effects."
+  },
+  {
+   "id": "W4",
+   "label": "Establish an AI Workforce Research Hub",
+   "page": "6–7",
+   "text": "Establish the AI Workforce Research Hub under DOL to lead a sustained Federal effort to evaluate the impact of AI on the labor market and the experience of the American worker, in collaboration with BLS and DOC through the Census Bureau and BEA. The Hub would produce recurring analyses, conduct scenario planning for a range of potential AI impact levels, and generate actionable insights to inform workforce and education policy."
+  },
+  {
+   "id": "W5",
+   "label": "Fund Retraining for Workers Facing AI Displacement",
+   "page": "7",
+   "text": "Led by DOL, leverage available discretionary funding, where appropriate, to fund rapid retraining for individuals impacted by AI-related job displacement. Issue clarifying guidance to help states identify eligible dislocated workers in sectors undergoing significant structural change tied to AI adoption, as well as guidance clarifying how state Rapid Response funds can be used to proactively upskill workers at risk of future displacement."
+  },
+  {
+   "id": "W6",
+   "label": "Pilot New Approaches to AI Workforce Transitions",
+   "page": "7",
+   "text": "At DOL and DOC, rapidly pilot new approaches to workforce challenges created by AI, which may include areas such as rapid retraining needs driven by worker displacement and shifting skill requirements for entry-level roles. These pilots should be carried out by states and workforce intermediaries using existing authorities under the Workforce Innovation and Opportunity Act and the Public Works and Economic Development Act, and should be designed to identify surface scalable, performance-driven strategies that help the workforce system adapt to the speed and complexity of AI-driven labor market change."
+  }
+ ]
+}

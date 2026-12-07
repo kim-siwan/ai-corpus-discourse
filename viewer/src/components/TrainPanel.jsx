@@ -25,7 +25,7 @@ export default function TrainPanel({ status }) {
   const [power, setPower] = useState(0)
   const [state, setState] = useState(null) // the run as the backend reports it
   const [error, setError] = useState(null)
-  const [reference, setReference] = useState(null) // the served model's dev error
+  const [reference, setReference] = useState(null) // the served model's dev result: { kind, dev }
 
   const ready = status?.available
   const running = state?.status === 'running'
@@ -38,7 +38,7 @@ export default function TrainPanel({ status }) {
       .then((r) => r && setState(r))
       .catch(() => {})
     served()
-      .then((d) => setReference(d.metrics.dev))
+      .then((d) => setReference({ kind: d.kind, dev: d.metrics.dev }))
       .catch(() => {})
   }, [ready])
 
@@ -74,7 +74,8 @@ export default function TrainPanel({ status }) {
     <div className="trainpanel">
       <p className="paste-note">
         Train a new network with your own settings and watch it learn. The backend runs the same seven-step loop
-        that trained the served model (<code>training/train.py</code>), on the cached CDCP embeddings, with early
+        that trained the HW2 network (<code>training/train.py</code>: frozen MiniLM + MLP, plain SGD), on the
+        cached CDCP embeddings, with early
         stopping on dev loss. Runs are saved under <code>training/runs/</code>; the served model is not replaced,
         and the test split is not used here.
       </p>
@@ -86,7 +87,7 @@ export default function TrainPanel({ status }) {
             {LRS.map((v) => (
               <option key={v} value={v}>
                 {v}
-                {v === 0.1 ? ' (served)' : ''}
+                {v === 0.1 ? ' (HW2 choice)' : ''}
               </option>
             ))}
           </select>
@@ -171,11 +172,12 @@ export default function TrainPanel({ status }) {
               {reference && (
                 <>
                   {' '}
-                  — served model: dev error {f3(reference.error)}, policy F1 {f2(reference.per_class.policy.f1)}
+                  — {reference.kind === 'ft-tapt' ? 'served HW4 model (fine-tuned)' : 'served model'}: dev error{' '}
+                  {f3(reference.dev.error)}, policy F1 {f2(reference.dev.per_class.policy.f1)}
                 </>
               )}
               .<br />
-              Saved to <code>{state.out_dir}</code>. The served model (<code>training/artifacts/</code>) is unchanged.
+              Saved to <code>{state.out_dir}</code>. The served model is unchanged.
             </p>
           )}
           {state.error && <p className="state--error paste-error">{state.error}</p>}

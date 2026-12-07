@@ -4,11 +4,21 @@ import { points, served } from '../lib/training.js'
 
 // Training monitor for the model the app serves: how its loss and error
 // moved per epoch, and how it scored on train, dev and the set-aside test
-// split. Everything comes from training/artifacts/ through GET /train/served.
+// split. Everything comes through GET /train/served, from the served model's
+// folder: training/artifacts_hw4/ft_tapt_seed0/ (HW4, default) or
+// training/artifacts/ (HW2, when the backend runs with RFI_MODEL=hw2).
 
 // From the Day 1 comparison (training/results/day1_minilm.json): the shallow
 // benchmark the network has to beat on CDCP test error.
 const BENCHMARK = { name: 'TF-IDF + LogReg (shallow benchmark)', error: 0.327, macro_f1: 0.615, policy_f1: 0.71 }
+
+// Earlier models of this project, CDCP test, mean of 3 seeds each
+// (training/artifacts/metrics.json, training/results/hw3/ft_all_seed*/metrics.json).
+// Shown under the HW4 model so its gain over each step is visible.
+const EARLIER = [
+  { name: 'HW2 frozen MiniLM + MLP, test (3 seeds)', error: 0.292, macro_f1: 0.649, policy_f1: 0.61 },
+  { name: 'HW3 fine-tuned MiniLM, test (3 seeds)', error: 0.223, macro_f1: 0.751, policy_f1: 0.81 },
+]
 
 const f3 = (x) => (x == null ? '—' : x.toFixed(3))
 const f2 = (x) => (x == null ? '—' : x.toFixed(2))
@@ -31,7 +41,9 @@ export default function ServedModel({ status }) {
   if (error) return <p className="backend-off">Training record unavailable: {error}</p>
   if (!data) return <p className="backend-off">Loading the training record…</p>
 
-  const { config: c, history, metrics: m } = data
+  const { kind, config: c, history, metrics: m } = data
+  const hw4 = kind === 'ft-tapt'
+  const comparisons = hw4 ? [...EARLIER, BENCHMARK] : [BENCHMARK]
   const seeds = m.final_setting_3_seeds
   const ci = m.test.policy_f1_ci
   const cm = m.test.confusion_matrix
@@ -43,12 +55,22 @@ export default function ServedModel({ status }) {
 
   return (
     <div className="served">
-      <p className="served-config">
-        MiniLM (frozen) → Linear {c.hidden.join('→')} → ReLU → Dropout {c.dropout} → Linear 4 ·{' '}
-        {c.n_parameters.toLocaleString()} weights · plain SGD, lr {c.lr} · class weight p {c.class_weight_power} ·
-        batch {c.batch_size} · seed {c.seed} · best epoch <b>{m.best_epoch}</b> (
-        {m.stop_reason === 'early_stop' ? `early-stopped at ${m.last_epoch}` : m.stop_reason})
-      </p>
+      {hw4 ? (
+        <p className="served-config">
+          MiniLM, first adapted to RFI text by masked-word training (TAPT, pool documents only) → fine-tuned end to
+          end on CDCP with a Linear {c.hidden.join('→')} → ReLU → Dropout {c.dropout} → Linear 4 head ·{' '}
+          {c.n_parameters_trainable.toLocaleString()} weights, all trained · AdamW, encoder lr {c.encoder_lr}, head
+          lr {c.head_lr} · batch {c.batch_size} · seed {c.seed} · best epoch <b>{m.best_epoch}</b> (
+          {m.stop_reason === 'early_stop' ? `early-stopped at ${m.last_epoch}` : m.stop_reason})
+        </p>
+      ) : (
+        <p className="served-config">
+          MiniLM (frozen) → Linear {c.hidden.join('→')} → ReLU → Dropout {c.dropout} → Linear 4 ·{' '}
+          {c.n_parameters.toLocaleString()} weights · plain SGD, lr {c.lr} · class weight p {c.class_weight_power} ·
+          batch {c.batch_size} · seed {c.seed} · best epoch <b>{m.best_epoch}</b> (
+          {m.stop_reason === 'early_stop' ? `early-stopped at ${m.last_epoch}` : m.stop_reason})
+        </p>
+      )}
 
       <div className="served-charts">
         <LossChart
@@ -69,9 +91,9 @@ export default function ServedModel({ status }) {
         />
       </div>
       <p className="served-read">
-        Dev loss stops falling around epoch 20 while train loss keeps going down: the network starts fitting the
-        training set rather than the pattern. Early stopping keeps the weights from the epoch with the lowest dev
-        loss.
+        {hw4
+          ? 'With every weight trained, the network fits fast: dev loss is lowest at epoch 4 and rises after it while train loss keeps falling. Early stopping keeps the weights from the epoch with the lowest dev loss.'
+          : 'Dev loss stops falling around epoch 20 while train loss keeps going down: the network starts fitting the training set rather than the pattern. Early stopping keeps the weights from the epoch with the lowest dev loss.'}
       </p>
 
       <table className="results">
@@ -113,15 +135,17 @@ export default function ServedModel({ status }) {
               </td>
             </tr>
           ))}
-          <tr className="results-bench">
-            <td>{BENCHMARK.name}, test</td>
-            <td className="num">836</td>
-            <td className="num">{f3(BENCHMARK.error)}</td>
-            <td className="num">{f3(BENCHMARK.macro_f1)}</td>
-            <td className="num">—</td>
-            <td className="num">—</td>
-            <td className="num">{f2(BENCHMARK.policy_f1)}</td>
-          </tr>
+          {comparisons.map((b) => (
+            <tr key={b.name} className="results-bench">
+              <td>{b === BENCHMARK ? `${b.name}, test` : b.name}</td>
+              <td className="num">836</td>
+              <td className="num">{f3(b.error)}</td>
+              <td className="num">{f3(b.macro_f1)}</td>
+              <td className="num">—</td>
+              <td className="num">—</td>
+              <td className="num">{f2(b.policy_f1)}</td>
+            </tr>
+          ))}
         </tbody>
       </table>
       <p className="served-read">

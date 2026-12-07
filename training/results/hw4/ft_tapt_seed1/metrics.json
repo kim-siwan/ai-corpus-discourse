@@ -1,0 +1,220 @@
+{
+ "optimizer": "AdamW (head lr / encoder lr), linear warmup then constant",
+ "n_parameters_total": 22615172,
+ "n_parameters_trainable": 22615172,
+ "best_epoch": 4,
+ "last_epoch": 7,
+ "stop_reason": "early_stop",
+ "under_trained": false,
+ "train": {
+  "loss": 0.3241431713104248,
+  "error": 0.11451495258935084,
+  "macro_f1": 0.885513060341719,
+  "per_class": {
+   "fact": {
+    "precision": 0.812992125984252,
+    "recall": 0.7605893186003683,
+    "f1": 0.7859181731684111,
+    "support": 543
+   },
+   "policy": {
+    "precision": 0.9340974212034384,
+    "recall": 0.9532163742690059,
+    "f1": 0.9435600578871202,
+    "support": 342
+   },
+   "testimony": {
+    "precision": 0.9556737588652482,
+    "recall": 0.8792822185970636,
+    "f1": 0.9158878504672897,
+    "support": 613
+   },
+   "value": {
+    "precision": 0.8705526116578349,
+    "recall": 0.9244372990353698,
+    "f1": 0.8966861598440545,
+    "support": 1244
+   }
+  },
+  "confusion_matrix": {
+   "labels": [
+    "fact",
+    "policy",
+    "testimony",
+    "value"
+   ],
+   "rows_true_cols_pred": [
+    [
+     413,
+     8,
+     5,
+     117
+    ],
+    [
+     3,
+     326,
+     0,
+     13
+    ],
+    [
+     32,
+     1,
+     539,
+     41
+    ],
+    [
+     60,
+     14,
+     20,
+     1150
+    ]
+   ]
+  },
+  "missed_policy": 16,
+  "missed_policy_to_value_share": 0.8125
+ },
+ "dev": {
+  "loss": 0.5045323967933655,
+  "error": 0.2019047619047619,
+  "macro_f1": 0.7935091515727395,
+  "per_class": {
+   "fact": {
+    "precision": 0.57,
+    "recall": 0.75,
+    "f1": 0.6477272727272727,
+    "support": 76
+   },
+   "policy": {
+    "precision": 0.9016393442622951,
+    "recall": 0.859375,
+    "f1": 0.88,
+    "support": 64
+   },
+   "testimony": {
+    "precision": 0.8895705521472392,
+    "recall": 0.8285714285714286,
+    "f1": 0.8579881656804734,
+    "support": 175
+   },
+   "value": {
+    "precision": 0.8059701492537313,
+    "recall": 0.7714285714285715,
+    "f1": 0.7883211678832117,
+    "support": 210
+   }
+  },
+  "confusion_matrix": {
+   "labels": [
+    "fact",
+    "policy",
+    "testimony",
+    "value"
+   ],
+   "rows_true_cols_pred": [
+    [
+     57,
+     1,
+     4,
+     14
+    ],
+    [
+     5,
+     55,
+     0,
+     4
+    ],
+    [
+     9,
+     0,
+     145,
+     21
+    ],
+    [
+     29,
+     5,
+     14,
+     162
+    ]
+   ]
+  },
+  "missed_policy": 9,
+  "missed_policy_to_value_share": 0.4444444444444444
+ },
+ "test": {
+  "loss": 0.5591558814048767,
+  "error": 0.22248803827751196,
+  "macro_f1": 0.7491766758055554,
+  "per_class": {
+   "fact": {
+    "precision": 0.5528455284552846,
+    "recall": 0.576271186440678,
+    "f1": 0.5643153526970954,
+    "support": 118
+   },
+   "policy": {
+    "precision": 0.8,
+    "recall": 0.8172043010752689,
+    "f1": 0.8085106382978723,
+    "support": 93
+   },
+   "testimony": {
+    "precision": 0.875,
+    "recall": 0.7486631016042781,
+    "f1": 0.8069164265129684,
+    "support": 187
+   },
+   "value": {
+    "precision": 0.7991266375545851,
+    "recall": 0.8356164383561644,
+    "f1": 0.8169642857142857,
+    "support": 438
+   }
+  },
+  "confusion_matrix": {
+   "labels": [
+    "fact",
+    "policy",
+    "testimony",
+    "value"
+   ],
+   "rows_true_cols_pred": [
+    [
+     68,
+     3,
+     3,
+     44
+    ],
+    [
+     4,
+     76,
+     2,
+     11
+    ],
+    [
+     10,
+     0,
+     140,
+     37
+    ],
+    [
+     41,
+     16,
+     15,
+     366
+    ]
+   ]
+  },
+  "missed_policy": 17,
+  "missed_policy_to_value_share": 0.6470588235294118,
+  "policy_f1_ci": {
+   "f1": 0.8085106382978723,
+   "ci95": [
+    0.7310278514588859,
+    0.8718283582089552
+   ],
+   "n_boot": 1000,
+   "unit": "comment",
+   "n_units": 150
+  }
+ }
+}

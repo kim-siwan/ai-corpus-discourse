@@ -1,0 +1,11 @@
+﻿id,action_id,segment_id,start,end,sentence,code,unsure,note,seconds
+R01,W1,nitrd-90fr9088-accenture-ai-rfi-2025#p0038,244,372,"The administration should direct agencies to prioritize hiring AI and data science skills and workers with experience using AI.",t,,"",43
+R02,W1,nitrd-90fr9088-bpc-ai-rfi-2025#p0041,0,76,"• Support existing DOE programs that are training the national AI workforce.",t,,"",12
+R03,W1,nitrd-90fr9088-nsba-ai-rfi-2025#p0012,0,217,"4 U.S. National Science Foundation, “Advancing Education for the Future AI Workforce (EducateAI),” Dec 2023, https://www.nsf.gov/funding/opportunities/dcl-advancing-education-future-ai-workforceeducateai/nsf24-025.",u,,"citation",12
+R04,W1,nitrd-90fr9088-microsoft-ai-rfi-2025#p0023,399,629,"Incentivize and prioritize federal funds and grants that support partnerships between technology companies and educational programs, including apprenticeship and credentialed organizations, to develop up- to-date AI curriculum.",s,,"",8
+R05,W5,nitrd-90fr9088-equinix-ai-rfi-2025#p0045,0,121,"• Support Reskilling: Back programs to transition workers from declining industries and veterans into AI-related fields.",s,,"",20
+R06,W5,nitrd-90fr9088-mit-csail-ai-rfi-2025#p0006,448,598,"Invest in robust job transition and retraining programs to ensure that workers displaced by AI can continue contributing meaningfully to the economy.",s,,"",16
+R07,W5,nitrd-90fr9088-ai-rfi-2025-1417#p0047,639,811,"• The administration should direct the DOL to reprioritize existing grants and education and training programs to favor AI-robust occupations, trades apprenticeships, etc.",s,,"",9
+R08,W5,nitrd-90fr9088-njedge-ai-rfi-2025#p0009,197,288,"• Address AI-related job displacement by funding retraining programs for affected workers.",t,y,"somewhat between 1 and 2",18
+R09,W1,nitrd-90fr9088-njedge-ai-rfi-2025#p0007,0,125,"• Establish targeted funding for AI workforce development programs to build a skilled talent pool in AI-related disciplines.",s,,"",23
+R10,W5,nitrd-90fr9088-ai-rfi-2025-3147#p0043,796,995,"• Supporting reskilling and upskilling initiatives: Policymakers should support workforce retraining programs to equip existing workers with necessary AI skills to transition into AI-related roles.",s,,"",7

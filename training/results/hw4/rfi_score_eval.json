@@ -1,0 +1,2128 @@
+{
+ "coded_file": "hw4/coding/eval_300_coded.csv",
+ "n_coded": 150,
+ "coded_is_prefix": true,
+ "last_id": "E150",
+ "n_x_excluded": 15,
+ "n_unsure": 5,
+ "random": {
+  "hw2": {
+   "tp": 2,
+   "fp": 2,
+   "fn": 45,
+   "tn": 58,
+   "precision": 0.5,
+   "recall": 0.0425531914893617,
+   "f1": 0.0784313725490196,
+   "ci95": {
+    "precision": [
+     0.0,
+     1.0
+    ],
+    "recall": [
+     0.0,
+     0.106
+    ],
+    "f1": [
+     0.0,
+     0.189
+    ]
+   }
+  },
+  "ft_all_seed2": {
+   "tp": 15,
+   "fp": 0,
+   "fn": 32,
+   "tn": 60,
+   "precision": 1.0,
+   "recall": 0.3191489361702128,
+   "f1": 0.48387096774193555,
+   "ci95": {
+    "precision": [
+     1.0,
+     1.0
+    ],
+    "recall": [
+     0.2,
+     0.435
+    ],
+    "f1": [
+     0.333,
+     0.606
+    ]
+   }
+  },
+  "ft_all_seed0": {
+   "tp": 16,
+   "fp": 0,
+   "fn": 31,
+   "tn": 60,
+   "precision": 1.0,
+   "recall": 0.3404255319148936,
+   "f1": 0.5079365079365079,
+   "ci95": {
+    "precision": [
+     1.0,
+     1.0
+    ],
+    "recall": [
+     0.219,
+     0.462
+    ],
+    "f1": [
+     0.359,
+     0.632
+    ]
+   }
+  },
+  "ft_all_seed1": {
+   "tp": 19,
+   "fp": 0,
+   "fn": 28,
+   "tn": 60,
+   "precision": 1.0,
+   "recall": 0.40425531914893614,
+   "f1": 0.5757575757575757,
+   "ci95": {
+    "precision": [
+     1.0,
+     1.0
+    ],
+    "recall": [
+     0.275,
+     0.531
+    ],
+    "f1": [
+     0.431,
+     0.693
+    ]
+   }
+  },
+  "ft_tapt_seed0": {
+   "tp": 24,
+   "fp": 4,
+   "fn": 23,
+   "tn": 56,
+   "precision": 0.8571428571428571,
+   "recall": 0.5106382978723404,
+   "f1": 0.64,
+   "ci95": {
+    "precision": [
+     0.72,
+     0.969
+    ],
+    "recall": [
+     0.375,
+     0.644
+    ],
+    "f1": [
+     0.508,
+     0.756
+    ]
+   }
+  },
+  "ft_tapt_seed1": {
+   "tp": 25,
+   "fp": 3,
+   "fn": 22,
+   "tn": 57,
+   "precision": 0.8928571428571429,
+   "recall": 0.5319148936170213,
+   "f1": 0.6666666666666667,
+   "ci95": {
+    "precision": [
+     0.778,
+     1.0
+    ],
+    "recall": [
+     0.396,
+     0.66
+    ],
+    "f1": [
+     0.543,
+     0.765
+    ]
+   }
+  },
+  "ft_tapt_seed2": {
+   "tp": 21,
+   "fp": 3,
+   "fn": 26,
+   "tn": 57,
+   "precision": 0.875,
+   "recall": 0.44680851063829785,
+   "f1": 0.591549295774648,
+   "ci95": {
+    "precision": [
+     0.727,
+     1.0
+    ],
+    "recall": [
+     0.31,
+     0.577
+    ],
+    "f1": [
+     0.448,
+     0.71
+    ]
+   }
+  }
+ },
+ "random_without_unsure": {
+  "hw2": {
+   "tp": 2,
+   "fp": 2,
+   "fn": 42,
+   "tn": 57,
+   "precision": 0.5,
+   "recall": 0.045454545454545456,
+   "f1": 0.08333333333333334
+  },
+  "ft_all_seed2": {
+   "tp": 14,
+   "fp": 0,
+   "fn": 30,
+   "tn": 59,
+   "precision": 1.0,
+   "recall": 0.3181818181818182,
+   "f1": 0.4827586206896552
+  },
+  "ft_all_seed0": {
+   "tp": 15,
+   "fp": 0,
+   "fn": 29,
+   "tn": 59,
+   "precision": 1.0,
+   "recall": 0.3409090909090909,
+   "f1": 0.5084745762711864
+  },
+  "ft_all_seed1": {
+   "tp": 18,
+   "fp": 0,
+   "fn": 26,
+   "tn": 59,
+   "precision": 1.0,
+   "recall": 0.4090909090909091,
+   "f1": 0.5806451612903226
+  },
+  "ft_tapt_seed0": {
+   "tp": 22,
+   "fp": 4,
+   "fn": 22,
+   "tn": 55,
+   "precision": 0.8461538461538461,
+   "recall": 0.5,
+   "f1": 0.6285714285714286
+  },
+  "ft_tapt_seed1": {
+   "tp": 23,
+   "fp": 3,
+   "fn": 21,
+   "tn": 56,
+   "precision": 0.8846153846153846,
+   "recall": 0.5227272727272727,
+   "f1": 0.6571428571428571
+  },
+  "ft_tapt_seed2": {
+   "tp": 20,
+   "fp": 3,
+   "fn": 24,
+   "tn": 56,
+   "precision": 0.8695652173913043,
+   "recall": 0.45454545454545453,
+   "f1": 0.5970149253731344
+  }
+ },
+ "paired_random": {
+  "hw2 vs ft_all_seed2": {
+   "only_first_right": 0,
+   "only_second_right": 15,
+   "p_exact": 0.0001
+  },
+  "hw2 vs ft_all_seed0": {
+   "only_first_right": 0,
+   "only_second_right": 16,
+   "p_exact": 0.0
+  },
+  "hw2 vs ft_all_seed1": {
+   "only_first_right": 0,
+   "only_second_right": 19,
+   "p_exact": 0.0
+  },
+  "hw2 vs ft_tapt_seed0": {
+   "only_first_right": 4,
+   "only_second_right": 24,
+   "p_exact": 0.0002
+  },
+  "hw2 vs ft_tapt_seed1": {
+   "only_first_right": 3,
+   "only_second_right": 25,
+   "p_exact": 0.0
+  },
+  "hw2 vs ft_tapt_seed2": {
+   "only_first_right": 3,
+   "only_second_right": 21,
+   "p_exact": 0.0003
+  },
+  "ft_all_seed2 vs ft_all_seed0": {
+   "only_first_right": 0,
+   "only_second_right": 1,
+   "p_exact": 1.0
+  },
+  "ft_all_seed2 vs ft_all_seed1": {
+   "only_first_right": 0,
+   "only_second_right": 4,
+   "p_exact": 0.125
+  },
+  "ft_all_seed2 vs ft_tapt_seed0": {
+   "only_first_right": 4,
+   "only_second_right": 9,
+   "p_exact": 0.2668
+  },
+  "ft_all_seed2 vs ft_tapt_seed1": {
+   "only_first_right": 4,
+   "only_second_right": 11,
+   "p_exact": 0.1185
+  },
+  "ft_all_seed2 vs ft_tapt_seed2": {
+   "only_first_right": 4,
+   "only_second_right": 7,
+   "p_exact": 0.5488
+  },
+  "ft_all_seed0 vs ft_all_seed1": {
+   "only_first_right": 0,
+   "only_second_right": 3,
+   "p_exact": 0.25
+  },
+  "ft_all_seed0 vs ft_tapt_seed0": {
+   "only_first_right": 4,
+   "only_second_right": 8,
+   "p_exact": 0.3877
+  },
+  "ft_all_seed0 vs ft_tapt_seed1": {
+   "only_first_right": 4,
+   "only_second_right": 10,
+   "p_exact": 0.1796
+  },
+  "ft_all_seed0 vs ft_tapt_seed2": {
+   "only_first_right": 4,
+   "only_second_right": 6,
+   "p_exact": 0.7539
+  },
+  "ft_all_seed1 vs ft_tapt_seed0": {
+   "only_first_right": 6,
+   "only_second_right": 7,
+   "p_exact": 1.0
+  },
+  "ft_all_seed1 vs ft_tapt_seed1": {
+   "only_first_right": 6,
+   "only_second_right": 9,
+   "p_exact": 0.6072
+  },
+  "ft_all_seed1 vs ft_tapt_seed2": {
+   "only_first_right": 6,
+   "only_second_right": 5,
+   "p_exact": 1.0
+  },
+  "ft_tapt_seed0 vs ft_tapt_seed1": {
+   "only_first_right": 2,
+   "only_second_right": 4,
+   "p_exact": 0.6875
+  },
+  "ft_tapt_seed0 vs ft_tapt_seed2": {
+   "only_first_right": 4,
+   "only_second_right": 2,
+   "p_exact": 0.6875
+  },
+  "ft_tapt_seed1 vs ft_tapt_seed2": {
+   "only_first_right": 5,
+   "only_second_right": 1,
+   "p_exact": 0.2188
+  }
+ },
+ "hard": {
+  "hard_ft_only": {
+   "n": 11,
+   "n_demand": 10,
+   "correct": {
+    "hw2": 1,
+    "ft_all_seed2": 10,
+    "ft_all_seed0": 10,
+    "ft_all_seed1": 10,
+    "ft_tapt_seed0": 10,
+    "ft_tapt_seed1": 10,
+    "ft_tapt_seed2": 10
+   }
+  },
+  "hard_hw2_only": {
+   "n": 6,
+   "n_demand": 4,
+   "correct": {
+    "hw2": 4,
+    "ft_all_seed2": 2,
+    "ft_all_seed0": 3,
+    "ft_all_seed1": 3,
+    "ft_tapt_seed0": 3,
+    "ft_tapt_seed1": 3,
+    "ft_tapt_seed2": 2
+   }
+  },
+  "hard_neither": {
+   "n": 11,
+   "n_demand": 6,
+   "correct": {
+    "hw2": 5,
+    "ft_all_seed2": 5,
+    "ft_all_seed0": 5,
+    "ft_all_seed1": 5,
+    "ft_tapt_seed0": 6,
+    "ft_tapt_seed1": 6,
+    "ft_tapt_seed2": 6
+   }
+  }
+ },
+ "random_n": 107,
+ "random_n_demand": 47,
+ "errors": [
+  {
+   "id": "E004",
+   "stratum": "random",
+   "gold": "y",
+   "unsure": false,
+   "wrong": [
+    "hw2",
+    "ft_all_seed2",
+    "ft_all_seed0",
+    "ft_tapt_seed0",
+    "ft_tapt_seed1",
+    "ft_tapt_seed2"
+   ],
+   "p_policy": {
+    "hw2": 0.0895,
+    "ft_all_seed2": 0.4320000112056732,
+    "ft_all_seed0": 0.35600000619888306,
+    "ft_all_seed1": 0.7459999918937683,
+    "ft_tapt_seed0": 0.21899999678134918,
+    "ft_tapt_seed1": 0.4449999928474426,
+    "ft_tapt_seed2": 0.29899999499320984
+   },
+   "sentence": "Regulation from the Federal Government that all States within the Union must comply with is absolutely essential regarding the uses and technologies of, including but not limited to: artificial intelligence, deep fakes, clairvoyance \u201cthought broadcast\u201d technologies, non-consensually implanted optical lenses, sensory devices, audio devices, augmented reality, time and matter relocation technologies (microwave, photonic).",
+   "note": ""
+  },
+  {
+   "id": "E006",
+   "stratum": "hard_hw2_only",
+   "gold": "y",
+   "unsure": false,
+   "wrong": [
+    "ft_all_seed2"
+   ],
+   "p_policy": {
+    "hw2": 0.6649,
+    "ft_all_seed2": 0.4880000054836273,
+    "ft_all_seed0": 0.7080000042915344,
+    "ft_all_seed1": 0.7480000257492065,
+    "ft_tapt_seed0": 0.972000002861023,
+    "ft_tapt_seed1": 0.9559999704360962,
+    "ft_tapt_seed2": 0.9319999814033508
+   },
+   "sentence": "12 E. To the Extent Additional Action is Needed, OSTP Should Embrace a Voluntary, Flexible, and Risk-Based Approach",
+   "note": ""
+  },
+  {
+   "id": "E008",
+   "stratum": "random",
+   "gold": "n",
+   "unsure": false,
+   "wrong": [
+    "ft_tapt_seed1"
+   ],
+   "p_policy": {
+    "hw2": 0.0221,
+    "ft_all_seed2": 0.10700000077486038,
+    "ft_all_seed0": 0.10999999940395355,
+    "ft_all_seed1": 0.14800000190734863,
+    "ft_tapt_seed0": 0.35499998927116394,
+    "ft_tapt_seed1": 0.42800000309944153,
+    "ft_tapt_seed2": 0.3720000088214874
+   },
+   "sentence": "Establishing Continuous Cybersecurity Capability Evaluations: Advanced AI systems can both enhance and threaten cybersecurity through vulnerability discovery, exploit development, and evasion tactics.",
+   "note": ""
+  },
+  {
+   "id": "E010",
+   "stratum": "hard_ft_only",
+   "gold": "y",
+   "unsure": false,
+   "wrong": [
+    "hw2"
+   ],
+   "p_policy": {
+    "hw2": 0.1585,
+    "ft_all_seed2": 0.871999979019165,
+    "ft_all_seed0": 0.8529999852180481,
+    "ft_all_seed1": 0.7350000143051147,
+    "ft_tapt_seed0": 0.8450000286102295,
+    "ft_tapt_seed1": 0.7139999866485596,
+    "ft_tapt_seed2": 0.8149999976158142
+   },
+   "sentence": "However, these tools must be designed inclusively to ensure they meet the needs of this student population.",
+   "note": ""
+  },
+  {
+   "id": "E013",
+   "stratum": "random",
+   "gold": "y",
+   "unsure": false,
+   "wrong": [
+    "hw2"
+   ],
+   "p_policy": {
+    "hw2": 0.0297,
+    "ft_all_seed2": 0.7620000243186951,
+    "ft_all_seed0": 0.847000002861023,
+    "ft_all_seed1": 0.7839999794960022,
+    "ft_tapt_seed0": 0.8610000014305115,
+    "ft_tapt_seed1": 0.875,
+    "ft_tapt_seed2": 0.871999979019165
+   },
+   "sentence": "\u2022 Establish funding programs for AI-driven venue optimization, including real-time crowd management, AI-based scheduling, and intelligent infrastructure automation.",
+   "note": ""
+  },
+  {
+   "id": "E019",
+   "stratum": "random",
+   "gold": "y",
+   "unsure": false,
+   "wrong": [
+    "hw2",
+    "ft_all_seed2",
+    "ft_all_seed0",
+    "ft_all_seed1",
+    "ft_tapt_seed0",
+    "ft_tapt_seed1",
+    "ft_tapt_seed2"
+   ],
+   "p_policy": {
+    "hw2": 0.024,
+    "ft_all_seed2": 0.00800000037997961,
+    "ft_all_seed0": 0.008999999612569809,
+    "ft_all_seed1": 0.026000000536441803,
+    "ft_tapt_seed0": 0.014000000432133675,
+    "ft_tapt_seed1": 0.014000000432133675,
+    "ft_tapt_seed2": 0.008999999612569809
+   },
+   "sentence": "Overly rigid or broad-brush regulation poses a real danger: regulatory ambiguity and over-prescription will risk inhibiting investment, innovation, and adoption\u2014especially for small- and medium-sized enterprises (SMEs) and start-ups that are powerful engines of AI innovation.",
+   "note": ""
+  },
+  {
+   "id": "E022",
+   "stratum": "random",
+   "gold": "y",
+   "unsure": false,
+   "wrong": [
+    "hw2"
+   ],
+   "p_policy": {
+    "hw2": 0.0918,
+    "ft_all_seed2": 0.8130000233650208,
+    "ft_all_seed0": 0.7590000033378601,
+    "ft_all_seed1": 0.8659999966621399,
+    "ft_tapt_seed0": 0.902999997138977,
+    "ft_tapt_seed1": 0.9120000004768372,
+    "ft_tapt_seed2": 0.8659999966621399
+   },
+   "sentence": "The AI Action Plan must prioritize consumer data protection and privacy-preserving AI development, including the promotion of privacy-enhancing technologies (PETs) such as differential privacy and secure multiparty computation.",
+   "note": ""
+  },
+  {
+   "id": "E023",
+   "stratum": "random",
+   "gold": "y",
+   "unsure": false,
+   "wrong": [
+    "hw2"
+   ],
+   "p_policy": {
+    "hw2": 0.0918,
+    "ft_all_seed2": 0.7049999833106995,
+    "ft_all_seed0": 0.8130000233650208,
+    "ft_all_seed1": 0.8370000123977661,
+    "ft_tapt_seed0": 0.9449999928474426,
+    "ft_tapt_seed1": 0.9269999861717224,
+    "ft_tapt_seed2": 0.9039999842643738
+   },
+   "sentence": "\u25cf Empowering OSTP to Lead on AI and Scientific Research Priorities To advance the United States' position as a global leader in AI and scientific innovation, the Office of Science and Technology Policy (OSTP) should be empowered to take a more active role in shaping national research priorities.1",
+   "note": ""
+  },
+  {
+   "id": "E027",
+   "stratum": "hard_neither",
+   "gold": "y",
+   "unsure": false,
+   "wrong": [
+    "hw2",
+    "ft_all_seed2",
+    "ft_all_seed0",
+    "ft_all_seed1",
+    "ft_tapt_seed0",
+    "ft_tapt_seed1",
+    "ft_tapt_seed2"
+   ],
+   "p_policy": {
+    "hw2": 0.0099,
+    "ft_all_seed2": 0.11100000143051147,
+    "ft_all_seed0": 0.1550000011920929,
+    "ft_all_seed1": 0.1589999943971634,
+    "ft_tapt_seed0": 0.04100000113248825,
+    "ft_tapt_seed1": 0.04800000041723251,
+    "ft_tapt_seed2": 0.04100000113248825
+   },
+   "sentence": "For American AI to remain the gold standard globally, consumers of U.S.-designed AI products need to feel confident in the technology\u2019s ability to function as intended and with minimal risk of hallucination or malfunction.",
+   "note": ""
+  },
+  {
+   "id": "E028",
+   "stratum": "hard_hw2_only",
+   "gold": "y",
+   "unsure": false,
+   "wrong": [
+    "ft_all_seed2",
+    "ft_all_seed0",
+    "ft_all_seed1",
+    "ft_tapt_seed0",
+    "ft_tapt_seed1",
+    "ft_tapt_seed2"
+   ],
+   "p_policy": {
+    "hw2": 0.5793,
+    "ft_all_seed2": 0.3100000023841858,
+    "ft_all_seed0": 0.2370000034570694,
+    "ft_all_seed1": 0.375,
+    "ft_tapt_seed0": 0.257999986410141,
+    "ft_tapt_seed1": 0.367000013589859,
+    "ft_tapt_seed2": 0.2800000011920929
+   },
+   "sentence": "B. Output Disclosure Requirements The topic of potential requirements to label or disclose the use of AI in producing video or audio content also requires a nuanced, context-specific approach.",
+   "note": ""
+  },
+  {
+   "id": "E030",
+   "stratum": "random",
+   "gold": "y",
+   "unsure": false,
+   "wrong": [
+    "hw2",
+    "ft_all_seed2",
+    "ft_all_seed0",
+    "ft_all_seed1",
+    "ft_tapt_seed0",
+    "ft_tapt_seed1",
+    "ft_tapt_seed2"
+   ],
+   "p_policy": {
+    "hw2": 0.0938,
+    "ft_all_seed2": 0.12399999797344208,
+    "ft_all_seed0": 0.06599999964237213,
+    "ft_all_seed1": 0.1809999942779541,
+    "ft_tapt_seed0": 0.029999999329447746,
+    "ft_tapt_seed1": 0.05400000140070915,
+    "ft_tapt_seed2": 0.03500000014901161
+   },
+   "sentence": "Further AI-enabled cybersecurity collaboration between the EU and the US is vital for safeguarding critical infrastructure against an ever-evolving landscape of threats.",
+   "note": ""
+  },
+  {
+   "id": "E033",
+   "stratum": "random",
+   "gold": "y",
+   "unsure": true,
+   "wrong": [
+    "hw2",
+    "ft_all_seed2",
+    "ft_all_seed0",
+    "ft_all_seed1",
+    "ft_tapt_seed2"
+   ],
+   "p_policy": {
+    "hw2": 0.0272,
+    "ft_all_seed2": 0.12600000202655792,
+    "ft_all_seed0": 0.08100000023841858,
+    "ft_all_seed1": 0.09000000357627869,
+    "ft_tapt_seed0": 0.5099999904632568,
+    "ft_tapt_seed1": 0.6549999713897705,
+    "ft_tapt_seed2": 0.34599998593330383
+   },
+   "sentence": "2 https://www.bakerlaw.com/services/artificial-intelligence-ai/case-tracker-artificial-intelligence-copyrightsand-class-actions/ The AI Action Plan could super-charge American AI development by reiterating the importance of strong copyright protection, the need for AI data training transparency and support for the development of market-based content licensing mechanisms.",
+   "note": ""
+  },
+  {
+   "id": "E037",
+   "stratum": "hard_neither",
+   "gold": "y",
+   "unsure": false,
+   "wrong": [
+    "hw2",
+    "ft_all_seed2",
+    "ft_all_seed0"
+   ],
+   "p_policy": {
+    "hw2": 0.0708,
+    "ft_all_seed2": 0.15199999511241913,
+    "ft_all_seed0": 0.39899998903274536,
+    "ft_all_seed1": 0.7170000076293945,
+    "ft_tapt_seed0": 0.9520000219345093,
+    "ft_tapt_seed1": 0.9480000138282776,
+    "ft_tapt_seed2": 0.8880000114440918
+   },
+   "sentence": "Governments possess substantial amounts of data that should be made available and easily accessible in a structured, commonly used, and machine-readable format to accelerate the development of AI while ensuring appropriate and risk-based cybersecurity and privacy protections.",
+   "note": ""
+  },
+  {
+   "id": "E040",
+   "stratum": "random",
+   "gold": "y",
+   "unsure": false,
+   "wrong": [
+    "hw2",
+    "ft_all_seed2",
+    "ft_all_seed0",
+    "ft_all_seed1",
+    "ft_tapt_seed2"
+   ],
+   "p_policy": {
+    "hw2": 0.0083,
+    "ft_all_seed2": 0.20999999344348907,
+    "ft_all_seed0": 0.23600000143051147,
+    "ft_all_seed1": 0.3050000071525574,
+    "ft_tapt_seed0": 0.4909999966621399,
+    "ft_tapt_seed1": 0.5419999957084656,
+    "ft_tapt_seed2": 0.335999995470047
+   },
+   "sentence": "Promote and support AI products that can help enhance and supplement knowledge gaps within the current workforce.",
+   "note": ""
+  },
+  {
+   "id": "E041",
+   "stratum": "random",
+   "gold": "n",
+   "unsure": false,
+   "wrong": [
+    "hw2"
+   ],
+   "p_policy": {
+    "hw2": 0.4217,
+    "ft_all_seed2": 0.10400000214576721,
+    "ft_all_seed0": 0.16300000250339508,
+    "ft_all_seed1": 0.10700000077486038,
+    "ft_tapt_seed0": 0.3889999985694885,
+    "ft_tapt_seed1": 0.4129999876022339,
+    "ft_tapt_seed2": 0.2840000092983246
+   },
+   "sentence": "14 Federal Communications, Commission, FCC Fact Sheet, 2024 Section 706 Report, GN Docket No. 22-270 (Feb. 22 2024), https://docs.fcc.gov/public/attachments/DOC-400675A1.pdf.",
+   "note": "non-requirement or unable to confirm. This is citation"
+  },
+  {
+   "id": "E043",
+   "stratum": "hard_ft_only",
+   "gold": "y",
+   "unsure": false,
+   "wrong": [
+    "hw2"
+   ],
+   "p_policy": {
+    "hw2": 0.2023,
+    "ft_all_seed2": 0.9570000171661377,
+    "ft_all_seed0": 0.9490000009536743,
+    "ft_all_seed1": 0.9559999704360962,
+    "ft_tapt_seed0": 0.8149999976158142,
+    "ft_tapt_seed1": 0.9160000085830688,
+    "ft_tapt_seed2": 0.8489999771118164
+   },
+   "sentence": "Policy must, however, also address security concerns and protect intellectual property rights, balancing open collaboration with the need for privacy and intellectual property protections.",
+   "note": ""
+  },
+  {
+   "id": "E045",
+   "stratum": "hard_ft_only",
+   "gold": "y",
+   "unsure": false,
+   "wrong": [
+    "hw2"
+   ],
+   "p_policy": {
+    "hw2": 0.0107,
+    "ft_all_seed2": 0.6710000038146973,
+    "ft_all_seed0": 0.703000009059906,
+    "ft_all_seed1": 0.8259999752044678,
+    "ft_tapt_seed0": 0.8880000114440918,
+    "ft_tapt_seed1": 0.9279999732971191,
+    "ft_tapt_seed2": 0.8309999704360962
+   },
+   "sentence": "In order to accomplish this, we must accelerate permitting processes for next-generation power infrastructure, transmission systems, and digital infrastructure.",
+   "note": ""
+  },
+  {
+   "id": "E046",
+   "stratum": "random",
+   "gold": "y",
+   "unsure": false,
+   "wrong": [
+    "hw2",
+    "ft_all_seed2",
+    "ft_all_seed0",
+    "ft_all_seed1",
+    "ft_tapt_seed2"
+   ],
+   "p_policy": {
+    "hw2": 0.1626,
+    "ft_all_seed2": 0.2370000034570694,
+    "ft_all_seed0": 0.32499998807907104,
+    "ft_all_seed1": 0.3709999918937683,
+    "ft_tapt_seed0": 0.4959999918937683,
+    "ft_tapt_seed1": 0.492000013589859,
+    "ft_tapt_seed2": 0.375
+   },
+   "sentence": "We strongly encourage the adoption of similar transparency and reproducibility standards for AI models.",
+   "note": ""
+  },
+  {
+   "id": "E048",
+   "stratum": "hard_neither",
+   "gold": "y",
+   "unsure": false,
+   "wrong": [
+    "hw2",
+    "ft_all_seed2",
+    "ft_all_seed0",
+    "ft_all_seed1",
+    "ft_tapt_seed0",
+    "ft_tapt_seed1",
+    "ft_tapt_seed2"
+   ],
+   "p_policy": {
+    "hw2": 0.0312,
+    "ft_all_seed2": 0.09600000083446503,
+    "ft_all_seed0": 0.06800000369548798,
+    "ft_all_seed1": 0.12099999934434891,
+    "ft_tapt_seed0": 0.020999999716877937,
+    "ft_tapt_seed1": 0.026000000536441803,
+    "ft_tapt_seed2": 0.02199999988079071
+   },
+   "sentence": "At the core of harnessing these benefits, is our belief that healthcare must lead in guiding the responsible development and adoption of AI.",
+   "note": ""
+  },
+  {
+   "id": "E049",
+   "stratum": "random",
+   "gold": "y",
+   "unsure": false,
+   "wrong": [
+    "hw2",
+    "ft_all_seed2",
+    "ft_all_seed0",
+    "ft_all_seed1",
+    "ft_tapt_seed0",
+    "ft_tapt_seed1",
+    "ft_tapt_seed2"
+   ],
+   "p_policy": {
+    "hw2": 0.0134,
+    "ft_all_seed2": 0.019999999552965164,
+    "ft_all_seed0": 0.023000000044703484,
+    "ft_all_seed1": 0.03099999949336052,
+    "ft_tapt_seed0": 0.10599999874830246,
+    "ft_tapt_seed1": 0.1899999976158142,
+    "ft_tapt_seed2": 0.11299999803304672
+   },
+   "sentence": "Measuring What Matters | The Human Flourishing Program 3 character\u2014deep relationships, intellectual advancement, and creative excellence.",
+   "note": ""
+  },
+  {
+   "id": "E050",
+   "stratum": "random",
+   "gold": "y",
+   "unsure": false,
+   "wrong": [
+    "hw2",
+    "ft_all_seed2",
+    "ft_all_seed0",
+    "ft_tapt_seed0",
+    "ft_tapt_seed1",
+    "ft_tapt_seed2"
+   ],
+   "p_policy": {
+    "hw2": 0.0451,
+    "ft_all_seed2": 0.3019999861717224,
+    "ft_all_seed0": 0.24300000071525574,
+    "ft_all_seed1": 0.4399999976158142,
+    "ft_tapt_seed0": 0.22200000286102295,
+    "ft_tapt_seed1": 0.2329999953508377,
+    "ft_tapt_seed2": 0.18700000643730164
+   },
+   "sentence": "The decomposition can then be reviewed by a joint body of clinicians and AI developers to map the highest expenditure categories to known AI medical devices and healthcare functionality as well as areas where AI can be confidently extrapolated as a solution even if the implementation has not yet taken place.",
+   "note": ""
+  },
+  {
+   "id": "E051",
+   "stratum": "random",
+   "gold": "n",
+   "unsure": false,
+   "wrong": [
+    "ft_tapt_seed0",
+    "ft_tapt_seed1",
+    "ft_tapt_seed2"
+   ],
+   "p_policy": {
+    "hw2": 0.12,
+    "ft_all_seed2": 0.08799999952316284,
+    "ft_all_seed0": 0.1080000028014183,
+    "ft_all_seed1": 0.19200000166893005,
+    "ft_tapt_seed0": 0.621999979019165,
+    "ft_tapt_seed1": 0.6520000100135803,
+    "ft_tapt_seed2": 0.6460000276565552
+   },
+   "sentence": "\u2022 A multi-faceted AI action plan.",
+   "note": "signal of providing requirement, but not this sentence itself. "
+  },
+  {
+   "id": "E055",
+   "stratum": "hard_neither",
+   "gold": "y",
+   "unsure": false,
+   "wrong": [
+    "hw2",
+    "ft_all_seed2",
+    "ft_all_seed0",
+    "ft_all_seed1",
+    "ft_tapt_seed0",
+    "ft_tapt_seed1",
+    "ft_tapt_seed2"
+   ],
+   "p_policy": {
+    "hw2": 0.0138,
+    "ft_all_seed2": 0.003000000026077032,
+    "ft_all_seed0": 0.003000000026077032,
+    "ft_all_seed1": 0.004000000189989805,
+    "ft_tapt_seed0": 0.004999999888241291,
+    "ft_tapt_seed1": 0.003000000026077032,
+    "ft_tapt_seed2": 0.003000000026077032
+   },
+   "sentence": "Front-end edits result in a significant number of inappropriate claim denials and are a tremendous source of administrative burden on the laboratory and the ordering provider when claims must be re-submitted despite each of the laboratory testing services being medically necessary based on medical policy.",
+   "note": ""
+  },
+  {
+   "id": "E057",
+   "stratum": "random",
+   "gold": "y",
+   "unsure": false,
+   "wrong": [
+    "hw2",
+    "ft_all_seed2",
+    "ft_all_seed0",
+    "ft_all_seed1"
+   ],
+   "p_policy": {
+    "hw2": 0.0157,
+    "ft_all_seed2": 0.11999999731779099,
+    "ft_all_seed0": 0.1459999978542328,
+    "ft_all_seed1": 0.1770000010728836,
+    "ft_tapt_seed0": 0.7770000100135803,
+    "ft_tapt_seed1": 0.7950000166893005,
+    "ft_tapt_seed2": 0.7820000052452087
+   },
+   "sentence": "Escalating Oversight Tiers: Implement an oversight system with increasing requirements based on system capabilities and risk level.",
+   "note": ""
+  },
+  {
+   "id": "E058",
+   "stratum": "random",
+   "gold": "y",
+   "unsure": false,
+   "wrong": [
+    "hw2",
+    "ft_all_seed2",
+    "ft_all_seed0"
+   ],
+   "p_policy": {
+    "hw2": 0.0818,
+    "ft_all_seed2": 0.19099999964237213,
+    "ft_all_seed0": 0.17299999296665192,
+    "ft_all_seed1": 0.48399999737739563,
+    "ft_tapt_seed0": 0.8840000033378601,
+    "ft_tapt_seed1": 0.9279999732971191,
+    "ft_tapt_seed2": 0.9039999842643738
+   },
+   "sentence": "AI Action Plan Request for Information 2 | Flagship Pioneering \u2022 Restrict U.S. Outbound AI Investments with Sanctioned Countries: Regulate outbound investments in AI, including research and development activities, with sanctioned entities to protect national security, safeguard critical technology sectors, and sustain technological leadership.",
+   "note": ""
+  },
+  {
+   "id": "E059",
+   "stratum": "hard_neither",
+   "gold": "n",
+   "unsure": false,
+   "wrong": [
+    "ft_all_seed1"
+   ],
+   "p_policy": {
+    "hw2": 0.0092,
+    "ft_all_seed2": 0.3109999895095825,
+    "ft_all_seed0": 0.492000013589859,
+    "ft_all_seed1": 0.5789999961853027,
+    "ft_tapt_seed0": 0.3700000047683716,
+    "ft_tapt_seed1": 0.20200000703334808,
+    "ft_tapt_seed2": 0.16500000655651093
+   },
+   "sentence": "There is great uncertainty on the potential risks and liability a clinician faces should they deviate from recommended AI-enabled software outputs, whether autonomous or augmentative.",
+   "note": ""
+  },
+  {
+   "id": "E060",
+   "stratum": "hard_ft_only",
+   "gold": "y",
+   "unsure": false,
+   "wrong": [
+    "hw2"
+   ],
+   "p_policy": {
+    "hw2": 0.1702,
+    "ft_all_seed2": 0.9869999885559082,
+    "ft_all_seed0": 0.9879999756813049,
+    "ft_all_seed1": 0.9760000109672546,
+    "ft_tapt_seed0": 0.9729999899864197,
+    "ft_tapt_seed1": 0.9599999785423279,
+    "ft_tapt_seed2": 0.9459999799728394
+   },
+   "sentence": "We recommend that restrictions on the use of AI-powered translation tools should be lifted for communicating with individuals who are not fluent in English in a phased manner, commensurate with the improvement of the quality of the AI tools over time.",
+   "note": ""
+  },
+  {
+   "id": "E062",
+   "stratum": "random",
+   "gold": "y",
+   "unsure": false,
+   "wrong": [
+    "hw2",
+    "ft_all_seed2",
+    "ft_all_seed0",
+    "ft_all_seed1",
+    "ft_tapt_seed0",
+    "ft_tapt_seed1",
+    "ft_tapt_seed2"
+   ],
+   "p_policy": {
+    "hw2": 0.0576,
+    "ft_all_seed2": 0.07400000095367432,
+    "ft_all_seed0": 0.06199999898672104,
+    "ft_all_seed1": 0.08699999749660492,
+    "ft_tapt_seed0": 0.13300000131130219,
+    "ft_tapt_seed1": 0.1459999978542328,
+    "ft_tapt_seed2": 0.10999999940395355
+   },
+   "sentence": "With decades of increasingly AI-enabled, global, mission critical logistics and infrastructure operations, construction, defense and intelligence, and science support services KBR is positioned to provide practical recommendations to enhance OSTP AI Action plan policy development.",
+   "note": ""
+  },
+  {
+   "id": "E068",
+   "stratum": "random",
+   "gold": "y",
+   "unsure": false,
+   "wrong": [
+    "hw2",
+    "ft_all_seed2",
+    "ft_all_seed0",
+    "ft_all_seed1",
+    "ft_tapt_seed0",
+    "ft_tapt_seed1",
+    "ft_tapt_seed2"
+   ],
+   "p_policy": {
+    "hw2": 0.0039,
+    "ft_all_seed2": 0.007000000216066837,
+    "ft_all_seed0": 0.004000000189989805,
+    "ft_all_seed1": 0.008999999612569809,
+    "ft_tapt_seed0": 0.0020000000949949026,
+    "ft_tapt_seed1": 0.003000000026077032,
+    "ft_tapt_seed2": 0.0020000000949949026
+   },
+   "sentence": "Americans are more likely to use and benefit from the productivity gains associated with AI if they are confident that there are baseline data privacy protections at the federal level, instead of relying on potentially conflicting state privacy laws.",
+   "note": ""
+  },
+  {
+   "id": "E069",
+   "stratum": "random",
+   "gold": "n",
+   "unsure": false,
+   "wrong": [
+    "ft_tapt_seed0",
+    "ft_tapt_seed2"
+   ],
+   "p_policy": {
+    "hw2": 0.0068,
+    "ft_all_seed2": 0.15199999511241913,
+    "ft_all_seed0": 0.08299999684095383,
+    "ft_all_seed1": 0.06800000369548798,
+    "ft_tapt_seed0": 0.5389999747276306,
+    "ft_tapt_seed1": 0.36899998784065247,
+    "ft_tapt_seed2": 0.6629999876022339
+   },
+   "sentence": "\u25cf Up to $15,000 in annual savings per Medicaid-only beneficiary.",
+   "note": ""
+  },
+  {
+   "id": "E071",
+   "stratum": "random",
+   "gold": "y",
+   "unsure": false,
+   "wrong": [
+    "hw2",
+    "ft_all_seed2",
+    "ft_all_seed0",
+    "ft_all_seed1",
+    "ft_tapt_seed0",
+    "ft_tapt_seed1",
+    "ft_tapt_seed2"
+   ],
+   "p_policy": {
+    "hw2": 0.1137,
+    "ft_all_seed2": 0.12399999797344208,
+    "ft_all_seed0": 0.0430000014603138,
+    "ft_all_seed1": 0.2280000001192093,
+    "ft_tapt_seed0": 0.12200000137090683,
+    "ft_tapt_seed1": 0.2529999911785126,
+    "ft_tapt_seed2": 0.20200000703334808
+   },
+   "sentence": "To ensure effective implementation of this National AI Action Plan, we reiterate our strong recommendation for the establishment of a White House Technology Competitiveness Council (TCC).52",
+   "note": ""
+  },
+  {
+   "id": "E074",
+   "stratum": "hard_hw2_only",
+   "gold": "n",
+   "unsure": false,
+   "wrong": [
+    "hw2"
+   ],
+   "p_policy": {
+    "hw2": 0.5306,
+    "ft_all_seed2": 0.05400000140070915,
+    "ft_all_seed0": 0.03500000014901161,
+    "ft_all_seed1": 0.08100000023841858,
+    "ft_tapt_seed0": 0.017999999225139618,
+    "ft_tapt_seed1": 0.024000000208616257,
+    "ft_tapt_seed2": 0.023000000044703484
+   },
+   "sentence": "Historically, industries with high stakes have required regulation to prevent systemic risks and protect consumers.",
+   "note": ""
+  },
+  {
+   "id": "E076",
+   "stratum": "hard_ft_only",
+   "gold": "n",
+   "unsure": false,
+   "wrong": [
+    "ft_all_seed2",
+    "ft_all_seed0",
+    "ft_all_seed1",
+    "ft_tapt_seed0",
+    "ft_tapt_seed1",
+    "ft_tapt_seed2"
+   ],
+   "p_policy": {
+    "hw2": 0.3414,
+    "ft_all_seed2": 0.8870000243186951,
+    "ft_all_seed0": 0.9340000152587891,
+    "ft_all_seed1": 0.9160000085830688,
+    "ft_tapt_seed0": 0.972000002861023,
+    "ft_tapt_seed1": 0.9639999866485596,
+    "ft_tapt_seed2": 0.9319999814033508
+   },
+   "sentence": "Given AI\u2019s rapid evolution, the advisory board should conduct quarterly curriculum",
+   "note": ""
+  },
+  {
+   "id": "E078",
+   "stratum": "random",
+   "gold": "y",
+   "unsure": false,
+   "wrong": [
+    "hw2",
+    "ft_all_seed2",
+    "ft_all_seed0",
+    "ft_all_seed1",
+    "ft_tapt_seed0",
+    "ft_tapt_seed2"
+   ],
+   "p_policy": {
+    "hw2": 0.114,
+    "ft_all_seed2": 0.16099999845027924,
+    "ft_all_seed0": 0.12600000202655792,
+    "ft_all_seed1": 0.3070000112056732,
+    "ft_tapt_seed0": 0.4690000116825104,
+    "ft_tapt_seed1": 0.4830000102519989,
+    "ft_tapt_seed2": 0.4620000123977661
+   },
+   "sentence": "(c) agile identification of needs and ongoing evaluation of the state of AI technologies relative to these needs, in order to continuously shape necessary oversight and incentives.",
+   "note": ""
+  },
+  {
+   "id": "E081",
+   "stratum": "hard_hw2_only",
+   "gold": "y",
+   "unsure": false,
+   "wrong": [
+    "ft_all_seed2",
+    "ft_all_seed0",
+    "ft_all_seed1",
+    "ft_tapt_seed0",
+    "ft_tapt_seed1",
+    "ft_tapt_seed2"
+   ],
+   "p_policy": {
+    "hw2": 0.6715,
+    "ft_all_seed2": 0.22699999809265137,
+    "ft_all_seed0": 0.16500000655651093,
+    "ft_all_seed1": 0.4410000145435333,
+    "ft_tapt_seed0": 0.16500000655651093,
+    "ft_tapt_seed1": 0.23999999463558197,
+    "ft_tapt_seed2": 0.07400000095367432
+   },
+   "sentence": "Businesses might need a plan to let ISP\u2019s know the critical servers that will need to be segmented if the Internet is severely restricted due to AI agents.",
+   "note": ""
+  },
+  {
+   "id": "E082",
+   "stratum": "random",
+   "gold": "y",
+   "unsure": false,
+   "wrong": [
+    "hw2"
+   ],
+   "p_policy": {
+    "hw2": 0.3406,
+    "ft_all_seed2": 0.8240000009536743,
+    "ft_all_seed0": 0.7590000033378601,
+    "ft_all_seed1": 0.6449999809265137,
+    "ft_tapt_seed0": 0.8989999890327454,
+    "ft_tapt_seed1": 0.8849999904632568,
+    "ft_tapt_seed2": 0.9210000038146973
+   },
+   "sentence": "However, these AI tools must meet standards under the Americans with Disability Act to be used in schools for such use.",
+   "note": ""
+  },
+  {
+   "id": "E083",
+   "stratum": "random",
+   "gold": "y",
+   "unsure": false,
+   "wrong": [
+    "hw2"
+   ],
+   "p_policy": {
+    "hw2": 0.0323,
+    "ft_all_seed2": 0.9639999866485596,
+    "ft_all_seed0": 0.9810000061988831,
+    "ft_all_seed1": 0.9599999785423279,
+    "ft_tapt_seed0": 0.9639999866485596,
+    "ft_tapt_seed1": 0.9430000185966492,
+    "ft_tapt_seed2": 0.9369999766349792
+   },
+   "sentence": "Agencies should also explore ways to develop technical and non-technical staff capacity to understand the risks, benefits and implications of using AI for service delivery.",
+   "note": ""
+  },
+  {
+   "id": "E084",
+   "stratum": "random",
+   "gold": "y",
+   "unsure": false,
+   "wrong": [
+    "hw2",
+    "ft_all_seed2",
+    "ft_all_seed0",
+    "ft_all_seed1",
+    "ft_tapt_seed0"
+   ],
+   "p_policy": {
+    "hw2": 0.2471,
+    "ft_all_seed2": 0.11699999868869781,
+    "ft_all_seed0": 0.10599999874830246,
+    "ft_all_seed1": 0.19599999487400055,
+    "ft_tapt_seed0": 0.4009999930858612,
+    "ft_tapt_seed1": 0.6349999904632568,
+    "ft_tapt_seed2": 0.5019999742507935
+   },
+   "sentence": "(b) Purpose: The purpose of this Act is to establish requirements and guidelines for AI training transparency, mandating data record-keeping, public disclosure of training data, and promoting ethical AI development practices.",
+   "note": ""
+  },
+  {
+   "id": "E085",
+   "stratum": "random",
+   "gold": "y",
+   "unsure": false,
+   "wrong": [
+    "hw2",
+    "ft_all_seed2",
+    "ft_all_seed0",
+    "ft_all_seed1",
+    "ft_tapt_seed0",
+    "ft_tapt_seed1",
+    "ft_tapt_seed2"
+   ],
+   "p_policy": {
+    "hw2": 0.026,
+    "ft_all_seed2": 0.020999999716877937,
+    "ft_all_seed0": 0.01899999938905239,
+    "ft_all_seed1": 0.02800000086426735,
+    "ft_tapt_seed0": 0.0989999994635582,
+    "ft_tapt_seed1": 0.08500000089406967,
+    "ft_tapt_seed2": 0.09200000017881393
+   },
+   "sentence": "(a) large-scale investments in basic and applied research,",
+   "note": ""
+  },
+  {
+   "id": "E088",
+   "stratum": "random",
+   "gold": "y",
+   "unsure": false,
+   "wrong": [
+    "hw2"
+   ],
+   "p_policy": {
+    "hw2": 0.0785,
+    "ft_all_seed2": 0.6029999852180481,
+    "ft_all_seed0": 0.5289999842643738,
+    "ft_all_seed1": 0.6639999747276306,
+    "ft_tapt_seed0": 0.5239999890327454,
+    "ft_tapt_seed1": 0.7210000157356262,
+    "ft_tapt_seed2": 0.5899999737739563
+   },
+   "sentence": "Implementing Zero Trust will require granular access controls, continuous authentication, rigorous monitoring, and real-time threat detection to safeguard AI models from cyber threats and malicious actors.",
+   "note": ""
+  },
+  {
+   "id": "E091",
+   "stratum": "random",
+   "gold": "n",
+   "unsure": false,
+   "wrong": [
+    "hw2"
+   ],
+   "p_policy": {
+    "hw2": 0.3544,
+    "ft_all_seed2": 0.23899999260902405,
+    "ft_all_seed0": 0.13199999928474426,
+    "ft_all_seed1": 0.17000000178813934,
+    "ft_tapt_seed0": 0.2409999966621399,
+    "ft_tapt_seed1": 0.296999990940094,
+    "ft_tapt_seed2": 0.27000001072883606
+   },
+   "sentence": "Journal of Policy Analysis and Management, 38(3), 629-652.",
+   "note": "citation"
+  },
+  {
+   "id": "E092",
+   "stratum": "random",
+   "gold": "y",
+   "unsure": false,
+   "wrong": [
+    "hw2",
+    "ft_all_seed2",
+    "ft_all_seed0",
+    "ft_all_seed1",
+    "ft_tapt_seed0",
+    "ft_tapt_seed1",
+    "ft_tapt_seed2"
+   ],
+   "p_policy": {
+    "hw2": 0.0043,
+    "ft_all_seed2": 0.014999999664723873,
+    "ft_all_seed0": 0.012000000104308128,
+    "ft_all_seed1": 0.01899999938905239,
+    "ft_tapt_seed0": 0.02800000086426735,
+    "ft_tapt_seed1": 0.03200000151991844,
+    "ft_tapt_seed2": 0.02500000037252903
+   },
+   "sentence": "Dual-use programs accelerate innovation while ensuring the U.S. retains technological leadership across both strategic and economic domains.",
+   "note": ""
+  },
+  {
+   "id": "E095",
+   "stratum": "random",
+   "gold": "y",
+   "unsure": false,
+   "wrong": [
+    "hw2",
+    "ft_all_seed2",
+    "ft_all_seed0",
+    "ft_all_seed1",
+    "ft_tapt_seed0",
+    "ft_tapt_seed1",
+    "ft_tapt_seed2"
+   ],
+   "p_policy": {
+    "hw2": 0.0502,
+    "ft_all_seed2": 0.29899999499320984,
+    "ft_all_seed0": 0.17000000178813934,
+    "ft_all_seed1": 0.2800000011920929,
+    "ft_tapt_seed0": 0.23000000417232513,
+    "ft_tapt_seed1": 0.29100000858306885,
+    "ft_tapt_seed2": 0.16899999976158142
+   },
+   "sentence": "Accordingly, we recommend that the AI Action Plan direct the State Department to lead a similar effort focused on AI and other emerging technologies.",
+   "note": ""
+  },
+  {
+   "id": "E096",
+   "stratum": "random",
+   "gold": "y",
+   "unsure": false,
+   "wrong": [
+    "hw2",
+    "ft_all_seed2",
+    "ft_all_seed0",
+    "ft_all_seed1",
+    "ft_tapt_seed0",
+    "ft_tapt_seed1",
+    "ft_tapt_seed2"
+   ],
+   "p_policy": {
+    "hw2": 0.1031,
+    "ft_all_seed2": 0.08299999684095383,
+    "ft_all_seed0": 0.10300000011920929,
+    "ft_all_seed1": 0.14100000262260437,
+    "ft_tapt_seed0": 0.04600000008940697,
+    "ft_tapt_seed1": 0.07199999690055847,
+    "ft_tapt_seed2": 0.03700000047683716
+   },
+   "sentence": "We applaud NSF and OSTP for proactively seeking the input of Tribal Nations and recognizing that the 574 federally recognized Tribal Nations can both benefit from AI and play a vital role in advancing America's leadership in this field.",
+   "note": ""
+  },
+  {
+   "id": "E097",
+   "stratum": "random",
+   "gold": "y",
+   "unsure": false,
+   "wrong": [
+    "hw2"
+   ],
+   "p_policy": {
+    "hw2": 0.0615,
+    "ft_all_seed2": 0.5820000171661377,
+    "ft_all_seed0": 0.6240000128746033,
+    "ft_all_seed1": 0.6019999980926514,
+    "ft_tapt_seed0": 0.8370000123977661,
+    "ft_tapt_seed1": 0.890999972820282,
+    "ft_tapt_seed2": 0.8220000267028809
+   },
+   "sentence": "1. Creating dedicated fast-track consultation channels for AI initiatives that build upon established consultation frameworks23 2. Establishing clear timelines for Tribal input on AI policies consistent with government-to-government relationship principles 3. Developing efficient dispute resolution mechanisms for AI-related concerns, inspired by models like the Native American Rights Fund\u2019s (NARF) integration of traditional practices with legal frameworks and the GDPR, ensuring culturally relevant, sovereign solutions to technology conflicts24",
+   "note": "It's about policy request, but the unit of highlight is not a sentence, but 4 sentences."
+  },
+  {
+   "id": "E098",
+   "stratum": "random",
+   "gold": "y",
+   "unsure": false,
+   "wrong": [
+    "hw2",
+    "ft_all_seed2",
+    "ft_all_seed0",
+    "ft_all_seed1"
+   ],
+   "p_policy": {
+    "hw2": 0.1327,
+    "ft_all_seed2": 0.20999999344348907,
+    "ft_all_seed0": 0.2980000078678131,
+    "ft_all_seed1": 0.36500000953674316,
+    "ft_tapt_seed0": 0.9020000100135803,
+    "ft_tapt_seed1": 0.9089999794960022,
+    "ft_tapt_seed2": 0.8999999761581421
+   },
+   "sentence": "\u25cf International Collaboration on AGI Safety: Engage international partners in discussions on AGI safety standards and threat mitigation.",
+   "note": ""
+  },
+  {
+   "id": "E102",
+   "stratum": "random",
+   "gold": "y",
+   "unsure": false,
+   "wrong": [
+    "hw2",
+    "ft_all_seed2",
+    "ft_all_seed0",
+    "ft_all_seed1",
+    "ft_tapt_seed0",
+    "ft_tapt_seed1",
+    "ft_tapt_seed2"
+   ],
+   "p_policy": {
+    "hw2": 0.0132,
+    "ft_all_seed2": 0.01600000075995922,
+    "ft_all_seed0": 0.010999999940395355,
+    "ft_all_seed1": 0.024000000208616257,
+    "ft_tapt_seed0": 0.032999999821186066,
+    "ft_tapt_seed1": 0.04699999839067459,
+    "ft_tapt_seed2": 0.020999999716877937
+   },
+   "sentence": "Just as Community Notes provides a bottom-up mechanism for collective decision-making around social media, new democratic AI mechanisms can provide that for a wide variety of decisions that need to be made around AI.",
+   "note": ""
+  },
+  {
+   "id": "E103",
+   "stratum": "hard_neither",
+   "gold": "y",
+   "unsure": false,
+   "wrong": [
+    "hw2",
+    "ft_all_seed2",
+    "ft_all_seed0",
+    "ft_all_seed1",
+    "ft_tapt_seed0",
+    "ft_tapt_seed1",
+    "ft_tapt_seed2"
+   ],
+   "p_policy": {
+    "hw2": 0.0305,
+    "ft_all_seed2": 0.1860000044107437,
+    "ft_all_seed0": 0.23399999737739563,
+    "ft_all_seed1": 0.28700000047683716,
+    "ft_tapt_seed0": 0.1289999932050705,
+    "ft_tapt_seed1": 0.14399999380111694,
+    "ft_tapt_seed2": 0.0989999994635582
+   },
+   "sentence": "To keep pace, the U.S. must transition from static acquisitions to an agile, iterative AI development cycle.",
+   "note": ""
+  },
+  {
+   "id": "E104",
+   "stratum": "random",
+   "gold": "y",
+   "unsure": false,
+   "wrong": [
+    "hw2"
+   ],
+   "p_policy": {
+    "hw2": 0.1875,
+    "ft_all_seed2": 0.9729999899864197,
+    "ft_all_seed0": 0.984000027179718,
+    "ft_all_seed1": 0.9480000138282776,
+    "ft_tapt_seed0": 0.9810000061988831,
+    "ft_tapt_seed1": 0.9739999771118164,
+    "ft_tapt_seed2": 0.9779999852180481
+   },
+   "sentence": "AI-driven war games should be conducted across power plants, water treatment facilities, and transportation hubs to stress-test vulnerabilities and develop mitigation strategies.",
+   "note": ""
+  },
+  {
+   "id": "E107",
+   "stratum": "random",
+   "gold": "y",
+   "unsure": true,
+   "wrong": [
+    "hw2"
+   ],
+   "p_policy": {
+    "hw2": 0.0456,
+    "ft_all_seed2": 0.628000020980835,
+    "ft_all_seed0": 0.7350000143051147,
+    "ft_all_seed1": 0.722000002861023,
+    "ft_tapt_seed0": 0.7580000162124634,
+    "ft_tapt_seed1": 0.7710000276565552,
+    "ft_tapt_seed2": 0.5989999771118164
+   },
+   "sentence": "We need to balance the interests of both.",
+   "note": "but it needs context before and after this sentence."
+  },
+  {
+   "id": "E110",
+   "stratum": "hard_hw2_only",
+   "gold": "y",
+   "unsure": false,
+   "wrong": [
+    "ft_all_seed2",
+    "ft_all_seed0",
+    "ft_tapt_seed2"
+   ],
+   "p_policy": {
+    "hw2": 0.7575,
+    "ft_all_seed2": 0.33899998664855957,
+    "ft_all_seed0": 0.39399999380111694,
+    "ft_all_seed1": 0.6510000228881836,
+    "ft_tapt_seed0": 0.6179999709129333,
+    "ft_tapt_seed1": 0.5099999904632568,
+    "ft_tapt_seed2": 0.3409999907016754
+   },
+   "sentence": "9 While all of our members believe the rule should be reviewed/reconsidered through a deliberative process, some believe the Administration can use the existing rule as a starting point and modify it, while others prefer withdrawal of the rule in its entirety and starting afresh.",
+   "note": ""
+  },
+  {
+   "id": "E111",
+   "stratum": "random",
+   "gold": "y",
+   "unsure": false,
+   "wrong": [
+    "hw2",
+    "ft_all_seed2",
+    "ft_all_seed0",
+    "ft_all_seed1",
+    "ft_tapt_seed0",
+    "ft_tapt_seed1",
+    "ft_tapt_seed2"
+   ],
+   "p_policy": {
+    "hw2": 0.402,
+    "ft_all_seed2": 0.32199999690055847,
+    "ft_all_seed0": 0.1459999978542328,
+    "ft_all_seed1": 0.3490000069141388,
+    "ft_tapt_seed0": 0.09399999678134918,
+    "ft_tapt_seed1": 0.2370000034570694,
+    "ft_tapt_seed2": 0.1550000011920929
+   },
+   "sentence": "By establishing clear technical and governance standards\u2014similar to NIST\u2019s Cryptographic and Biometric Standards Programs\u2014this initiative would enable responsible research while ensuring compliance with privacy and security requirements.",
+   "note": ""
+  },
+  {
+   "id": "E112",
+   "stratum": "hard_ft_only",
+   "gold": "y",
+   "unsure": false,
+   "wrong": [
+    "hw2"
+   ],
+   "p_policy": {
+    "hw2": 0.1739,
+    "ft_all_seed2": 0.8709999918937683,
+    "ft_all_seed0": 0.9330000281333923,
+    "ft_all_seed1": 0.9300000071525574,
+    "ft_tapt_seed0": 0.9449999928474426,
+    "ft_tapt_seed1": 0.9240000247955322,
+    "ft_tapt_seed2": 0.8640000224113464
+   },
+   "sentence": "Instead of relying solely on traditional regulatory enforcement, the government should develop AI governance tools that make compliance easier, cheaper, and scalable.",
+   "note": ""
+  },
+  {
+   "id": "E113",
+   "stratum": "random",
+   "gold": "y",
+   "unsure": false,
+   "wrong": [
+    "hw2"
+   ],
+   "p_policy": {
+    "hw2": 0.1884,
+    "ft_all_seed2": 0.9480000138282776,
+    "ft_all_seed0": 0.9779999852180481,
+    "ft_all_seed1": 0.9610000252723694,
+    "ft_tapt_seed0": 0.968999981880188,
+    "ft_tapt_seed1": 0.9580000042915344,
+    "ft_tapt_seed2": 0.9139999747276306
+   },
+   "sentence": "The Federal Government should preserve these tax benefits, such as the Lifetime Learning Credit, that can help employees gain valuable technical skills.",
+   "note": ""
+  },
+  {
+   "id": "E115",
+   "stratum": "random",
+   "gold": "n",
+   "unsure": false,
+   "wrong": [
+    "ft_tapt_seed0"
+   ],
+   "p_policy": {
+    "hw2": 0.0601,
+    "ft_all_seed2": 0.12999999523162842,
+    "ft_all_seed0": 0.12399999797344208,
+    "ft_all_seed1": 0.23899999260902405,
+    "ft_tapt_seed0": 0.4449999928474426,
+    "ft_tapt_seed1": 0.460999995470047,
+    "ft_tapt_seed2": 0.3019999861717224
+   },
+   "sentence": "Response to the Request for Information on the Development of an Artificial Intelligence (AI) Action Plan",
+   "note": ""
+  },
+  {
+   "id": "E122",
+   "stratum": "random",
+   "gold": "y",
+   "unsure": false,
+   "wrong": [
+    "hw2",
+    "ft_all_seed2",
+    "ft_all_seed0",
+    "ft_all_seed1",
+    "ft_tapt_seed0",
+    "ft_tapt_seed1",
+    "ft_tapt_seed2"
+   ],
+   "p_policy": {
+    "hw2": 0.041,
+    "ft_all_seed2": 0.20499999821186066,
+    "ft_all_seed0": 0.13099999725818634,
+    "ft_all_seed1": 0.18199999630451202,
+    "ft_tapt_seed0": 0.06599999964237213,
+    "ft_tapt_seed1": 0.07699999958276749,
+    "ft_tapt_seed2": 0.10499999672174454
+   },
+   "sentence": "Large, diverse data sets are needed by AI medical device developers to train and validate trustworthy algorithms.",
+   "note": ""
+  },
+  {
+   "id": "E124",
+   "stratum": "random",
+   "gold": "y",
+   "unsure": true,
+   "wrong": [
+    "hw2",
+    "ft_all_seed2",
+    "ft_all_seed0",
+    "ft_all_seed1",
+    "ft_tapt_seed0",
+    "ft_tapt_seed1",
+    "ft_tapt_seed2"
+   ],
+   "p_policy": {
+    "hw2": 0.0473,
+    "ft_all_seed2": 0.008999999612569809,
+    "ft_all_seed0": 0.007000000216066837,
+    "ft_all_seed1": 0.02800000086426735,
+    "ft_tapt_seed0": 0.03099999949336052,
+    "ft_tapt_seed1": 0.03700000047683716,
+    "ft_tapt_seed2": 0.02199999988079071
+   },
+   "sentence": "1. To the extent there are relevant government programs that might be able to leverage",
+   "note": ""
+  },
+  {
+   "id": "E127",
+   "stratum": "random",
+   "gold": "n",
+   "unsure": false,
+   "wrong": [
+    "ft_tapt_seed0",
+    "ft_tapt_seed1",
+    "ft_tapt_seed2"
+   ],
+   "p_policy": {
+    "hw2": 0.0567,
+    "ft_all_seed2": 0.0689999982714653,
+    "ft_all_seed0": 0.0820000022649765,
+    "ft_all_seed1": 0.09200000017881393,
+    "ft_tapt_seed0": 0.3330000042915344,
+    "ft_tapt_seed1": 0.44200000166893005,
+    "ft_tapt_seed2": 0.3089999854564667
+   },
+   "sentence": "https://ai.meta.com/research/publications/ml-for-data-centers 14 Marquis, Yewande & Oladoyinbo, Tunbosun & Olabanji, Samuel & Olaniyi, Oluwaseun & Ajayi, Samson.",
+   "note": ""
+  },
+  {
+   "id": "E128",
+   "stratum": "random",
+   "gold": "y",
+   "unsure": false,
+   "wrong": [
+    "hw2",
+    "ft_tapt_seed1",
+    "ft_tapt_seed2"
+   ],
+   "p_policy": {
+    "hw2": 0.1077,
+    "ft_all_seed2": 0.5550000071525574,
+    "ft_all_seed0": 0.652999997138977,
+    "ft_all_seed1": 0.5619999766349792,
+    "ft_tapt_seed0": 0.5429999828338623,
+    "ft_tapt_seed1": 0.24899999797344208,
+    "ft_tapt_seed2": 0.43799999356269836
+   },
+   "sentence": "Unlike static regulatory approaches that may quickly become outdated, AI regulation must be dynamic, adapting to technological advancements and emerging risks.",
+   "note": ""
+  },
+  {
+   "id": "E129",
+   "stratum": "hard_hw2_only",
+   "gold": "n",
+   "unsure": false,
+   "wrong": [
+    "hw2",
+    "ft_all_seed1",
+    "ft_tapt_seed0",
+    "ft_tapt_seed1",
+    "ft_tapt_seed2"
+   ],
+   "p_policy": {
+    "hw2": 0.5528,
+    "ft_all_seed2": 0.19499999284744263,
+    "ft_all_seed0": 0.3889999985694885,
+    "ft_all_seed1": 0.49900001287460327,
+    "ft_tapt_seed0": 0.9120000004768372,
+    "ft_tapt_seed1": 0.8930000066757202,
+    "ft_tapt_seed2": 0.8119999766349792
+   },
+   "sentence": "Published in November 2020 pursuant to EO 13859, the OMB memo identified the policy considerations that should guide federal agencies\u2019 regulatory and non-regulatory approaches to AI.",
+   "note": ""
+  },
+  {
+   "id": "E130",
+   "stratum": "hard_ft_only",
+   "gold": "y",
+   "unsure": true,
+   "wrong": [
+    "hw2"
+   ],
+   "p_policy": {
+    "hw2": 0.2433,
+    "ft_all_seed2": 0.9459999799728394,
+    "ft_all_seed0": 0.9710000157356262,
+    "ft_all_seed1": 0.9350000023841858,
+    "ft_tapt_seed0": 0.9629999995231628,
+    "ft_tapt_seed1": 0.9589999914169312,
+    "ft_tapt_seed2": 0.9309999942779541
+   },
+   "sentence": "3.2 AI Research & Innovation in Event Technologies To encourage AI-driven transformation in the exhibition and events industry, policies should promote research, funding, and technology development through:",
+   "note": "but a bit fragmented as the sentence ends with \":\" not including following details"
+  },
+  {
+   "id": "E131",
+   "stratum": "random",
+   "gold": "y",
+   "unsure": false,
+   "wrong": [
+    "hw2",
+    "ft_all_seed2",
+    "ft_all_seed0",
+    "ft_all_seed1",
+    "ft_tapt_seed0",
+    "ft_tapt_seed1",
+    "ft_tapt_seed2"
+   ],
+   "p_policy": {
+    "hw2": 0.0865,
+    "ft_all_seed2": 0.0430000014603138,
+    "ft_all_seed0": 0.07199999690055847,
+    "ft_all_seed1": 0.05700000002980232,
+    "ft_tapt_seed0": 0.3799999952316284,
+    "ft_tapt_seed1": 0.44999998807907104,
+    "ft_tapt_seed2": 0.3269999921321869
+   },
+   "sentence": "3. Encouraging fair competition, innovation, and regulatory clarity.",
+   "note": ""
+  },
+  {
+   "id": "E132",
+   "stratum": "random",
+   "gold": "y",
+   "unsure": false,
+   "wrong": [
+    "hw2",
+    "ft_all_seed2",
+    "ft_all_seed0",
+    "ft_all_seed1",
+    "ft_tapt_seed0",
+    "ft_tapt_seed1",
+    "ft_tapt_seed2"
+   ],
+   "p_policy": {
+    "hw2": 0.1202,
+    "ft_all_seed2": 0.0989999994635582,
+    "ft_all_seed0": 0.03500000014901161,
+    "ft_all_seed1": 0.1469999998807907,
+    "ft_tapt_seed0": 0.026000000536441803,
+    "ft_tapt_seed1": 0.06300000101327896,
+    "ft_tapt_seed2": 0.03400000184774399
+   },
+   "sentence": "Rather than imposing excessive regulatory constraints, the responsible development of AI requires a collaborative approach",
+   "note": ""
+  },
+  {
+   "id": "E133",
+   "stratum": "random",
+   "gold": "y",
+   "unsure": false,
+   "wrong": [
+    "hw2",
+    "ft_all_seed2",
+    "ft_all_seed0",
+    "ft_all_seed1",
+    "ft_tapt_seed0",
+    "ft_tapt_seed1",
+    "ft_tapt_seed2"
+   ],
+   "p_policy": {
+    "hw2": 0.1215,
+    "ft_all_seed2": 0.07400000095367432,
+    "ft_all_seed0": 0.05400000140070915,
+    "ft_all_seed1": 0.06700000166893005,
+    "ft_tapt_seed0": 0.00800000037997961,
+    "ft_tapt_seed1": 0.010999999940395355,
+    "ft_tapt_seed2": 0.008999999612569809
+   },
+   "sentence": "As in other areas of AI, it\u2019s essential that the U.S. take an international leadership role.",
+   "note": ""
+  },
+  {
+   "id": "E135",
+   "stratum": "random",
+   "gold": "y",
+   "unsure": false,
+   "wrong": [
+    "hw2"
+   ],
+   "p_policy": {
+    "hw2": 0.22,
+    "ft_all_seed2": 0.9860000014305115,
+    "ft_all_seed0": 0.9829999804496765,
+    "ft_all_seed1": 0.9700000286102295,
+    "ft_tapt_seed0": 0.9800000190734863,
+    "ft_tapt_seed1": 0.9700000286102295,
+    "ft_tapt_seed2": 0.9760000109672546
+   },
+   "sentence": "As discussed above, AI-generated prior art should not automatically be treated differently than any other prior art.",
+   "note": ""
+  },
+  {
+   "id": "E136",
+   "stratum": "hard_ft_only",
+   "gold": "y",
+   "unsure": false,
+   "wrong": [
+    "hw2"
+   ],
+   "p_policy": {
+    "hw2": 0.0289,
+    "ft_all_seed2": 0.6980000138282776,
+    "ft_all_seed0": 0.6809999942779541,
+    "ft_all_seed1": 0.6460000276565552,
+    "ft_tapt_seed0": 0.5519999861717224,
+    "ft_tapt_seed1": 0.43299999833106995,
+    "ft_tapt_seed2": 0.6600000262260437
+   },
+   "sentence": "For instance, AI technologies developed for use in areas such as electric power systems and autonomous transportation must be inherently safe and robust, in order to avoid safety-critical failures such as large-scale power outages or vehicle crashes [M+2019, DK2021].",
+   "note": ""
+  },
+  {
+   "id": "E137",
+   "stratum": "hard_ft_only",
+   "gold": "y",
+   "unsure": false,
+   "wrong": [
+    "hw2"
+   ],
+   "p_policy": {
+    "hw2": 0.0968,
+    "ft_all_seed2": 0.902999997138977,
+    "ft_all_seed0": 0.9200000166893005,
+    "ft_all_seed1": 0.9010000228881836,
+    "ft_tapt_seed0": 0.9710000157356262,
+    "ft_tapt_seed1": 0.9610000252723694,
+    "ft_tapt_seed2": 0.9599999785423279
+   },
+   "sentence": "Reflect a total product lifecycle approach: To assess potential benefits and risks to patients comprehensively, regulatory oversight should consider a product\u2019s total product lifecycle, from evidence generation and commercialization, to use by patients and doctors to make health care decisions.",
+   "note": ""
+  },
+  {
+   "id": "E138",
+   "stratum": "random",
+   "gold": "y",
+   "unsure": false,
+   "wrong": [
+    "hw2",
+    "ft_all_seed2",
+    "ft_all_seed0",
+    "ft_all_seed1"
+   ],
+   "p_policy": {
+    "hw2": 0.1107,
+    "ft_all_seed2": 0.17499999701976776,
+    "ft_all_seed0": 0.24699999392032623,
+    "ft_all_seed1": 0.23199999332427979,
+    "ft_tapt_seed0": 0.6169999837875366,
+    "ft_tapt_seed1": 0.6449999809265137,
+    "ft_tapt_seed2": 0.5099999904632568
+   },
+   "sentence": "c. Proposals that focus on building or modernizing teacher preparation capacity in majority-rural communities",
+   "note": ""
+  },
+  {
+   "id": "E141",
+   "stratum": "random",
+   "gold": "y",
+   "unsure": false,
+   "wrong": [
+    "hw2",
+    "ft_all_seed2",
+    "ft_all_seed0",
+    "ft_all_seed1",
+    "ft_tapt_seed0",
+    "ft_tapt_seed1",
+    "ft_tapt_seed2"
+   ],
+   "p_policy": {
+    "hw2": 0.0073,
+    "ft_all_seed2": 0.05000000074505806,
+    "ft_all_seed0": 0.09200000017881393,
+    "ft_all_seed1": 0.12999999523162842,
+    "ft_tapt_seed0": 0.2540000081062317,
+    "ft_tapt_seed1": 0.4230000078678131,
+    "ft_tapt_seed2": 0.257999986410141
+   },
+   "sentence": "3) collaboration among data centers, utilities, and independent power producers; and",
+   "note": ""
+  },
+  {
+   "id": "E142",
+   "stratum": "random",
+   "gold": "y",
+   "unsure": false,
+   "wrong": [
+    "hw2",
+    "ft_all_seed2",
+    "ft_all_seed0",
+    "ft_all_seed1",
+    "ft_tapt_seed0",
+    "ft_tapt_seed1",
+    "ft_tapt_seed2"
+   ],
+   "p_policy": {
+    "hw2": 0.013,
+    "ft_all_seed2": 0.06199999898672104,
+    "ft_all_seed0": 0.039000000804662704,
+    "ft_all_seed1": 0.08299999684095383,
+    "ft_tapt_seed0": 0.009999999776482582,
+    "ft_tapt_seed1": 0.008999999612569809,
+    "ft_tapt_seed2": 0.012000000104308128
+   },
+   "sentence": "By leveraging the unique properties of quantum mechanics, quantum computers can process vast amounts of data simultaneously, enabling AI systems to solve problems that were previously computationally infeasible.",
+   "note": ""
+  },
+  {
+   "id": "E143",
+   "stratum": "hard_ft_only",
+   "gold": "y",
+   "unsure": false,
+   "wrong": [
+    "hw2"
+   ],
+   "p_policy": {
+    "hw2": 0.1039,
+    "ft_all_seed2": 0.9290000200271606,
+    "ft_all_seed0": 0.9470000267028809,
+    "ft_all_seed1": 0.9350000023841858,
+    "ft_tapt_seed0": 0.9480000138282776,
+    "ft_tapt_seed1": 0.9309999942779541,
+    "ft_tapt_seed2": 0.9110000133514404
+   },
+   "sentence": "Instead of burdensome government intervention, AI oversight should be a collaborative31 effort between industry, government, and research institutions to strengthen US AI competitiveness while preserving national interests.",
+   "note": ""
+  },
+  {
+   "id": "E145",
+   "stratum": "hard_neither",
+   "gold": "y",
+   "unsure": false,
+   "wrong": [
+    "hw2",
+    "ft_all_seed2",
+    "ft_all_seed0",
+    "ft_all_seed1",
+    "ft_tapt_seed0",
+    "ft_tapt_seed1",
+    "ft_tapt_seed2"
+   ],
+   "p_policy": {
+    "hw2": 0.1019,
+    "ft_all_seed2": 0.20000000298023224,
+    "ft_all_seed0": 0.23800000548362732,
+    "ft_all_seed1": 0.25999999046325684,
+    "ft_tapt_seed0": 0.08500000089406967,
+    "ft_tapt_seed1": 0.10000000149011612,
+    "ft_tapt_seed2": 0.07599999755620956
+   },
+   "sentence": "Data centers and many manufacturing operations require uninterrupted energy sources to ensure economic viability and safety.",
+   "note": ""
+  },
+  {
+   "id": "E146",
+   "stratum": "hard_ft_only",
+   "gold": "y",
+   "unsure": false,
+   "wrong": [
+    "hw2"
+   ],
+   "p_policy": {
+    "hw2": 0.0928,
+    "ft_all_seed2": 0.7120000123977661,
+    "ft_all_seed0": 0.824999988079071,
+    "ft_all_seed1": 0.8610000014305115,
+    "ft_tapt_seed0": 0.9679999947547913,
+    "ft_tapt_seed1": 0.9629999995231628,
+    "ft_tapt_seed2": 0.9549999833106995
+   },
+   "sentence": "These convenings should address critical permitting and regulatory framework challenges\u2014and should develop solutions to accelerate the pace of AI and data center infrastructure buildout.",
+   "note": ""
+  },
+  {
+   "id": "E147",
+   "stratum": "random",
+   "gold": "y",
+   "unsure": false,
+   "wrong": [
+    "hw2",
+    "ft_all_seed2",
+    "ft_all_seed0",
+    "ft_all_seed1"
+   ],
+   "p_policy": {
+    "hw2": 0.046,
+    "ft_all_seed2": 0.1809999942779541,
+    "ft_all_seed0": 0.2750000059604645,
+    "ft_all_seed1": 0.2549999952316284,
+    "ft_tapt_seed0": 0.8730000257492065,
+    "ft_tapt_seed1": 0.8949999809265137,
+    "ft_tapt_seed2": 0.7929999828338623
+   },
+   "sentence": "\u25cf Support the NSF NAIRR and publicize the benefits it brings to the U.S. economy, academia, industry, non-profit, and government sectors.",
+   "note": ""
+  },
+  {
+   "id": "E148",
+   "stratum": "random",
+   "gold": "y",
+   "unsure": false,
+   "wrong": [
+    "hw2",
+    "ft_all_seed2"
+   ],
+   "p_policy": {
+    "hw2": 0.1409,
+    "ft_all_seed2": 0.4050000011920929,
+    "ft_all_seed0": 0.4519999921321869,
+    "ft_all_seed1": 0.5120000243186951,
+    "ft_tapt_seed0": 0.5479999780654907,
+    "ft_tapt_seed1": 0.7149999737739563,
+    "ft_tapt_seed2": 0.5669999718666077
+   },
+   "sentence": "We propose the development of a certification program that ensures the security and reliability of semiconductor components used in critical applications.",
+   "note": ""
+  },
+  {
+   "id": "E149",
+   "stratum": "random",
+   "gold": "y",
+   "unsure": false,
+   "wrong": [
+    "hw2"
+   ],
+   "p_policy": {
+    "hw2": 0.1922,
+    "ft_all_seed2": 0.8100000023841858,
+    "ft_all_seed0": 0.8579999804496765,
+    "ft_all_seed1": 0.8629999756813049,
+    "ft_tapt_seed0": 0.906000018119812,
+    "ft_tapt_seed1": 0.921999990940094,
+    "ft_tapt_seed2": 0.8809999823570251
+   },
+   "sentence": "\u25cf Focus on finding commercial solutions to address government needs first before building models or applications from scratch.",
+   "note": ""
+  }
+ ]
+}
