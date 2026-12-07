@@ -18,6 +18,14 @@
   --pred-value: #2a78d6;
   --pred-fact: #1baf7a;
   --pred-testimony: #eda100;
+  /* HW4 organization types (docket's org_type_official), Voices map. Fixed order,
+     kept apart from the sentence-type colors; checked with the dataviz validator
+     (all pairs: CVD and normal-vision separation, contrast) on #ffffff / #1d2126. */
+  --org-private: #3949ab;
+  --org-nonprofit: #e24d8b;
+  --org-assoc: #827717;
+  --org-academia: #8a5cf0;
+  --org-gov: #ad1457;
 
   --sans: "IBM Plex Sans", ui-sans-serif, system-ui, sans-serif;
   --mono: "IBM Plex Mono", ui-monospace, Menlo, monospace;
@@ -43,6 +51,11 @@
     --pred-value: #3987e5;
     --pred-fact: #199e70;
     --pred-testimony: #c98500;
+    --org-private: #4f63d2;
+    --org-nonprofit: #f06292;
+    --org-assoc: #b0a02a;
+    --org-academia: #a184e0;
+    --org-gov: #c2185b;
   }
 }
 
@@ -63,6 +76,11 @@
   --pred-value: #3987e5;
   --pred-fact: #199e70;
   --pred-testimony: #c98500;
+  --org-private: #4f63d2;
+  --org-nonprofit: #f06292;
+  --org-assoc: #b0a02a;
+  --org-academia: #a184e0;
+  --org-gov: #c2185b;
 }
 
 * { box-sizing: border-box; }

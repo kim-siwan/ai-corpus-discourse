@@ -3,6 +3,7 @@ import DocumentList from './components/DocumentList.jsx'
 import DocumentDetail from './components/DocumentDetail.jsx'
 import SpanPopover from './components/SpanPopover.jsx'
 import ModelView from './components/ModelView.jsx'
+import VoicesView from './components/VoicesView.jsx'
 import * as ann from './lib/annotations.js'
 import { toCodePointOffset } from './lib/annotations.js'
 import { locate } from './lib/reflow.js'
@@ -46,7 +47,10 @@ export default function App() {
   // HW2: the trained network. `docPreds` is the open submission's predictions,
   // live from the backend or, when it is off, from the stored files. The Model
   // tab keeps its pasted text and result while the reader is on the Corpus tab.
-  const [view, setView] = useState('corpus') // 'corpus' | 'model'
+  const [view, setView] = useState('corpus') // 'corpus' | 'model' | 'voices'
+  // HW4: a jump from the Voices tab to one paragraph, applied once that
+  // submission's text has loaded (DocumentDetail scrolls to the current paragraph).
+  const [pendingPara, setPendingPara] = useState(null) // { docId, segmentId }
   const [predictStatus, setPredictStatus] = useState(null)
   const [showPreds, setShowPreds] = useState(() => pred.loadShow())
   const [docPreds, setDocPreds] = useState(null)
@@ -280,6 +284,31 @@ export default function App() {
     [parasByDoc],
   )
 
+  // HW4 Voices -> Corpus. openDoc starts at the first paragraph; the target
+  // paragraph is set after the text is in, so the reader scrolls to it.
+  const openParagraph = useCallback(
+    (docId, segmentId) => {
+      setView('corpus')
+      openDoc(docId)
+      setPendingPara({ docId, segmentId })
+    },
+    [openDoc],
+  )
+  const openSubmission = useCallback(
+    (docId) => {
+      setView('corpus')
+      openDoc(docId)
+    },
+    [openDoc],
+  )
+
+  useEffect(() => {
+    if (!pendingPara || pendingPara.docId !== selectedDocId) return
+    if (!text || text !== fullTextCache.get(pendingPara.docId)) return // still the previous submission's text
+    setCurrentParaId(pendingPara.segmentId)
+    setPendingPara(null)
+  }, [pendingPara, selectedDocId, text])
+
   // Saving a tag advances to the next paragraph, so a pass runs down the
   // document without reaching for the mouse between paragraphs. There is no
   // key for moving without tagging: the tag box holds the focus, so j and k
@@ -398,6 +427,7 @@ export default function App() {
           {[
             ['corpus', 'Corpus'],
             ['model', 'Model'],
+            ['voices', 'Voices'],
           ].map(([key, label]) => (
             <button
               key={key}
@@ -478,6 +508,8 @@ export default function App() {
           onPasteResult={setPasteResult}
         />
       )}
+
+      {view === 'voices' && <VoicesView onOpenParagraph={openParagraph} onOpenDoc={openSubmission} />}
 
       <div className="split" hidden={view !== 'corpus'}>
         <div className="panel panel--list">
