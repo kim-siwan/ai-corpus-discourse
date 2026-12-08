@@ -28,6 +28,16 @@ export const TYPE_COLOR = {
   'Non-federal government': 'var(--org-gov)',
 }
 
+// The dark centre of each dot, same hue family as its ring (TYPE_COLOR). The
+// ring carries identity; the centre only gives the dot body.
+export const TYPE_CORE = {
+  'Private sector': 'var(--org-private-in)',
+  'Non-profit': 'var(--org-nonprofit-in)',
+  'Industry/professional/scientific association': 'var(--org-assoc-in)',
+  Academia: 'var(--org-academia-in)',
+  'Non-federal government': 'var(--org-gov-in)',
+}
+
 // Short names for the screen. The docket's own wording stays in the data and is
 // shown in help text and tooltips.
 export const TYPE_SHORT = {

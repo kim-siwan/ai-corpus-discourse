@@ -47,6 +47,10 @@ export default function App() {
   // live from the backend or, when it is off, from the stored files. The Model
   // tab keeps its pasted text and result while the reader is on the Corpus tab.
   const [view, setView] = useState('corpus') // 'corpus' | 'model' | 'voices'
+  // Voices stays mounted once opened, so a jump to Corpus and back keeps the
+  // reader's map, Compare setting and selection.
+  const [voicesSeen, setVoicesSeen] = useState(false)
+  if (view === 'voices' && !voicesSeen) setVoicesSeen(true)
   // HW4: a jump from the Voices tab to one paragraph, applied once that
   // submission's text has loaded (DocumentDetail scrolls to the current paragraph).
   const [pendingPara, setPendingPara] = useState(null) // { docId, segmentId }
@@ -483,7 +487,11 @@ export default function App() {
         />
       )}
 
-      {view === 'voices' && <VoicesView onOpenParagraph={openParagraph} onOpenDoc={openSubmission} />}
+      {voicesSeen && (
+        <div className="voices-host" hidden={view !== 'voices'}>
+          <VoicesView active={view === 'voices'} onOpenParagraph={openParagraph} onOpenDoc={openSubmission} />
+        </div>
+      )}
 
       <div className="split" hidden={view !== 'corpus'}>
         <div className="panel panel--list">
