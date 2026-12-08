@@ -27,7 +27,7 @@
   --org-academia: #8a5cf0;
   --org-gov: #ad1457;
 
-  --sans: "IBM Plex Sans", ui-sans-serif, system-ui, sans-serif;
+  --sans: "DM Sans", ui-sans-serif, system-ui, sans-serif;
   --mono: "IBM Plex Mono", ui-monospace, Menlo, monospace;
 
   color-scheme: light dark;
@@ -35,9 +35,9 @@
 
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
-    --ground: #15181b;
-    --surface: #1d2126;
-    --surface-2: #262b31;
+    --ground: #000;
+    --surface: #141516;
+    --surface-2: #202123;
     --ink: #e4e8eb;
     --ink-2: #a2acb6;
     --ink-3: #7a848e;
@@ -60,9 +60,9 @@
 }
 
 :root[data-theme="dark"] {
-  --ground: #15181b;
-  --surface: #1d2126;
-  --surface-2: #262b31;
+  --ground: #000;
+  --surface: #141516;
+  --surface-2: #202123;
   --ink: #e4e8eb;
   --ink-2: #a2acb6;
   --ink-3: #7a848e;

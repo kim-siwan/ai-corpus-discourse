@@ -62,19 +62,6 @@ export default function DocumentDetail({
             Source PDF ↗
           </a>
         </div>
-        {doc.topics.length > 0 && (
-          <div className="dtopics">
-            {doc.topics.map(({ topic }) => (
-              <span
-                key={topic}
-                className="topic"
-                title={`IFP tagged something in this submission "${topic}". Which paragraph is not recorded: IFP published its own segmentation, not offsets into the PDF.`}
-              >
-                {topic}
-              </span>
-            ))}
-          </div>
-        )}
         <PredictHeader show={showPreds} onToggle={onToggleShow} preds={docPreds} />
       </div>
 

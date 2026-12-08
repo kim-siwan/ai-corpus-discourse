@@ -1,12 +1,19 @@
 .app { display: flex; flex-direction: column; height: 100%; padding-inline: 16px; padding-block: 0 14px; }
 
 /* ---- header ---- */
-.header { padding-block: 14px 10px; border-bottom: 1px solid var(--rule); }
-.header h1 { margin: 0; font-size: 17px; font-weight: 600; letter-spacing: -0.01em; }
-.docket { margin: 2px 0 0; font-size: 12px; color: var(--ink-2); font-family: var(--mono); }
-.store { margin-left: 10px; padding: 1px 8px; border-radius: 999px; font-size: 11px; border: 1px solid var(--rule-2); }
-.store--backend { color: var(--accent); border-color: var(--accent); }
-.store--local { color: var(--ink-3); }
+.header { padding-block: 12px 8px; border-bottom: 1px solid var(--rule); }
+.masthead { display: flex; align-items: center; flex-wrap: wrap; gap: 4px clamp(20px, 4vw, 60px); }
+.masthead h1, .vo-title { font-family: "Instrument Sans", var(--sans); }
+.masthead h1 { margin: 0; color: var(--ink); font-size: clamp(21px, 2vw, 29px); line-height: 1.25; font-weight: 600; letter-spacing: -0.045em; }
+.masthead h1 span { font-weight: 400; color: var(--ink-2); }
+.source-details { margin-left: auto; position: relative; font-size: 12px; color: var(--ink-2); }
+.source-details summary { cursor: pointer; padding: 7px 2px; }
+.source-details summary:hover { color: var(--ink); }
+.source-details dl { position: absolute; right: 0; top: 100%; z-index: 12; margin: 4px 0 0; padding: 14px 16px; display: grid; grid-template-columns: auto 1fr; gap: 6px 14px; width: max-content; max-width: calc(100vw - 32px); background: var(--surface); border: 1px solid var(--rule); border-radius: 8px; }
+.source-details dd { margin: 0; color: var(--ink); }
+@media (max-width: 600px) {
+  .masthead .tabs { order: 1; width: 100%; }
+}
 
 .tools { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-top: 12px; }
 .search { flex: 1; min-width: 220px; background: var(--surface); border: 1px solid var(--rule-2); border-radius: 6px; padding: 7px 10px; }
@@ -31,7 +38,6 @@
 }
 .chip[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: #fff; }
 .chip i { font-style: normal; font-family: var(--mono); opacity: 0.6; font-variant-numeric: tabular-nums; }
-.chip--topic { font-size: 11px; padding: 3px 9px; color: var(--ink-2); }
 .chip:focus-visible, .row:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
 
 /* ---- split ---- */
@@ -77,13 +83,6 @@
   flex: none; font-size: 10px; letter-spacing: 0.04em; text-transform: uppercase;
   color: var(--ink-3); border: 1px solid var(--rule-2); border-radius: 4px; padding: 1px 6px;
 }
-.row-topics { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 6px; }
-.topic {
-  font-size: 11px; color: var(--ink-2); background: var(--surface-2);
-  border-radius: 4px; padding: 1px 6px; white-space: nowrap;
-}
-.topic i { font-style: normal; font-family: var(--mono); opacity: 0.5; }
-.topic--none { color: var(--ink-3); font-style: italic; }
 .row-meta { margin-top: 5px; font-size: 11px; color: var(--ink-3); font-family: var(--mono); }
 .row-tagged { color: var(--accent); }
 
@@ -105,7 +104,6 @@
   text-decoration: underline; text-underline-offset: 3px; white-space: nowrap;
 }
 .dmeta a.pdf:hover { color: var(--ink); }
-.dtopics { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 10px; }
 
 /* ---- paragraphs: the unit a tag attaches to ---- */
 .paras { margin-top: 14px; max-width: 70ch; }
@@ -199,10 +197,10 @@
 .sent--policy { background: color-mix(in srgb, var(--pred-policy) 22%, transparent); }
 
 .app [hidden] { display: none !important; }
-.tabs { display: inline-flex; margin-top: 10px; border: 1px solid var(--rule-2); border-radius: 7px; overflow: hidden; }
-.tab { background: var(--surface); border: 0; padding: 5px 16px; font-size: 12px; color: var(--ink-2); }
-.tab + .tab { border-left: 1px solid var(--rule-2); }
-.tab[aria-selected="true"] { background: var(--accent); color: var(--surface); }
+.tabs { display: flex; align-items: center; gap: 20px; }
+.tab { background: transparent; border: 0; border-bottom: 2px solid transparent; padding: 9px 1px 7px; font-size: 14px; color: var(--ink-2); }
+.tab:hover { color: var(--ink); }
+.tab[aria-selected="true"] { color: var(--ink); border-bottom-color: currentColor; font-weight: 600; }
 .tab:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
 
 .predhead { display: flex; flex-wrap: wrap; gap: 4px 14px; align-items: baseline; margin-top: 10px; font-size: 11.5px; color: var(--ink-2); }
@@ -346,9 +344,7 @@
    Org-type colours: validated as a categorical palette on #101312, all pairs
    (normal-vision floor 15.6, CVD 8.8); text inks >= 5.9:1 on the panel colour. */
 .voices {
-  --vo-ground: #101312;
-  --surface: #1a1e1c;
-  --surface-2: #232826;
+  --vo-ground: var(--ground); /* black, as the rest of the app */
   --vo-title: #f1e8d4;
   --ink: #d5d7cf;
   --ink-2: #aeb2a8;
@@ -582,7 +578,7 @@
   .panel { flex: none; }
   .panel--list { flex: 0 0 auto; max-height: 34vh; }
   .panel--detail { max-height: 56vh; }
-  .facet { gap: 8px; }
+  .facet { gap: 8px; flex-wrap: wrap; } /* label on its own line, chips below */
   .facet-label { flex-basis: 100%; }
   .voices { grid-template-columns: 1fr; overflow-y: auto; }
   .vo-left { overflow: visible; }

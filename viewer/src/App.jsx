@@ -31,7 +31,6 @@ export default function App() {
   const [query, setQuery] = useState('')
   const [bodyHits, setBodyHits] = useState(null) // doc_ids from the backend, or null
   const [activeTypes, setActiveTypes] = useState(() => new Set())
-  const [activeTopics, setActiveTopics] = useState(() => new Set())
   const [sort, setSort] = useState('org')
 
   const [selectedDocId, setSelectedDocId] = useState(null)
@@ -176,16 +175,8 @@ export default function App() {
     return [...counts].sort((a, b) => b[1] - a[1])
   }, [documents])
 
-  const topics = useMemo(() => {
-    const counts = new Map()
-    for (const d of documents ?? []) {
-      for (const { topic } of d.topics) counts.set(topic, (counts.get(topic) ?? 0) + 1)
-    }
-    return [...counts].sort((a, b) => b[1] - a[1])
-  }, [documents])
-
   // Body search runs on the backend: the viewer holds offsets, not 14 MB of
-  // text, so it can only match what it has — the organization and the topics.
+  // text, so it can only match what it has — the organization name.
   useEffect(() => {
     const q = query.trim()
     if (store !== 'backend' || q.length < 2) {
@@ -211,16 +202,14 @@ export default function App() {
     const needle = query.trim().toLowerCase()
     const matched = (documents ?? []).filter((d) => {
       if (activeTypes.size && !activeTypes.has(d.org_type_official)) return false
-      if (activeTopics.size && !d.topics.some(({ topic }) => activeTopics.has(topic))) return false
       if (!needle) return true
       if (d.org.toLowerCase().includes(needle)) return true
-      if (d.topics.some(({ topic }) => topic.toLowerCase().includes(needle))) return true
       return bodyHits ? bodyHits.has(d.doc_id) : false
     })
     return sort === 'words'
       ? [...matched].sort((a, b) => (wordCounts.get(b.doc_id) ?? 0) - (wordCounts.get(a.doc_id) ?? 0))
       : [...matched].sort((a, b) => a.org.localeCompare(b.org, 'en', { sensitivity: 'base' }))
-  }, [documents, activeTypes, activeTopics, query, bodyHits, sort, wordCounts])
+  }, [documents, activeTypes, query, bodyHits, sort, wordCounts])
 
   // One flat sequence of paragraphs across the filtered submissions. A
   // labelling pass runs down it without stopping at document boundaries.
@@ -416,30 +405,36 @@ export default function App() {
   return (
     <div className="app">
       <header className="header">
-        <h1>AI Action Plan RFI</h1>
-        <p className="docket">
-          90 FR 9088 · NITRD · organizational submissions · retrieved 2026-09-12 · nfkc-v1
-          <span className={`store store--${store}`}>
-            {store === 'backend' ? 'annotations → SQLite' : 'annotations → this browser'}
-          </span>
-        </p>
-        <div className="tabs" role="tablist" aria-label="View">
-          {[
-            ['corpus', 'Corpus'],
-            ['model', 'Model'],
-            ['voices', 'Voices'],
-          ].map(([key, label]) => (
-            <button
-              key={key}
-              type="button"
-              role="tab"
-              aria-selected={view === key}
-              className="tab"
-              onClick={() => setView(key)}
-            >
-              {label}
-            </button>
-          ))}
+        <div className="masthead">
+          <h1>Voices on the <span>AI Action Plan</span></h1>
+          <div className="tabs" role="tablist" aria-label="View">
+            {[
+              ['corpus', 'Corpus'],
+              ['model', 'Model'],
+              ['voices', 'Voices'],
+            ].map(([key, label]) => (
+              <button
+                key={key}
+                type="button"
+                role="tab"
+                aria-selected={view === key}
+                className="tab"
+                onClick={() => setView(key)}
+              >
+                {label}
+              </button>
+            ))}
+          </div>
+          <details className="source-details">
+            <summary>Dataset details</summary>
+            <dl>
+              <dt>Source</dt><dd>NITRD request for information (RFI) · 90 FR 9088</dd>
+              <dt>Collection</dt><dd>Organizational submissions</dd>
+              <dt>Retrieved</dt><dd>2026-09-12</dd>
+              <dt>Normalization</dt><dd>nfkc-v1</dd>
+              <dt>Annotations</dt><dd>{store === 'backend' ? 'SQLite' : 'This browser'}</dd>
+            </dl>
+          </details>
         </div>
 
         <div className="tools" hidden={view !== 'corpus'}>
@@ -451,8 +446,8 @@ export default function App() {
               onChange={(e) => setQuery(e.target.value)}
               placeholder={
                 bodySearchOn
-                  ? 'Search organizations, topics and submission text'
-                  : 'Search organizations and topics — start the backend for body search'
+                  ? 'Search organizations and submission text'
+                  : 'Search organizations — start the backend for body search'
               }
               aria-label="Search"
             />
@@ -476,27 +471,6 @@ export default function App() {
           </div>
         </div>
 
-        <div className="facet" hidden={view !== 'corpus'}>
-          <span
-            className="facet-label"
-            title="IFP's topic labels, derived by an LLM from the submission. They are here to navigate 755 documents, not to stand in for a reading of one."
-          >
-            Topic
-          </span>
-          <div className="chips">
-            {topics.map(([topic, n]) => (
-              <button
-                key={topic}
-                type="button"
-                className="chip chip--topic"
-                aria-pressed={activeTopics.has(topic)}
-                onClick={() => toggle(setActiveTopics, topic)}
-              >
-                {topic} <i>{n}</i>
-              </button>
-            ))}
-          </div>
-        </div>
       </header>
 
       {view === 'model' && (
@@ -574,7 +548,7 @@ export default function App() {
         </button>
         {' · '}
         {documents.length} submissions · {paragraphs.length.toLocaleString()} paragraphs · respondent
-        type is as recorded in the docket; topics are LLM-derived and used for navigation only
+        type is as recorded in the docket
       </p>
     </div>
   )

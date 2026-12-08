@@ -29,15 +29,6 @@ export default function DocumentList({ rows, selectedId, onSelect, tagCounts, pa
           >
             <div className="row-type">{doc.org_type_official}</div>
             <div className="row-org">{doc.org}</div>
-            {doc.topics.length > 0 && (
-              <div className="row-topics">
-                {doc.topics.slice(0, 3).map(({ topic }) => (
-                  <span key={topic} className="topic">
-                    {topic}
-                  </span>
-                ))}
-              </div>
-            )}
             <div className="row-meta">
               {paras.toLocaleString()} paragraphs · {words.toLocaleString()} words
               {tagged > 0 && <span className="row-tagged"> · {tagged} tagged</span>}
