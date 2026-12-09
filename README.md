@@ -1,323 +1,425 @@
-# AI Action Plan RFI — a reader for 755 organizational submissions
+# AI Action Plan RFI: finding organizational demands
 
-A web-based reader for the 755 organizational responses to the AI Action Plan
-RFI ([90 FR 9088](https://www.federalregister.gov/documents/2025/02/06/2025-02305/request-for-information-on-the-development-of-an-artificial-intelligence-ai-action-plan)).
-HW1 made them readable and taggable paragraph by paragraph. **HW2 adds a neural
-network that labels every sentence as _policy_, _value_, _fact_ or
-_testimony_**, so a reader can see where an organization asks the government
-to act. HW3 (§9) tests two modifications aimed at the value sink: encoder
-fine-tuning and cue-preserving pooling with a learned gate.
-**DS 7400, Fall 2026 — HW2, HW3.**
+A web application for reading the 755 organizational responses to the 2025 AI
+Action Plan RFI ([90 FR 9088](https://www.federalregister.gov/documents/2025/02/06/2025-02305/request-for-information-on-the-development-of-an-artificial-intelligence-ai-action-plan))
+and finding the sentences in which an organization asks some actor to act. A
+neural network labels every sentence as **policy** (a demand), **value**,
+**fact** or **testimony**. The app shows those labels in the text, lets you test
+the model on your own text, and maps the submissions by what they demand next to
+the worker-related actions of *America's AI Action Plan*.
 
-## 1. Application features and UI
+**DS 7400 Deep Learning, Fall 2026.** Built one homework at a time: HW1 reader →
+HW2 network → HW3 architecture experiments → **HW4 final application** (this
+version).
 
-**Corpus tab** — the HW1 reader: search and `ORG TYPE` / `TOPIC` filter chips
-on top, the list of submissions on the left, the selected submission on the
-right in numbered paragraphs, with the tag box at the foot (§8). New in HW2:
+- [1. Quick start](#1-quick-start)
+- [2. What the application does](#2-what-the-application-does)
+- [3. The model](#3-the-model)
+- [4. Evaluation](#4-evaluation)
+- [5. Reproducing the results](#5-reproducing-the-results)
+- [6. Repository layout](#6-repository-layout)
+- [7. Development history (HW1–HW3)](#7-development-history-hw1hw3)
+- [8. Limitations](#8-limitations)
+- [9. Data, libraries, AI use and licenses](#9-data-libraries-ai-use-and-licenses)
 
-- **Predicted sentence types.** Opening a submission runs the network on all of
-  its sentences (`GET /predict/document/{doc_id}`; usually well under a second).
-  **Policy** sentences are shaded; hover any sentence for its type and
-  probabilities. With the backend off, stored predictions are shown instead.
-- **Show predicted types** toggle — hides all predictions, for hand-coding.
+## 1. Quick start
 
-**Model tab**
-
-- **Training monitor** — the served model's loss and error per epoch, and its train / dev / test results.
-- **Interactive training** — pick a learning rate, epochs and class weight, press **Train** (§3).
-- **Try the model on any text.** Paste text, press **Predict** (`POST
-  /predict`): the sentences come back shaded, with a table of probabilities.
-  This is for text outside the corpus — a sentence from the Action Plan
-  itself, or one demand rephrased several ways — to see what the network
-  responds to.
-
-## 2. The model
-
-| | |
-|---|---|
-| Unit | **one sentence** — a paragraph mixes types, a sentence has one |
-| Input | the sentence's embedding from **all-MiniLM-L6-v2** (384 numbers), frozen |
-| **Network** | `Linear(384 → 128) → ReLU → Dropout(0.2) → Linear(128 → 4)`, 49,796 weights |
-| Training data | **CDCP** (Park & Cardie, 2018): citizen comments on a CFPB rule. Train 2,742 · dev 525 · test 836 |
-
-**Why CDCP.** It is the closest public, gold-labeled corpus of comments
-submitted to U.S. federal policymaking that I could find, with published
-train / dev / test splits, and its policy label — a proposition proposing a
-course of action — is what this project means by a demand. Its comments differ
-from the RFI in who wrote them (citizens, not organizations) and what about
-(debt collection, not AI); §4 measures what that difference costs.
-
-**Training loop** (`training/train.py`, written out by hand): (1) initialize —
-seed, Kaiming / Xavier weights, cross-entropy, plain SGD; (2) forward a batch
-of 32; (3) loss; (4–5) `zero_grad()` and `loss.backward()`; (6) update
-`w ← w − lr × gradient`; (7) repeat, keeping the epoch with the lowest dev loss
-and stopping after 20 epochs without improvement. Settings were chosen on
-**dev only** (`training/sweep.py`): lr 0.1, no class weighting. Test was scored once.
-
-![Loss and error per epoch](training/artifacts/loss_curve.png)
-
-| CDCP test (836 sentences) | Error | Macro-F1 | Policy F1 |
-|---|---|---|---|
-| Always predict `value` | 0.476 | — | — |
-| **TF-IDF + logistic regression (benchmark)** | 0.327 | 0.615 | 0.71 |
-| MiniLM + logistic regression | 0.291 | 0.640 | 0.59 |
-| **MiniLM + our network** | **0.292 ± 0.005** (3 seeds) | 0.653\* | 0.62\* [0.52, 0.72] |
-
-\* saved model (seed 0). Dev loss flattens around epoch 20 while train loss keeps
-falling; early stopping kept epoch 37 (train error 0.206, dev error 0.263).
-
-- **It beats the benchmark on error** by 3.5 points — but logistic regression on
-  the same embeddings does as well: **the gain is the encoder's.**
-- **It is weaker on policy:** 69% of missed policy sentences become `value`.
-  MiniLM encodes what a sentence is about better than how it is said.
-
-## 3. Interactive training and the monitor
-
-`backend/train_api.py` serves the monitor and runs `train()` from `training/train.py`
-in a background thread. Runs save to `training/runs/`; the served model is never
-replaced and test is never scored.
-
-## 4. On the RFI: unvalidated, and why
-
-No RFI sentence has a checked label yet, so RFI predictions are **unvalidated demo
-output**. What can be measured without labels says the transfer is poor:
-
-| | MiniLM + our network | TF-IDF + LogReg |
-|---|---|---|
-| RFI sentences predicted policy (CDCP: 11–12%) | **5.2%** | 7.0% |
-| *should / must / need to / require* sentences → policy, CDCP dev | 66% | 70% |
-| — the same on the RFI | **19%** | **49%** |
-
-Sources: `training/results/rfi_policy_share.json`, `rfi_transfer_tfidf.json`. The *should/must* comparison is a
-heuristic, not accuracy. The sentences are picked by those words and TF-IDF
-sees the words themselves, so its 49% partly reflects how the set was chosen.
-
-- **The network misses most organizational demands.** *"The government should
-  modernize FedRAMP by establishing a faster, criteria-based path for approval
-  of AI tools."* (OpenAI submission) → value, policy 0.04.
-- **The network drops more than the benchmark on this cue; a likely reason is
-  that MiniLM weighs topic heavily and "should" lightly.**
-- Lowering the threshold for "policy" would not fix it on its own: the missed
-  demand above scores 0.04, and the predicted-policy set already holds noise
-  such as a date line and footnote references.
-
-## 5. The data
-
-**RFI** — public records published by NITRD: 10,067 responses, **755 from
-organizations**, 752 with extracted text; 31,384 paragraphs, 90,806 sentences.
-`pipeline/data/` holds `documents.json`, `segments.json` (paragraphs as
-offsets, in code points, `nfkc-v1`) and `fulltext/*.txt`. **Respondent type comes from
-the docket. Topics** come from the [IFP database](https://www.aiactionplan.org), derived
-by a language model: navigation only, **never fed to the model**. The 603 MB
-source archive is on [NITRD](https://www.nitrd.gov/coordination-areas/ai/90-fr-9088-responses/).
-
-**CDCP** — Park & Cardie (2018), *A Corpus of eRulemaking User Comments for
-Measuring Evaluability of Arguments*, LREC. `training/fetch_cdcp.py` fetches it from
-[HITSZ-HLT/GMAM](https://github.com/HITSZ-HLT/GMAM); it has no license, so **it is
-not redistributed here**.
-
-## 6. Running
-
-Node.js 20+ and Python 3.11+. The viewer alone reads, tags and shows stored
-predictions; live predictions and training need the backend, run from the
-training environment (repository root, second terminal):
+You need **Node.js 20+** and **Python 3.11+**. Everything below runs from the
+repository root, and nothing is installed globally.
 
 ```bash
-cd viewer && npm install && npm run dev     # http://localhost:5173
-python3 -m venv training/.venv && training/.venv/bin/pip install -r training/requirements.txt
+git clone https://github.com/kim-siwan/ai-corpus-discourse.git
+cd ai-corpus-discourse
+```
+
+**Terminal 1: the backend (model server).**
+
+```bash
+python3 -m venv training/.venv
+training/.venv/bin/pip install -r training/requirements.txt
 training/.venv/bin/uvicorn app:app --app-dir backend --port 8000
 ```
 
-The HW1 backend (`backend/.venv` or its Dockerfile; see `backend/README.md`)
-still runs everything from HW1; prediction and training then answer 503. To
-reproduce the model (optional — the weights are committed; for the corpus itself
-see `pipeline/README.md`):
+**Terminal 2: the viewer.**
 
 ```bash
-training/.venv/bin/python training/fetch_cdcp.py      # CDCP (not committed)
-training/.venv/bin/python training/sweep.py           # choose on dev, train, score test once
-training/.venv/bin/python backend/predict_corpus.py   # every RFI sentence (~3 min)
+cd viewer && npm install && npm run dev
 ```
 
-## 7. Libraries
+Then open <http://localhost:5173>.
 
-React 19 and Vite 8 (no UI, chart or state library) · FastAPI, Uvicorn,
-Pydantic, SQLite · PyTorch, sentence-transformers
-([all-MiniLM-L6-v2](https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2),
-Apache-2.0), pysbd · scikit-learn, NumPy, Matplotlib · `pdftotext`.
+- **Trained weights are in the repository**: `training/artifacts_hw4/ft_tapt_seed0/model.pt`
+  (86 MB, plain git, no LFS). There is no separate download step.
+- On its first start, the backend downloads the base encoder
+  [`sentence-transformers/all-MiniLM-L6-v2`](https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2)
+  (about 90 MB) from Hugging Face. It supplies the tokenizer and the network's
+  shape, and the committed weights then replace all of its parameters.
+- **Without the backend** the viewer still works: the Corpus tab shows the
+  stored predictions (`viewer/public/predictions/`), and the Voices tab reads
+  `viewer/public/voices/voices.json`. Live prediction and the Model tab say
+  "Prediction is off" and show the command to start the backend.
+- **The HW2 model** can still be served for comparison:
+  `RFI_MODEL=hw2 training/.venv/bin/uvicorn app:app --app-dir backend --port 8000`.
+- **Interactive training** (Model tab) also needs the CDCP training data, which
+  is not redistributed here: `training/.venv/bin/python training/fetch_cdcp.py`.
 
-## 8. Annotation and backend (HW1)
+## 2. What the application does
 
-Click a paragraph, type a tag, press `Enter` to save and move on; or select a
-phrase to tag only that. Annotations are **stand-off** (offsets, a `scheme`, a
-`coder`), stored by FastAPI over SQLite and in `localStorage`. HW2's predictions
-use the same shape; its endpoints live in new modules, and HW1's are unchanged.
+The research question behind the app is *which organizations' demands were taken
+up by the AI Action Plan, and whose were dropped*. Answering it needs the
+demands first. The app finds them with a trained network and gives the reader
+ways to check and explore them.
 
-## 9. HW3: Break the Network (DS 7400)
+The workflow: open a submission, see its demands highlighted → check the model
+on any sentence → compare submissions by what they demand → read the closest
+demands next to a Plan action.
 
-The experiment summary (1–2 pages) is in `hw3/HW3_experiment_summary.pdf`. Per-experiment notes with
-predictions recorded before each run are in `hw3/experiments/EXP-01.md` and `EXP-02.md`.
+**Corpus tab: reading (HW1, HW2, HW4)**
 
-### Task and dataset
+- Search the 752 submissions with text by keyword, organization or respondent
+  type. Each opens as numbered paragraphs.
+- **Every sentence is tinted by its predicted type.** Hover a sentence to see
+  its four probabilities. The backend labels the whole submission when it
+  opens (`GET /predict/document/{doc_id}`).
+- "Show predicted types" switches the predictions off, for hand-coding without
+  seeing the model.
+- Tag a paragraph or a phrase with your own labels (stand-off annotations,
+  stored in SQLite and in the browser).
 
-- **Task:** classify one argumentative unit (a sentence or clause) into one of four types:
-  fact, value, policy, testimony. My research goal is to find demands (policy) in organizations'
-  comments on the U.S. AI Action Plan RFI, which has no labels, so the classifier is trained on CDCP.
-- **Dataset:** CDCP (Park & Cardie, LREC 2018): 731 public comments on a CFPB debt-collection rule,
-  segmented into units and labeled by two human annotators per comment, with a third resolving
-  conflicts (Krippendorff's α = 0.648 for unit type). `reference` units are dropped.
-  Split: train 2,742 / dev 525 / test 836.
-- **Data is not committed.** CDCP has no license file in its distribution, so the repo contains a
-  fetch script instead: `training/fetch_cdcp.py`.
+**Model tab: inspecting the model (HW2–HW4)**
 
-### Baseline (HW2)
+- **Try the model on any text.** Paste text and press Predict. Each sentence
+  comes back tinted, with a table of its probabilities (`POST /predict`).
+  Predict stays disabled until there is text, and an unreachable backend is
+  reported in the panel.
+- **Training monitor.** The served model's train and dev loss per epoch, its
+  train / dev / test scores, and a comparison table with the earlier models.
+- **Interactive training.** Choose a learning rate, the number of epochs and the
+  class weighting, press Train, and watch the loss curves update. This trains
+  the small HW2 network on frozen embeddings, so once the CDCP embeddings are
+  cached a run takes seconds. Runs are
+  saved to `training/runs/`; they never replace the served model and never score
+  the test set.
 
-![architecture](hw3/figures/hw3_architecture.png)
+**Voices tab: comparing submissions (new in HW4)**
 
-Frozen `all-MiniLM-L6-v2` → mean pooling → L2 normalize → MLP 384→128 (ReLU, dropout 0.2) → 4.
-Only the MLP is trained (49,796 parameters). Plain SGD, lr 0.1, batch 32, weight decay 1e-4,
-unweighted cross-entropy, early stopping on dev loss (patience 20). Test error 0.292 ± 0.005.
+- **Map.** One dot per submission (749 with at least one predicted demand),
+  placed by *what its demands are about*. Colour shows the respondent type from
+  the docket, and checkboxes filter by type.
+- **Click a dot** to see its three most typical demand sentences, side by side
+  with a comparison submission (its nearest neighbour by default; any other dot
+  can be picked). Lines on the map connect it to its five nearest submissions.
+- **Compare with Action Plan.** Choose one of the six actions under
+  "Empower American Workers in the Age of AI" (W1–W6). The 10 submissions with
+  the demand sentence most similar to the action get a ring. The panel shows the
+  action text next to that sentence, and a list lets you step through the 10.
+- Every sentence has **Show paragraph** and **Open in Corpus**, so the reader can
+  always check the context.
+- A search box on the map finds an organization by name.
+- A ring means "the closest sentence to read next to this action". It is **not**
+  evidence that the Plan took up that demand, and the panel says so.
 
-**Problem: the value sink.** When unsure, the model defaults to value, the most frequent class
-(45% of training data). On dev (seed 0) it sent 72% of missed policy (18/25), 55% of missed fact
-(16/29) and 63% of missed testimony (15/24) sentences to value.
+## 3. The model
 
-### Proposed modifications
+### Architectures compared
 
-#### Experiment 1: encoder fine-tuning (Figure b)
+| | Encoder | What is trained | Role |
+|---|---|---|---|
+| HW2 | all-MiniLM-L6-v2, frozen, mean pooling | MLP 384→128→4 only (49,796 weights), plain SGD, own loop | first baseline |
+| HW3 FT-all | MiniLM, fine-tuned end to end | encoder + MLP head (22.6 M weights) | **baseline for HW4** |
+| **HW4 FT-TAPT (served)** | MiniLM after **task-adaptive pre-training** on RFI text | same as FT-all; only the encoder's starting weights differ | final model |
 
-- Train every MiniLM weight on CDCP, keeping the data, split, head and loss.
-- Fine-tuning needs a different setup: AdamW, encoder lr 1e-5 (chosen on dev loss from
-  {1e-5, 2e-5, 3e-5, 5e-5, 1e-4}), head lr 1e-3, weight decay 0.01, 50-step warmup, early stopping
-  on dev loss with patience 3, max 15 epochs.
-- **Frozen-encoder control:** the same setup with the encoder frozen, to separate the effect of the
-  setup from the effect of training the encoder.
-- **Ablation:** train only the top 2 of 6 encoder layers.
+Every model has the same head: mean pooling → L2 normalization →
+`Linear(384→128) → ReLU → Dropout(0.2) → Linear(128→4)`.
 
-#### Experiment 2: cue-preserving pooling with a learned gate (Figure c)
+### Task-adaptive pre-training (TAPT)
 
-Built on the fine-tuned model. Only the pooling changes. From the token vectors h_t:
+TAPT (Gururangan et al., ACL 2020, *Don't Stop Pretraining*) was not covered in
+class. The classifier must be trained on CDCP, because no labelled RFI data
+exists: CDCP holds **citizen** comments on a debt-collection rule. The RFI holds
+**organizational** policy prose about AI. TAPT lets the encoder continue its
+original pre-training task, predicting masked words, on unlabelled text from the
+target corpus before it is fine-tuned on CDCP.
 
-- mean branch: m = mean of h_t (the current pooling)
-- cue branch: a_t = softmax_t(w · h_t) over word tokens ([CLS]/[SEP] excluded), c = Σ a_t h_t
-- gate: g = sigmoid(W_g [m; c] + b), one value per sentence
-- z = g·c + (1 − g)·m → L2 normalize → same head. CUE-GATE adds 1,153 parameters. CUE-ONLY adds 384
-  and CUE-LIST 769.
+- **Text:** 61,385 RFI sentences (≥ 4 words) from the 526 *pool* documents, plus
+  1,000 held out to monitor the loss. The 226 *evaluation* documents were split
+  off first and never seen (§4).
+- **Two stages**, because the released MiniLM has no masked-word head:
+  - Stage A trains only the new head (transform + bias; the output matrix is tied
+    to the word embeddings) with the encoder frozen. A check confirms the word
+    embeddings and layer 0 changed by exactly 0.
+  - Stage B trains everything for 1 epoch (AdamW, lr 5e-5, 6% warmup, batch 32,
+    15% masking).
+- Held-out masked-word loss: **10.90 → 6.56 (after A) → 4.15 (after B)**, 57 min on
+  Apple MPS.
+- All settings were fixed before the first run; none was tuned on RFI data.
 
-| variant | cue scores | gate |
+### Fine-tuning
+
+Both FT-all and FT-TAPT use HW3's recipe unchanged: AdamW, encoder lr 1e-5, head
+lr 1e-3, weight decay 0.01, 50 warmup steps, batch 32, early stopping on CDCP dev
+loss (patience 3, max 15 epochs), seeds 0, 1 and 2.
+
+- The lr 1e-5 sat at the edge of HW3's grid, so the grid was extended downward.
+  CDCP dev loss: 3e-6 0.538 · 5e-6 0.515 · **1e-5 0.501** · 2e-5 0.523. 1e-5 is an
+  interior optimum.
+- **Model selection used CDCP dev loss only, never RFI data.** Of the six
+  fine-tuned runs, FT-TAPT seed 0 has the lowest dev loss (0.490), so it is the
+  served model.
+
+Code: `training/tapt.py`, `training/hw4_finetune.py`, `training/finetune.py`
+(model and loop), and `backend/predict.py` (serving).
+
+## 4. Evaluation
+
+Two test sets, neither used for training or model selection.
+
+### 4.1 CDCP test (in-domain), 836 sentences, mean ± sd over 3 seeds
+
+| Model | Test error | Macro-F1 | Policy F1 |
+|---|---|---|---|
+| Always `value` | 0.476 | — | — |
+| TF-IDF + logistic regression | 0.327 | 0.615 | 0.71 |
+| HW2 | 0.292 ± 0.005 | 0.649 | 0.61 |
+| HW3 FT-all | 0.223 ± 0.007 | 0.751 | 0.81 |
+| **HW4 FT-TAPT** | **0.221 ± 0.005** | 0.747 | 0.82 |
+
+On CDCP, TAPT neither helps nor hurts: the difference from FT-all is within seed
+noise. TAPT targets RFI text, so this shows the adaptation cost no in-domain
+performance.
+
+### 4.2 RFI demand detection on unseen documents (the test that matters)
+
+**Held-out split.** Before any model saw RFI text, the 752 submissions were
+split **by document** (seed 4, stratified by respondent type) into 226
+evaluation and 526 pool documents (`training/results/hw4/doc_split.json`). TAPT
+and the coding pilot used pool documents only.
+
+**Gold labels.** I hand-coded RFI sentences from evaluation documents **blind**
+(no model output visible), in a fixed random order, following
+[`hw4/coding/codebook_v1.md`](hw4/coding/codebook_v1.md). The codebook asks
+whether a sentence calls on some actor to act. A 30-sentence pilot from pool
+documents fixed the rules and is excluded from every number. I coded 150
+sentences and excluded 15 unreadable fragments. The random sample has **107
+sentences, 47 of them demands (44%)**.
+
+A sentence counts as predicted demand when `policy` is the network's top label.
+
+| Model (random sample, n = 107) | Precision | Recall | F1 | F1 95% CI (bootstrap by document) |
+|---|---|---|---|---|
+| HW2 | 0.50 | 0.04 | 0.08 | 0.00–0.19 |
+| HW3 FT-all, seeds 0 / 1 / 2 | 1.00 / 1.00 / 1.00 | 0.34 / 0.40 / 0.32 | 0.51 / 0.58 / 0.48 | seed 0: 0.36–0.63 |
+| **HW4 FT-TAPT, seeds 0 / 1 / 2** | 0.86 / 0.89 / 0.88 | **0.51 / 0.53 / 0.45** | **0.64 / 0.67 / 0.59** | seed 0: 0.51–0.76 |
+
+- **HW2 → fine-tuning: a clear gain.** HW2 finds 2 of 47 demands. Every HW2 vs
+  fine-tuned pair differs on an exact McNemar test (p ≤ 0.0003).
+- **FT-all → FT-TAPT: a consistent direction, not significant.** Every TAPT seed
+  has higher recall than every FT-all seed (mean 0.35 → 0.50; F1 0.52 → 0.63), at
+  a cost in precision (1.00 → 0.88). Pairwise McNemar p = 0.12–1.0. With 47
+  demands this sample cannot confirm a difference of this size.
+- **Why precision and recall.** The app is used to find demands to read, so
+  recall says how many demands a reader would miss, and precision says how much
+  of what is highlighted is not a demand. F1 summarizes both. Error rate would be
+  dominated by the majority of non-demand sentences.
+- **Corpus-wide check (no labels).** The served model labels 24.8% of all 90,806
+  RFI sentences as policy (HW2: 5.2%). With 44% demands in the sample, that share
+  fits a recall near 0.5 at high precision.
+- **Sensitivity.** Three gold `y` labels contradict the codebook (found when
+  re-reading errors). The main result keeps the blind labels. With the three
+  recoded, FT-TAPT seed 0 reaches P 0.86 / R 0.55 / F1 0.67
+  (`training/results/hw4/rfi_score_eval_sens_n6.md`).
+
+Full tables, paired tests and every error: `training/results/hw4/rfi_score_eval.md`.
+
+### 4.3 Successes and failures
+
+Success: *"The Administration should fund shared compute for universities."*
+HW2: policy 0.33 (missed). FT-TAPT: **0.98**.
+
+Every error of the served model on the random sample, read with its paragraph:
+
+| Type | n | Example (served model's p_policy) |
 |---|---|---|
-| CUE-GATE | learned | learned |
-| CUE-ONLY | learned | fixed to 1 |
-| CUE-LIST | fixed to my word list | learned |
-| FT-all (reference) | – | fixed to 0 |
+| Explicit recommendation in organizational register | 2 | "we recommend that the AI Action Plan direct the State Department…" (0.23) |
+| Hedged proposal (*can*, *would*) | 2 | a proposal phrased as what a joint body "can" do |
+| Necessity statement without an actor | 5 | "…collaboration between the EU and the US is vital…" (0.03) |
+| Fragment that needs its context (list item, split sentence) | 6 | "(a) large-scale investments in basic and applied research," (0.10) |
+| Implicit demand (argued through benefit or risk) | 5 | "Overly rigid or broad-brush regulation poses a real danger…" (0.01) |
+| Coder slip (gold conflicts with the codebook) | 3 | see sensitivity above |
+| Debris predicted as demand (heading, bullet, reference) | 4 | "• A multi-faceted AI action plan." (0.62) |
 
-Word list for CUE-LIST, chosen before the run from my coding of dev errors:
-should, must, required, need to, needs to, please, important, I, my, experience.
+- Only the first two rows (4 sentences) are failures where the actor and the
+  action are both in the sentence. "We recommend that…" is how organizations
+  make demands, and CDCP's citizens rarely write that way.
+- Necessity statements are a **definition gap**: the codebook counts them, while
+  CDCP mostly labels them `value`.
+- Fragments and implicit demands are limits of the **sentence unit**: the
+  lead-in or the argument sits elsewhere in the paragraph.
 
-All conditions use seeds 0, 1, 2. Dev is used only for early stopping and the lr rule. Test is
-scored once per final run.
+So the app treats predicted demands as **candidates to read, not as counts**.
 
-### How to run
+### 4.4 The Voices view
+
+- **Two models, two questions.** The served classifier decides which sentences
+  are demands (21,441 sentences of ≥ 4 words). The **base** MiniLM decides what a
+  demand is about. The fine-tuned encoder was trained to separate sentence
+  types, so in its space demands sit together whatever their topic.
+- **Map:** mean demand embedding per submission → t-SNE (cosine, perplexity 30,
+  seed 0). Trustworthiness at k = 10 is 0.85. No clusters are drawn.
+- **Rings:** the score is the highest cosine between the action text and one
+  demand sentence, and the top 10 per action get a ring. The type filter hides
+  rings but never re-ranks them.
+- **Ring check (blind, W1 and W5, ranks 1/3/5/8/10):** 6 of 10 pairs were the same
+  kind of demand as the action, 3 overlapped in topic only, 1 was unrelated, and
+  none asked for the opposite (`training/results/hw4/ring_pilot_score.json`).
+- **Length bias, disclosed rather than corrected:** long submissions have more
+  chances to hold one close sentence. Spearman ρ between a submission's number of
+  demand sentences and its score is 0.46–0.57 per action.
+
+## 5. Reproducing the results
+
+The app runs from the committed files (§1). The steps below rebuild them.
+Model weights go to `training/runs/` (gitignored), and the CDCP data is fetched
+rather than committed.
 
 ```bash
-# environment
-python3 -m venv training/.venv && training/.venv/bin/pip install -r training/requirements.txt
-
-# data
+# CDCP data (needed for any training)
 training/.venv/bin/python training/fetch_cdcp.py
 
-# Experiment 1 (lr grid, frozen-encoder control, top-2, FT-all, about 30 min on CPU)
-caffeinate -i training/.venv/bin/python training/hw3_overnight.py   # macOS. Drop caffeinate elsewhere
+# HW2 baseline: lr / class-weight sweep on dev, final model, test scored once
+training/.venv/bin/python training/sweep.py
 
-# Experiment 2 (about 25 min on CPU). Needs Experiment 1's FT-all weights.
-training/.venv/bin/python training/hw3_exp2.py occlusion
-training/.venv/bin/python training/hw3_exp2.py check
-training/.venv/bin/python training/hw3_exp2.py run
-training/.venv/bin/python training/hw3_exp2.py analyze
+# HW3 baselines: lr grid, frozen-encoder control, top-2, FT-all (seeds 0-2)
+training/.venv/bin/python training/hw3_overnight.py
 
-# diagnostics used to form the hypotheses (no network training). frames.py needs Experiment 1.
-training/.venv/bin/python hw3/diagnostics/diag.py
-training/.venv/bin/python hw3/diagnostics/diag2.py
-training/.venv/bin/python hw3/diagnostics/frames.py
+# HW4
+training/.venv/bin/python training/tapt.py --name tapt              # ~57 min on Apple MPS
+training/.venv/bin/python training/hw4_finetune.py grid             # lr grid below 1e-5
+training/.venv/bin/python training/hw4_finetune.py tapt --encoder training/runs/hw4/tapt/encoder
+# the served model = training/runs/hw4/ft_tapt_seed0/{config.json,model.pt}
+# + training/results/hw4/ft_tapt_seed0/{history,metrics}.json + training/runs/hw4/tapt/tapt_log.json
+cp training/runs/hw4/ft_tapt_seed0/{config.json,model.pt} training/artifacts_hw4/ft_tapt_seed0/
+
+# label every RFI sentence with the served model (rewrites viewer/public/predictions/)
+training/.venv/bin/python backend/predict_corpus.py
+
+# score all models against the blind coding
+training/.venv/bin/python training/hw4_score_rfi.py \
+    --coded hw4/coding/eval_300_coded.csv --key hw4/coding/eval_300_key.json --out-tag eval \
+    --run ft_all_seed0=training/runs/hw3/ft_all_seed0 --run ft_all_seed1=training/runs/hw3/ft_all_seed1 \
+    --run ft_tapt_seed0=training/runs/hw4/ft_tapt_seed0 --run ft_tapt_seed1=training/runs/hw4/ft_tapt_seed1 \
+    --run ft_tapt_seed2=training/runs/hw4/ft_tapt_seed2
+
+# Voices data: map, rings, representative sentences
+training/.venv/bin/python training/hw4_voices.py
 ```
 
-Outputs: `training/results/hw3/` (Experiment 1), `training/results/hw3_exp2/` (Experiment 2),
-`training/results/hw3_diag/` (diagnostics). Model weights go to `training/runs/` and are gitignored.
-Files that contain CDCP text are gitignored (`training/results/hw3_diag/`,
-`training/results/hw3/partC_*.json`, `training/results/hw3_exp2/occlusion.json`). Rerun the scripts
-to regenerate them.
-Per-run arrays (.npy) are not committed. The committed report.md already includes the near-tie
-analysis and the t-SNE map. Regenerating those two sections requires rerunning Experiment 2 from
-scratch.
+- `hw4_score_rfi.py` reads HW2 and FT-all seed 2 probabilities from the key
+  file, and scores other models from their weights.
+- The split, the coding sheets and the ring pilot are fixed once, so their
+  scripts (`hw4_split.py`, `hw4_pilot_sample.py`, `hw4_eval_sample.py`,
+  `hw4_ring_pilot.py`) refuse to overwrite the committed files. The coded
+  sheets are in `hw4/coding/`.
+- The corpus itself is rebuilt by `pipeline/` (see `pipeline/README.md`).
 
-### Main results
+## 6. Repository layout
 
-CDCP test set, mean ± std over 3 seeds.
+```
+pipeline/            NITRD listing → documents → PDF text → paragraphs (stdlib only)
+  data/              documents.json, segments.json, fulltext/*.txt
+backend/             FastAPI
+  app.py             HW1: annotations, search, progress (SQLite)
+  predict.py         sentence splitting + model serving (/predict…)
+  predict_corpus.py  labels every RFI sentence once
+  train_api.py       training monitor and interactive training (/train…)
+viewer/              React 19 + Vite: Corpus, Model and Voices tabs
+  public/            corpus data, stored predictions, voices.json
+training/
+  train.py, model.py           HW2 network and its explicit training loop
+  finetune.py, cue_pool.py     HW3 fine-tuning and pooling variants
+  tapt.py, hw4_*.py            HW4 TAPT, fine-tuning, sampling, scoring, Voices
+  artifacts/                   HW2 weights and records
+  artifacts_hw4/ft_tapt_seed0/ served model (weights, config, history, metrics, TAPT log)
+  results/                     metrics JSON and reports per homework
+hw3/                 HW3 summary PDF, experiment notes, coding, figures
+hw4/
+  coding/            codebooks, blind coding sheets and results, ring pilot
+  actions/           W1–W6 action texts from the Plan
+docs/drafts/         design notes (e.g. hw4_voices_design.md)
+```
 
-| | HW2 | frozen-encoder control | top-2 | FT-all | CUE-GATE | CUE-ONLY | CUE-LIST |
-|---|---|---|---|---|---|---|---|
-| test error | 0.292 ± 0.005 | 0.290 ± 0.002 | 0.261 ± 0.011 | **0.223 ± 0.007** | 0.227 ± 0.007 | 0.226 ± 0.008 | 0.225 ± 0.009 |
-| macro-F1 | 0.649 | 0.650 | 0.700 | **0.751** | 0.745 | 0.747 | 0.748 |
-| policy F1 | 0.614 | 0.635 | 0.764 | **0.814** | 0.808 | 0.807 | 0.809 |
-| testimony F1 | 0.749 | 0.746 | 0.756 | **0.808** | 0.802 | 0.805 | 0.808 |
+## 7. Development history (HW1–HW3)
 
-- Experiment 1: the gain comes from training the encoder. The frozen-encoder control does not
-  improve, and more trained layers help more. Missed policy sentences sent to value: 29 → 10 (seed 0).
-- Experiment 2: no variant differs from FT-all beyond seed noise. Occlusion shows FT-all already
-  reacts to "should". The CUE-LIST gate opens for policy cues (median 0.91) and stays shut for
-  testimony sentences with list words (0.12).
-- Cost: fine-tuning trains 22.6M parameters instead of 50K (about 22 s vs under 1 s per epoch on CPU).
-- Not evaluated on the RFI (no gold labels). FT-all flags 73% of RFI sentences containing should, must,
-  need to, ought to or require as policy, against 19% for HW2. Its precision there is unknown.
+- **HW1: reader.** Collected the 755 organizational submissions from NITRD,
+  extracted text and cut it into 31,384 paragraphs. The viewer offers search,
+  filters, a document view and stand-off paragraph tagging.
+- **HW2: first network.** Frozen MiniLM embeddings → an MLP trained with a
+  hand-written SGD loop on CDCP. It beat the TF-IDF benchmark on CDCP (error
+  0.292 vs 0.327), but the gain came from the encoder: logistic regression on
+  the same embeddings scored 0.291. On the RFI it labelled only 5.2% of sentences
+  as policy. Missed demands fell into `value`, the majority class.
+- **HW3: architecture experiments** (summary: `hw3/HW3_experiment_summary.pdf`).
+  - *Experiment 1, encoder fine-tuning:* test error 0.292 → 0.223 and policy F1
+    0.61 → 0.81. A frozen-encoder control with the same optimizer did not improve,
+    so the gain comes from training the encoder.
+  - *Experiment 2, cue-preserving pooling with a learned gate:* no variant
+    differed from FT-all beyond seed noise. The fine-tuned model already reacted
+    to "should".
+  - So HW3 left the in-domain problem largely solved and the transfer to
+    organizational text untested. HW4 adapts the encoder to that text and builds
+    the first labelled RFI test.
 
-### Manual error coding
+## 8. Limitations
 
-`hw3/coding/` holds my coding of 58 CDCP dev sentences (errors and contrast cases of FT-all, seed 0),
-without sentence text. See `hw3/coding/README.md` for groups, tags and how to rebuild the sheet.
+- **One coder.** There is no inter-coder agreement, and only model errors were
+  re-read (hence the sensitivity analysis).
+- **47 demands give wide intervals.** The TAPT gain on the RFI is a consistent
+  direction, not a confirmed effect.
+- **The sentence-level gold validates the classifier, not the map.** The 150 coded
+  sentences cover 102 documents, most with one sentence, so per-document error
+  cannot be estimated.
+- **TAPT was run once**, with one schedule; which part of it matters is untested.
+- **Rings were checked on 2 of 6 actions.**
+- **Unit mismatch:** CDCP is cut into clause-level propositions, the RFI into
+  `pysbd` sentences. PDF extraction leaves footnote markers in paragraph text,
+  and three submissions have no text.
 
-### What I learned
+## 9. Data, libraries, AI use and licenses
 
-- Moving a decision boundary (class weights) cannot fix an intermixed representation. Changing the
-  representation can.
-- A control is what makes a gain attributable: without the frozen-encoder control, the optimizer
-  change could have explained the result.
-- Check whether a signal is already used before adding a mechanism to preserve it. Apart from policy,
-  single words were not enough. Next, I would model relations between words and widen the unit to
-  neighboring sentences or paragraphs.
+**RFI.** Public records published by
+[NITRD](https://www.nitrd.gov/coordination-areas/ai/90-fr-9088-responses/):
+10,067 responses, 755 from organizations, 752 with extracted text. Respondent
+type comes from the docket. Topic tags from the
+[IFP database](https://www.aiactionplan.org) are LLM-generated and are never
+fed to a model.
 
-### Limitations
+**CDCP.** Park & Cardie (2018), *A Corpus of eRulemaking User Comments for
+Measuring Evaluability of Arguments*, LREC. Fetched from
+[HITSZ-HLT/GMAM](https://github.com/HITSZ-HLT/GMAM) by `training/fetch_cdcp.py`.
+It has no license file, so it is not redistributed here.
 
-One dataset and split. Encoder lr at the edge of the grid. Manual coding by a single coder, not blind
-to labels or predictions.
+**Action Plan.** *America's AI Action Plan* (July 2025), pp. 6–7, "Empower
+American Workers in the Age of AI": action texts in `hw4/actions/worker_actions.json`.
 
-## Limitations
+**Libraries.** React 19, Vite 8 (no UI, chart or state library) · FastAPI,
+Uvicorn, Pydantic, SQLite · PyTorch, Hugging Face Transformers,
+sentence-transformers
+([all-MiniLM-L6-v2](https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2),
+Apache-2.0), pysbd · scikit-learn (TF-IDF benchmark, t-SNE), NumPy, Matplotlib ·
+`pdftotext`.
 
-- **Citizens → organizations:** RFI predictions are unvalidated and miss most demands (§4).
-- **Unit mismatch:** CDCP is cut into clause-level propositions, the RFI into full sentences.
-- **Small policy test set:** 93 sentences, so policy F1 is ±0.1.
-- **PDF artifacts:** footnote markers leak into paragraphs ("1 of the art…"); three submissions have no text.
+**AI use.** This project was built with Claude (Anthropic): design discussions
+on claude.ai, and code written by Claude Code under my direction. Claude also
+drafted this README, which I reviewed. I chose the research question, the
+training data, the unit of analysis, the experiments and their decision rules,
+and the final model by the rules fixed beforehand. I wrote the codebook and
+hand-coded all gold labels myself, blind to model output. Commits made with AI
+help carry a `Co-Authored-By: Claude` line. The HW4 report describes the AI use
+in detail.
 
-## AI use and code reference
+**Borrowed code.** None copied from other projects. Libraries are used through
+their public APIs. TAPT follows the method of Gururangan et al. (2020); the
+implementation is in `training/tapt.py`.
 
-**AI assistance:** This project was assisted with Claude Code.
-
-- **Scripts & Documents** — On claude.ai I used Claude to discuss design
-  decisions and to develop features presenting on the app. Under my direction,
-  Claude Code wrote the training scripts and other codes needed for the
-  project. README is also drafted by Claude, but reviewed manually.
-- **What I decided:** the training data (CDCP), the research question, the unit
-  of analysis, iteratively adjusting and choosing hyperparameters,
-  decision-making considering final output of the project.
-- Commits made with AI help carry a `Co-Authored-By: Claude` line.
-
-**HW3:** I came up with the hypotheses myself, but developed the experiment
-process iteratively with Claude Code, especially running the training after I
-reviewed each plan.
-
-**Borrowed code:** none copied from other projects. Libraries are used through
-their public APIs (§7). The pretrained encoder is all-MiniLM-L6-v2 from
-sentence-transformers; the CDCP data comes from the GMAM repository (§5).
-
-## Licenses
-
-Code: MIT (`LICENSE`) · Data: CC BY 4.0 (`LICENSE-DATA.md`) · Citation: `CITATION.cff` · CDCP and MiniLM keep their own terms.
+**Licenses.** Code: MIT (`LICENSE`) · Data: CC BY 4.0 (`LICENSE-DATA.md`) ·
+Citation: `CITATION.cff` · CDCP and MiniLM keep their own terms.
