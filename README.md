@@ -319,7 +319,10 @@ training/.venv/bin/python training/hw4_voices.py
 - The split, the coding sheets and the ring pilot are fixed once, so their
   scripts (`hw4_split.py`, `hw4_pilot_sample.py`, `hw4_eval_sample.py`,
   `hw4_ring_pilot.py`) refuse to overwrite the committed files. The coded
-  sheets are in `hw4/coding/`.
+  sheets are in `hw4/coding/`. The sheets' instructions and buttons are in
+  Korean, my first language, and are kept as used; the codes are stored in the
+  CSV files, and the codebook used for coding (`codebook_v1.md`) is in English.
+  `codebook_v0.md` is the Korean draft that the pilot replaced.
 - The corpus itself is rebuilt by `pipeline/` (see `pipeline/README.md`).
 
 ## 6. Repository layout
@@ -345,7 +348,6 @@ hw3/                 HW3 summary PDF, experiment notes, coding, figures
 hw4/
   coding/            codebooks, blind coding sheets and results, ring pilot
   actions/           W1–W6 action texts from the Plan
-docs/drafts/         design notes (e.g. hw4_voices_design.md)
 ```
 
 ## 7. Development history (HW1–HW3)

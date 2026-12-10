@@ -1,4 +1,4 @@
-"""HW4 "Voices" view: submission map and action rings (design: docs/drafts/hw4_voices_design.md).
+"""HW4 "Voices" view: submission map and action rings (described in README.md, Voices).
 
 Two models, two questions:
     is this sentence a demand?      the served model (FT-TAPT seed 0); its labels are
