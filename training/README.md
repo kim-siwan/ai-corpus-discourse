@@ -1,8 +1,11 @@
 # training/ — HW2
 
+> This file covers the HW2 setup and baseline. For HW3 (fine-tuning) and HW4
+> (TAPT, RFI evaluation, Voices) commands and the full file map, see the main
+> [README](../README.md).
+
 Proposition-type classifier (fact / policy / testimony / value), trained on
-the public CDCP corpus and applied to the RFI paragraphs. Context and plan:
-`../CLAUDE.md`.
+the public CDCP corpus and applied to the RFI paragraphs.
 
 ## Setup (once)
 

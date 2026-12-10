@@ -1,8 +1,8 @@
 """Does the shallow benchmark transfer to the RFI better than MiniLM does?
 
 MiniLM + MLP calls 66% of CDCP dev sentences with should / must / need to /
-require "policy", but only 19% of such RFI sentences (CLAUDE.md, Decision
-log 2026-10-11). If TF-IDF + LogReg — lexical, so it sees "should" directly —
+require "policy", but only 19% of such RFI sentences (my planning notes,
+2026-10-11, not in this repo). If TF-IDF + LogReg — lexical, so it sees "should" directly —
 holds up on the RFI, the drop is the encoder's. If it drops as far, it is
 the domain.
 

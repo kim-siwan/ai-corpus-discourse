@@ -12,7 +12,8 @@ The loop is written out by hand (no Trainer) so every step can be pointed at:
 
 Data: CDCP train (2,742) is learned from, dev (525) decides when to stop, test
 (836) is scored once at the end and only when asked (`evaluate_test=True`).
-Decisions behind the defaults: CLAUDE.md, Decision log 2026-10-11.
+Decisions behind the defaults: my planning notes (2026-10-11, not in this repo);
+the selection rule is restated in sweep.py.
 
     python training/train.py                                   # defaults, no test, nothing saved
     python training/train.py --lr 0.3 --class-weight-power 1.0

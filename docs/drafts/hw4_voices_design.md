@@ -33,7 +33,7 @@ UI copy is in English (final product); explanations are in Korean.
   code point), `quote`, `tag`, `probs`. policy 문장 22,492개, 749개 문서.
   문서당 policy 문장 수: 중앙값 21, p10 6, p90 68, 최대 213. policy 문장이 없는 문서 3개, 3개 미만 19개.
 - `pipeline/data/documents.json` — `org`, `org_type_official`만 사용.
-  **`org_type_ifp`, `topics`(IFP)는 쓰지 않는다** (CLAUDE.md 규칙).
+  **`org_type_ifp`, `topics`(IFP)는 쓰지 않는다** (IFP 데이터는 모델에 쓰지 않는다는 규칙, README 참조).
 - 액션 원문 — 새 파일 `hw4/actions/worker_actions.json` (아래 3.2). `pipeline/data/`는 건드리지 않는다.
 
 ### 3.2 `hw4/actions/worker_actions.json` (새 파일, Siwan 확인 필요)

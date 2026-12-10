@@ -1,6 +1,6 @@
 """Choose the class-weight power p and the learning rate on CDCP dev, then train the final model.
 
-Rule (CLAUDE.md, Decision log 2026-10-11):
+Rule (fixed in my planning notes on 2026-10-11, before the sweep ran):
 
   1. For each p in {0, 0.5, 1.0}: train every lr in {0.03, 0.1, 0.3, 1.0}
      with seeds 0, 1, 2, and keep the lr with the lowest mean dev error.

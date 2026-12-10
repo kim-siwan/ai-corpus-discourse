@@ -1,5 +1,9 @@
 # Annotation store
 
+> This file describes the HW1 annotation store. The prediction (`/predict/*`)
+> and training (`/train/*`) endpoints added in HW2–HW4 live in `predict.py`
+> and `train_api.py`; see the main [README](../README.md).
+
 FastAPI over SQLite. Holds the annotations the viewer produces.
 
 ## Running it

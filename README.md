@@ -78,7 +78,7 @@ demands next to a Plan action.
 
 - Search the 752 submissions with text by keyword, organization or respondent
   type. Each opens as numbered paragraphs.
-- **Every sentence is tinted by its predicted type.** Hover a sentence to see
+- **Sentences predicted as demands are shaded.** Hover any sentence to see
   its four probabilities. The backend labels the whole submission when it
   opens (`GET /predict/document/{doc_id}`).
 - "Show predicted types" switches the predictions off, for hand-coding without
@@ -88,8 +88,8 @@ demands next to a Plan action.
 
 **Model tab: inspecting the model (HW2–HW4)**
 
-- **Try the model on any text.** Paste text and press Predict. Each sentence
-  comes back tinted, with a table of its probabilities (`POST /predict`).
+- **Try the model on any text.** Paste text and press Predict. Demand sentences
+  come back shaded, with a table of every sentence's probabilities (`POST /predict`).
   Predict stays disabled until there is text, and an unreachable backend is
   reported in the panel.
 - **Training monitor.** The served model's train and dev loss per epoch, its
